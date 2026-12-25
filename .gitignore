@@ -1,0 +1,7 @@
+data/raw
+data/derived/
+data/check_run/
+paper/
+__pycache__/
+*.pyc
+.ruff_cache/

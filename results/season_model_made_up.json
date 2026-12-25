@@ -1,0 +1,86 @@
+{
+ "whole day": {
+  "United States": {
+   "dates": 21,
+   "scatter": 0.022778329446061528,
+   "straight_lines": 0.018651211978510048,
+   "against_error": 1.7050208225993726
+  },
+  "Mexico": {
+   "dates": 19,
+   "scatter": 0.018841649003311884,
+   "straight_lines": 0.048054834148772874,
+   "against_error": 0.8892391515271449
+  },
+  "Brazil": {
+   "dates": 19,
+   "scatter": 0.011651124056964281,
+   "straight_lines": 0.03274946520561811,
+   "against_error": 0.5015942048587957
+  },
+  "Australia": {
+   "dates": 16,
+   "scatter": 0.050277598202291635,
+   "straight_lines": 0.06537009369994337,
+   "against_error": 1.3106429981982242
+  },
+  "Great Britain": {
+   "dates": 16,
+   "scatter": 0.029524299479499885,
+   "straight_lines": 0.01836885674556581,
+   "against_error": 1.1594547429458768
+  },
+  "Continental Europe and Israel": {
+   "dates": 16,
+   "scatter": 0.0639682255449971,
+   "straight_lines": 0.05740287359954463,
+   "against_error": 1.7847900725111703
+  },
+  "all": {
+   "dates": 107,
+   "against_straight_lines": 1.0014774887336386
+  }
+ },
+ "all other hours": {
+  "United States": {
+   "dates": 21,
+   "scatter": 0.0212911576975472,
+   "straight_lines": 0.018121010389921005,
+   "against_error": 1.507936872391813
+  },
+  "Mexico": {
+   "dates": 19,
+   "scatter": 0.022331134941839633,
+   "straight_lines": 0.0492471656381683,
+   "against_error": 0.9705765166078224
+  },
+  "Brazil": {
+   "dates": 19,
+   "scatter": 0.01595086647674029,
+   "straight_lines": 0.03568854397521588,
+   "against_error": 0.6943270756929687
+  },
+  "Australia": {
+   "dates": 16,
+   "scatter": 0.050152522095872204,
+   "straight_lines": 0.06882762410186759,
+   "against_error": 1.240169123929912
+  },
+  "Great Britain": {
+   "dates": 16,
+   "scatter": 0.02614778163559092,
+   "straight_lines": 0.020135928546587283,
+   "against_error": 0.9421869562530402
+  },
+  "Continental Europe and Israel": {
+   "dates": 16,
+   "scatter": 0.0651976358116965,
+   "straight_lines": 0.0618760962707717,
+   "against_error": 1.6376453882069133
+  },
+  "all": {
+   "dates": 107,
+   "against_straight_lines": 0.9167801546481293
+  }
+ }
+}

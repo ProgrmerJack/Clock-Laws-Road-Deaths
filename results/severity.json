@@ -1,0 +1,638 @@
+{
+ "Russia, killed, evening": {
+  "log": -0.6097655174245008,
+  "se": 0.09356017432975272,
+  "counting": 0.09356017432975272,
+  "n_ahead": 539,
+  "n_not": 10157
+ },
+ "Russia, killed, morning": {
+  "log": 0.224569079111968,
+  "se": 0.1710231601270066,
+  "counting": 0.12391762648439746,
+  "n_ahead": 481,
+  "n_not": 4247
+ },
+ "Russia, hurt, nobody killed, evening": {
+  "log": -0.24636891124699692,
+  "se": 0.030091170471204225,
+  "counting": 0.029662902837578668,
+  "n_ahead": 6351,
+  "n_not": 87306
+ },
+ "Russia, hurt, nobody killed, morning": {
+  "log": 0.16678688221925375,
+  "se": 0.05530977855258044,
+  "counting": 0.04338173872836505,
+  "n_ahead": 3884,
+  "n_not": 37269
+ },
+ "Russia, on foot, killed, evening": {
+  "log": -1.9938568591927344,
+  "se": 0.18807002494893932,
+  "counting": 0.18807002494893932,
+  "n_ahead": 68,
+  "n_not": 4439
+ },
+ "Russia, on foot, killed, morning": {
+  "log": 1.2535035733458761,
+  "se": 0.37272922745517184,
+  "counting": 0.3236976705855126,
+  "n_ahead": 146,
+  "n_not": 525
+ },
+ "Russia, on foot, hurt, evening": {
+  "log": -0.6670657912741279,
+  "se": 0.048713987541257456,
+  "counting": 0.048713987541257456,
+  "n_ahead": 1849,
+  "n_not": 32401
+ },
+ "Russia, on foot, hurt, morning": {
+  "log": 0.7739867534045525,
+  "se": 0.10717217046443932,
+  "counting": 0.08451553538002027,
+  "n_ahead": 1591,
+  "n_not": 8110
+ },
+ "Russia, nobody on foot, killed, evening": {
+  "log": -0.10886344971888977,
+  "se": 0.1187705486173535,
+  "counting": 0.1187705486173535,
+  "n_ahead": 471,
+  "n_not": 5718
+ },
+ "Russia, nobody on foot, killed, morning": {
+  "log": 0.000592836825156484,
+  "se": 0.15535320803068603,
+  "counting": 0.1388374116394466,
+  "n_ahead": 335,
+  "n_not": 3722
+ },
+ "Russia, nobody on foot, hurt, evening": {
+  "log": -0.015798395583341163,
+  "se": 0.03791836972348073,
+  "counting": 0.03791836972348073,
+  "n_ahead": 4502,
+  "n_not": 54905
+ },
+ "Russia, nobody on foot, hurt, morning": {
+  "log": -0.09618439356165952,
+  "se": 0.05245704415686567,
+  "counting": 0.05115151812812722,
+  "n_ahead": 2293,
+  "n_not": 29159
+ },
+ "Kazakhstan, killed, evening": {
+  "log": -0.4688443635087583,
+  "se": 0.07789152699800109,
+  "counting": 0.07789152699800109,
+  "n_ahead": 735,
+  "n_not": 541
+ },
+ "Kazakhstan, killed, morning": {
+  "log": 0.21703773155136993,
+  "se": 0.11038739513756958,
+  "counting": 0.11038739513756958,
+  "n_ahead": 582,
+  "n_not": 277
+ },
+ "Kazakhstan, hurt, nobody killed, evening": {
+  "log": -0.20476697637920532,
+  "se": 0.03779369492064986,
+  "counting": 0.01920893123004486,
+  "n_ahead": 8691,
+  "n_not": 7661
+ },
+ "Kazakhstan, hurt, nobody killed, morning": {
+  "log": 0.2883302712399278,
+  "se": 0.11261699958188985,
+  "counting": 0.03544142748797515,
+  "n_ahead": 3518,
+  "n_not": 2279
+ },
+ "Kazakhstan, on foot, killed, evening": {
+  "log": -1.2292004990133398,
+  "se": 0.13250986903976378,
+  "counting": 0.12935018875948734,
+  "n_ahead": 209,
+  "n_not": 216
+ },
+ "Kazakhstan, on foot, killed, morning": {
+  "log": 0.9195322040651649,
+  "se": 0.40766192333433016,
+  "counting": 0.28405034545428504,
+  "n_ahead": 221,
+  "n_not": 34
+ },
+ "Kazakhstan, on foot, hurt, evening": {
+  "log": -0.4073189568584321,
+  "se": 0.05752261339177829,
+  "counting": 0.0290414910659713,
+  "n_ahead": 3823,
+  "n_not": 3580
+ },
+ "Kazakhstan, on foot, hurt, morning": {
+  "log": 0.5069598610192013,
+  "se": 0.10439035043966083,
+  "counting": 0.0602874513070426,
+  "n_ahead": 1677,
+  "n_not": 742
+ },
+ "Kazakhstan, nobody on foot, killed, evening": {
+  "log": -0.06646857374413007,
+  "se": 0.1014868989616467,
+  "counting": 0.1014868989616467,
+  "n_ahead": 526,
+  "n_not": 325
+ },
+ "Kazakhstan, nobody on foot, killed, morning": {
+  "log": 0.0887660309057075,
+  "se": 0.12417359452780335,
+  "counting": 0.12417359452780335,
+  "n_ahead": 361,
+  "n_not": 243
+ },
+ "Kazakhstan, nobody on foot, hurt, evening": {
+  "log": -0.06902767023429168,
+  "se": 0.040494478850620574,
+  "counting": 0.025790060468417163,
+  "n_ahead": 4868,
+  "n_not": 4081
+ },
+ "Kazakhstan, nobody on foot, hurt, morning": {
+  "log": 0.14526115748679397,
+  "se": 0.10352727981875984,
+  "counting": 0.044560446414029814,
+  "n_ahead": 1841,
+  "n_not": 1537
+ },
+ "Kazakhstan, killed, evening, against its unchanged regions": {
+  "log": -0.33964802023778035,
+  "se": 0.15031394723264804,
+  "counting": 0.15031394723264804,
+  "n_ahead": 735,
+  "n_not": 541
+ },
+ "Kazakhstan, killed, morning, against its unchanged regions": {
+  "log": 0.07384205195876888,
+  "se": 0.19494195535094117,
+  "counting": 0.19494195535094117,
+  "n_ahead": 582,
+  "n_not": 277
+ },
+ "Kazakhstan, hurt, nobody killed, evening, against its unchanged regions": {
+  "log": -0.21881367386002445,
+  "se": 0.04951174324459808,
+  "counting": 0.04032644556419281,
+  "n_ahead": 8691,
+  "n_not": 7661
+ },
+ "Kazakhstan, hurt, nobody killed, morning, against its unchanged regions": {
+  "log": 0.19515230908783426,
+  "se": 0.09195736950685951,
+  "counting": 0.06184246069410827,
+  "n_ahead": 3518,
+  "n_not": 2279
+ },
+ "Kazakhstan, on foot, killed, evening, against its unchanged regions": {
+  "log": -1.0648328446195814,
+  "se": 0.3252494931081505,
+  "counting": 0.2783381083797635,
+  "n_ahead": 209,
+  "n_not": 216
+ },
+ "Kazakhstan, on foot, killed, morning, against its unchanged regions": {
+  "log": 1.3578414725938368,
+  "se": 0.5247149908978874,
+  "counting": 0.5165174002706489,
+  "n_ahead": 221,
+  "n_not": 34
+ },
+ "Kazakhstan, on foot, hurt, evening, against its unchanged regions": {
+  "log": -0.3729828263973654,
+  "se": 0.059784950971277645,
+  "counting": 0.059784950971277645,
+  "n_ahead": 3823,
+  "n_not": 3580
+ },
+ "Kazakhstan, on foot, hurt, morning, against its unchanged regions": {
+  "log": 0.58118764679089,
+  "se": 0.10312896754162312,
+  "counting": 0.10312896754162312,
+  "n_ahead": 1677,
+  "n_not": 742
+ },
+ "Kazakhstan, nobody on foot, killed, evening, against its unchanged regions": {
+  "log": 0.05924338029567272,
+  "se": 0.18485181354260102,
+  "counting": 0.18485181354260102,
+  "n_ahead": 526,
+  "n_not": 325
+ },
+ "Kazakhstan, nobody on foot, killed, morning, against its unchanged regions": {
+  "log": -0.1607544531190769,
+  "se": 0.21839745193447843,
+  "counting": 0.21839745193447843,
+  "n_ahead": 361,
+  "n_not": 243
+ },
+ "Kazakhstan, nobody on foot, hurt, evening, against its unchanged regions": {
+  "log": -0.09835259030695512,
+  "se": 0.055242297525899015,
+  "counting": 0.055242297525899015,
+  "n_ahead": 4868,
+  "n_not": 4081
+ },
+ "Kazakhstan, nobody on foot, hurt, morning, against its unchanged regions": {
+  "log": -0.05990692346859045,
+  "se": 0.10985297936292324,
+  "counting": 0.07841744430123147,
+  "n_ahead": 1841,
+  "n_not": 1537
+ },
+ "Great Britain, killed, evening": {
+  "log": -0.3748963259721989,
+  "se": 0.13880505354807937,
+  "counting": 0.13880505354807937,
+  "n_ahead": 3662,
+  "n_not": 4960,
+  "share_lit": 0.5961918426002802
+ },
+ "Great Britain, killed, morning": {
+  "log": 0.23642709476455523,
+  "se": 0.18249914262025058,
+  "counting": 0.18249914262025058,
+  "n_ahead": 1391,
+  "n_not": 2299,
+  "share_lit": 0.5133931311319373
+ },
+ "Great Britain, badly hurt, nobody killed, evening": {
+  "log": -0.2536038146792147,
+  "se": 0.04684055920330115,
+  "counting": 0.04029572342418545,
+  "n_ahead": 50426,
+  "n_not": 56790,
+  "share_lit": 0.7460881093975814
+ },
+ "Great Britain, badly hurt, nobody killed, morning": {
+  "log": -0.032696237530105504,
+  "se": 0.08192712083366341,
+  "counting": 0.06079489050463368,
+  "n_ahead": 10102,
+  "n_not": 32489,
+  "share_lit": 0.6798535454022147
+ },
+ "Great Britain, slightly hurt, evening": {
+  "log": -0.20460070223387108,
+  "se": 0.02519651169244955,
+  "counting": 0.019674457078765445,
+  "n_ahead": 200033,
+  "n_not": 237840,
+  "share_lit": 0.8085368211911299
+ },
+ "Great Britain, slightly hurt, morning": {
+  "log": -0.15619501400712396,
+  "se": 0.04816454148128506,
+  "counting": 0.03044012104657237,
+  "n_ahead": 35283,
+  "n_not": 181773,
+  "share_lit": 0.7456866978330016
+ },
+ "Great Britain, killed or badly hurt, evening": {
+  "log": -0.2643533533259308,
+  "se": 0.04541624658549957,
+  "counting": 0.038694069433538224,
+  "n_ahead": 54088,
+  "n_not": 61750,
+  "share_lit": 0.7349311003649123
+ },
+ "Great Britain, killed or badly hurt, morning": {
+  "log": -0.007663907793158228,
+  "se": 0.07908190077494114,
+  "counting": 0.05764370493939094,
+  "n_ahead": 11493,
+  "n_not": 34788,
+  "share_lit": 0.6665815994922878
+ },
+ "Great Britain, on foot, killed, evening": {
+  "log": -1.0578520769271422,
+  "se": 0.2382252278258835,
+  "counting": 0.2382252278258835,
+  "n_ahead": 758,
+  "n_not": 2550,
+  "share_lit": 0.8090301919599011
+ },
+ "Great Britain, on foot, killed, morning": {
+  "log": 0.8589838099174931,
+  "se": 0.4847285670096072,
+  "counting": 0.4847285670096072,
+  "n_ahead": 211,
+  "n_not": 512,
+  "share_lit": 0.7692342419074243
+ },
+ "Great Britain, on foot, badly hurt, nobody killed, evening": {
+  "log": -0.393521494464434,
+  "se": 0.08401706172593372,
+  "counting": 0.0720677697845347,
+  "n_ahead": 11928,
+  "n_not": 21144,
+  "share_lit": 0.9103034005444084
+ },
+ "Great Britain, on foot, badly hurt, nobody killed, morning": {
+  "log": 0.6055249833840691,
+  "se": 0.1772584593492961,
+  "counting": 0.17136298955105692,
+  "n_ahead": 1069,
+  "n_not": 7353,
+  "share_lit": 0.8973040305621209
+ },
+ "Great Britain, on foot, slightly hurt, evening": {
+  "log": -0.2307103645990592,
+  "se": 0.05918348299705042,
+  "counting": 0.043864383792378996,
+  "n_ahead": 33810,
+  "n_not": 53536,
+  "share_lit": 0.9315883862643907
+ },
+ "Great Britain, on foot, slightly hurt, morning": {
+  "log": 0.25854823633767793,
+  "se": 0.1176890976135173,
+  "counting": 0.11034787566458791,
+  "n_ahead": 2359,
+  "n_not": 28704,
+  "share_lit": 0.9265040119848356
+ },
+ "Great Britain, on foot, killed or badly hurt, evening": {
+  "log": -0.45493435606259114,
+  "se": 0.08226843252899667,
+  "counting": 0.06887205231964498,
+  "n_ahead": 12686,
+  "n_not": 23694,
+  "share_lit": 0.9010947206654213
+ },
+ "Great Britain, on foot, killed or badly hurt, morning": {
+  "log": 0.6404272279255449,
+  "se": 0.17361332940027774,
+  "counting": 0.1611010227019365,
+  "n_ahead": 1280,
+  "n_not": 7865,
+  "share_lit": 0.8871788848871788
+ },
+ "Great Britain, nobody on foot, killed, evening": {
+  "log": 0.044414832532806835,
+  "se": 0.1765911965772938,
+  "counting": 0.1765911965772938,
+  "n_ahead": 2904,
+  "n_not": 2410,
+  "share_lit": 0.46369856829060285
+ },
+ "Great Britain, nobody on foot, killed, morning": {
+  "log": 0.11031328588013486,
+  "se": 0.20063395276467885,
+  "counting": 0.20063395276467885,
+  "n_ahead": 1180,
+  "n_not": 1787,
+  "share_lit": 0.4510496450885678
+ },
+ "Great Britain, nobody on foot, badly hurt, nobody killed, evening": {
+  "log": -0.1892858171005381,
+  "se": 0.060805101571091334,
+  "counting": 0.048669671923776615,
+  "n_ahead": 38498,
+  "n_not": 35646,
+  "share_lit": 0.6728397264022229
+ },
+ "Great Britain, nobody on foot, badly hurt, nobody killed, morning": {
+  "log": -0.13045781203126514,
+  "se": 0.08171023307505651,
+  "counting": 0.0653827581197497,
+  "n_ahead": 9033,
+  "n_not": 25136,
+  "share_lit": 0.6262561914844316
+ },
+ "Great Britain, nobody on foot, slightly hurt, evening": {
+  "log": -0.20030733700492429,
+  "se": 0.028002934999574507,
+  "counting": 0.022035539651825736,
+  "n_ahead": 166223,
+  "n_not": 184304,
+  "share_lit": 0.7778742416954304
+ },
+ "Great Britain, nobody on foot, slightly hurt, morning": {
+  "log": -0.19406779687367928,
+  "se": 0.0502705619106709,
+  "counting": 0.03180371846320454,
+  "n_ahead": 32924,
+  "n_not": 153069,
+  "share_lit": 0.7154880977270921
+ },
+ "Great Britain, nobody on foot, killed or badly hurt, evening": {
+  "log": -0.17407169841932904,
+  "se": 0.056926413075131646,
+  "counting": 0.04689698151434706,
+  "n_ahead": 41402,
+  "n_not": 38056,
+  "share_lit": 0.6588527632996386
+ },
+ "Great Britain, nobody on foot, killed or badly hurt, morning": {
+  "log": -0.10861427143885355,
+  "se": 0.07850463634200303,
+  "counting": 0.06208870820358576,
+  "n_ahead": 10213,
+  "n_not": 26923,
+  "share_lit": 0.612257973497666
+ },
+ "Continental Europe and Israel, killed, evening": {
+  "log": -0.8600362284219734,
+  "se": 0.21889135048188865,
+  "counting": 0.15925423867766103,
+  "n_ahead": 4722,
+  "n_not": 5920,
+  "share_lit": 0.17638689846838665
+ },
+ "Continental Europe and Israel, killed, morning": {
+  "log": 0.25551142204132044,
+  "se": 0.2041230962016125,
+  "counting": 0.19387703840914997,
+  "n_ahead": 3695,
+  "n_not": 2625,
+  "share_lit": 0.1774601114190278
+ },
+ "Continental Europe and Israel, badly hurt, nobody killed, evening": {
+  "log": -0.4754737057104743,
+  "se": 0.06687057974780942,
+  "counting": 0.06398073345112255,
+  "n_ahead": 26862,
+  "n_not": 28304,
+  "share_lit": 0.3478871850197149
+ },
+ "Continental Europe and Israel, badly hurt, nobody killed, morning": {
+  "log": 0.19534883038033868,
+  "se": 0.09810329348751141,
+  "counting": 0.08533323017299849,
+  "n_ahead": 13342,
+  "n_not": 14598,
+  "share_lit": 0.3271050430092635
+ },
+ "Continental Europe and Israel, slightly hurt, evening": {
+  "log": -0.21289683449999583,
+  "se": 0.0673296364543186,
+  "counting": 0.0673296364543186,
+  "n_ahead": 23138,
+  "n_not": 26938,
+  "share_lit": 0.7001288350051392
+ },
+ "Continental Europe and Israel, slightly hurt, morning": {
+  "log": 0.02421852509424647,
+  "se": 0.0968876867353041,
+  "counting": 0.09176067027189386,
+  "n_ahead": 10849,
+  "n_not": 19029,
+  "share_lit": 0.6673594152122405
+ },
+ "Continental Europe and Israel, killed or badly hurt, evening": {
+  "log": -0.5166046494307106,
+  "se": 0.059329577671303965,
+  "counting": 0.058854606968528254,
+  "n_ahead": 31584,
+  "n_not": 34224,
+  "share_lit": 0.32015338290630563
+ },
+ "Continental Europe and Israel, killed or badly hurt, morning": {
+  "log": 0.21586265697611792,
+  "se": 0.08433609741782767,
+  "counting": 0.07711779149766552,
+  "n_ahead": 17037,
+  "n_not": 17223,
+  "share_lit": 0.2994997900130496
+ },
+ "Continental Europe and Israel, on foot, killed, evening": {
+  "log": -2.1433889122686223,
+  "se": 0.9770695189930801,
+  "counting": 0.4319510286286986,
+  "n_ahead": 524,
+  "n_not": 2640,
+  "share_lit": 0.19390488414690793
+ },
+ "Continental Europe and Israel, on foot, killed, morning": {
+  "log": 1.8691367203567817,
+  "se": 0.5915082055793318,
+  "counting": 0.5915082055793318,
+  "n_ahead": 689,
+  "n_not": 440,
+  "share_lit": 0.2357713412806933
+ },
+ "Continental Europe and Israel, on foot, badly hurt, nobody killed, evening": {
+  "log": -0.8589547697498452,
+  "se": 0.21456463810996512,
+  "counting": 0.13869399973750832,
+  "n_ahead": 4170,
+  "n_not": 10820,
+  "share_lit": 0.38756253317954037
+ },
+ "Continental Europe and Israel, on foot, badly hurt, nobody killed, morning": {
+  "log": 0.6772815867505447,
+  "se": 0.20885112554343893,
+  "counting": 0.20885112554343893,
+  "n_ahead": 2136,
+  "n_not": 3305,
+  "share_lit": 0.4172238431558728
+ },
+ "Continental Europe and Israel, on foot, slightly hurt, evening": {
+  "log": -0.3218048348807239,
+  "se": 0.1550307461026607,
+  "counting": 0.1550307461026607,
+  "n_ahead": 3337,
+  "n_not": 7308,
+  "share_lit": 0.7917325774768517
+ },
+ "Continental Europe and Israel, on foot, slightly hurt, morning": {
+  "log": 0.2204046036674786,
+  "se": 0.310847651549637,
+  "counting": 0.25474492356702944,
+  "n_ahead": 1391,
+  "n_not": 3773,
+  "share_lit": 0.8124254248736211
+ },
+ "Continental Europe and Israel, on foot, killed or badly hurt, evening": {
+  "log": -1.0251392050459356,
+  "se": 0.3014427897688311,
+  "counting": 0.12816566283760206,
+  "n_ahead": 4694,
+  "n_not": 13460,
+  "share_lit": 0.3538105886197051
+ },
+ "Continental Europe and Israel, on foot, killed or badly hurt, morning": {
+  "log": 0.8306911259146117,
+  "se": 0.1842717011665848,
+  "counting": 0.1842717011665848,
+  "n_ahead": 2825,
+  "n_not": 3745,
+  "share_lit": 0.3860427359082202
+ },
+ "Continental Europe and Israel, nobody on foot, killed, evening": {
+  "log": -0.5122079626478937,
+  "se": 0.18394395935027155,
+  "counting": 0.18394395935027155,
+  "n_ahead": 4198,
+  "n_not": 3280,
+  "share_lit": 0.16897490238830623
+ },
+ "Continental Europe and Israel, nobody on foot, killed, morning": {
+  "log": -0.07515471071133067,
+  "se": 0.24060348428187175,
+  "counting": 0.22650769731366666,
+  "n_ahead": 3006,
+  "n_not": 2185,
+  "share_lit": 0.16477789633256654
+ },
+ "Continental Europe and Israel, nobody on foot, badly hurt, nobody killed, evening": {
+  "log": -0.35019636776291574,
+  "se": 0.08980609457340881,
+  "counting": 0.07389257445547576,
+  "n_ahead": 22692,
+  "n_not": 17484,
+  "share_lit": 0.3330839823883981
+ },
+ "Continental Europe and Israel, nobody on foot, badly hurt, nobody killed, morning": {
+  "log": 0.08885715467304357,
+  "se": 0.09494059813124649,
+  "counting": 0.09494059813124649,
+  "n_ahead": 11206,
+  "n_not": 11293,
+  "share_lit": 0.3053113458850491
+ },
+ "Continental Europe and Israel, nobody on foot, slightly hurt, evening": {
+  "log": -0.17906158248263002,
+  "se": 0.07636087385511911,
+  "counting": 0.07495922599560417,
+  "n_ahead": 19801,
+  "n_not": 19630,
+  "share_lit": 0.6753990072398941
+ },
+ "Continental Europe and Israel, nobody on foot, slightly hurt, morning": {
+  "log": -0.0003260490986963618,
+  "se": 0.09886108926631772,
+  "counting": 0.09886108926631772,
+  "n_ahead": 9458,
+  "n_not": 15256,
+  "share_lit": 0.6370478155565243
+ },
+ "Continental Europe and Israel, nobody on foot, killed or badly hurt, evening": {
+  "log": -0.363256847572299,
+  "se": 0.07509978849031923,
+  "counting": 0.06801910468699111,
+  "n_ahead": 26890,
+  "n_not": 20764,
+  "share_lit": 0.30733152298854316
+ },
+ "Continental Europe and Israel, nobody on foot, killed or badly hurt, morning": {
+  "log": 0.08721140268430606,
+  "se": 0.08641904345365951,
+  "counting": 0.08641904345365951,
+  "n_ahead": 14212,
+  "n_not": 13478,
+  "share_lit": 0.2789657649306635
+ }
+}

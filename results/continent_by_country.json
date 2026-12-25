@@ -1,0 +1,335 @@
+{
+ "France": {
+  "first": 2005,
+  "last": 2025,
+  "killed, crashes": 70859,
+  "killed or badly hurt, crashes": 529883,
+  "killed, evening": {
+   "log": -0.47527897384708767,
+   "se": 0.23217671744475976,
+   "counting": 0.23217671744475976,
+   "n_ahead": 1844,
+   "n_not": 2316,
+   "share_lit": 0.3695171753316222
+  },
+  "killed, morning": {
+   "log": 0.08508999476527408,
+   "se": 0.2946953174700077,
+   "counting": 0.2946953174700077,
+   "n_ahead": 1635,
+   "n_not": 1163,
+   "share_lit": 0.3193460638578941
+  },
+  "killed or badly hurt, evening": {
+   "log": -0.47494190507844,
+   "se": 0.08294318386971557,
+   "counting": 0.08294318386971557,
+   "n_ahead": 15521,
+   "n_not": 18177,
+   "share_lit": 0.548552600729645
+  },
+  "killed or badly hurt, morning": {
+   "log": 0.1873088852883198,
+   "se": 0.11354206207235348,
+   "counting": 0.11354206207235348,
+   "n_ahead": 8878,
+   "n_not": 9331,
+   "share_lit": 0.47641102180377554
+  }
+ },
+ "Poland": {
+  "first": 2007,
+  "last": 2024,
+  "killed, crashes": 50164,
+  "killed or badly hurt, crashes": 207343,
+  "killed, evening": {
+   "log": -1.1979378593994587,
+   "se": 0.2867390125581737,
+   "counting": 0.2867390125581737,
+   "n_ahead": 1343,
+   "n_not": 1953,
+   "share_lit": 0.0
+  },
+  "killed, morning": {
+   "log": 0.6145857285300097,
+   "se": 0.34148582177397124,
+   "counting": 0.34148582177397124,
+   "n_ahead": 957,
+   "n_not": 663,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, evening": {
+   "log": -0.7206480149192231,
+   "se": 0.14519604400375946,
+   "counting": 0.13599092263132928,
+   "n_ahead": 6273,
+   "n_not": 7064,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": {
+   "log": 0.41327428097391306,
+   "se": 0.16130615575974472,
+   "counting": 0.16130615575974472,
+   "n_ahead": 3089,
+   "n_not": 3161,
+   "share_lit": 0.0
+  }
+ },
+ "Belgium": {
+  "first": 2005,
+  "last": 2025,
+  "killed, crashes": 14506,
+  "killed or badly hurt, crashes": 93351,
+  "killed, evening": {
+   "log": -0.2505845253273241,
+   "se": 0.9218688326651568,
+   "counting": 0.6959735258043102,
+   "n_ahead": 388,
+   "n_not": 396,
+   "share_lit": 0.39314902195592927
+  },
+  "killed, morning": {
+   "log": 0.058912140213108546,
+   "se": 0.9747702727903862,
+   "counting": 0.9747702727903862,
+   "n_ahead": 291,
+   "n_not": 205,
+   "share_lit": 0.4100195188075304
+  },
+  "killed or badly hurt, evening": {
+   "log": -0.40530180029046087,
+   "se": 0.26973987384557324,
+   "counting": 0.22346538994311674,
+   "n_ahead": 2488,
+   "n_not": 2601,
+   "share_lit": 0.41601774525164525
+  },
+  "killed or badly hurt, morning": {
+   "log": -0.14822053566582913,
+   "se": 0.2711556438149585,
+   "counting": 0.2711556438149585,
+   "n_ahead": 1615,
+   "n_not": 1447,
+   "share_lit": 0.437784662916721
+  }
+ },
+ "Czechia": {
+  "first": 2007,
+  "last": 2025,
+  "killed, crashes": 10606,
+  "killed or badly hurt, crashes": 51448,
+  "killed, evening": {
+   "log": -1.5544123753024353,
+   "se": 0.7305611539604319,
+   "counting": 0.7305611539604319,
+   "n_ahead": 271,
+   "n_not": 286,
+   "share_lit": 0.0
+  },
+  "killed, morning": {
+   "log": -0.29372951751757786,
+   "se": 0.6464968766402571,
+   "counting": 0.6464968766402571,
+   "n_ahead": 219,
+   "n_not": 148,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, evening": {
+   "log": -0.9203342639820896,
+   "se": 0.35262978440759923,
+   "counting": 0.30417235536088055,
+   "n_ahead": 1598,
+   "n_not": 1358,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": {
+   "log": -0.39796883335290373,
+   "se": 0.3534877285890481,
+   "counting": 0.3365914473516731,
+   "n_ahead": 904,
+   "n_not": 806,
+   "share_lit": 0.0
+  }
+ },
+ "Portugal": {
+  "first": 2004,
+  "last": 2018,
+  "killed, crashes": 9309,
+  "killed or badly hurt, crashes": 41236,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": -0.32050483243829775,
+   "se": 0.3417149912683896,
+   "counting": 0.3160630014185196,
+   "n_ahead": 1487,
+   "n_not": 1483,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": {
+   "log": 0.21718119639144431,
+   "se": 0.5111752003022615,
+   "counting": 0.5111752003022615,
+   "n_ahead": 626,
+   "n_not": 688,
+   "share_lit": 0.0
+  }
+ },
+ "Slovenia": {
+  "first": 1995,
+  "last": 2024,
+  "killed, crashes": 5386,
+  "killed or badly hurt, crashes": 39488,
+  "killed, evening": {
+   "log": -1.9810944978680418,
+   "se": 0.8314342608573932,
+   "counting": 0.8314342608573932,
+   "n_ahead": 199,
+   "n_not": 176,
+   "share_lit": 0.0
+  },
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": -0.5169865746749398,
+   "se": 0.24025151075882153,
+   "counting": 0.1991949191984508,
+   "n_ahead": 1603,
+   "n_not": 1006,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": {
+   "log": 0.6595465036201421,
+   "se": 0.28208487465417686,
+   "counting": 0.28208487465417686,
+   "n_ahead": 605,
+   "n_not": 487,
+   "share_lit": 0.0
+  }
+ },
+ "Israel": {
+  "first": 2013,
+  "last": 2025,
+  "killed, crashes": 4183,
+  "killed or badly hurt, crashes": 31314,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": -0.29355353224060515,
+   "se": 0.35403164983614177,
+   "counting": 0.35403164983614177,
+   "n_ahead": 1060,
+   "n_not": 871,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": {
+   "log": 0.08090782630508786,
+   "se": 0.593665046051209,
+   "counting": 0.593665046051209,
+   "n_ahead": 355,
+   "n_not": 418,
+   "share_lit": 0.0
+  }
+ },
+ "Catalonia": {
+  "first": 2010,
+  "last": 2023,
+  "killed, crashes": 3072,
+  "killed or badly hurt, crashes": 24332,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": -0.36439279560014587,
+   "se": 0.38769436856238054,
+   "counting": 0.38769436856238054,
+   "n_ahead": 761,
+   "n_not": 707,
+   "share_lit": 0.31772069300065575
+  },
+  "killed or badly hurt, morning": {
+   "log": -0.050855916792534255,
+   "se": 0.44071973837039363,
+   "counting": 0.44071973837039363,
+   "n_ahead": 454,
+   "n_not": 429,
+   "share_lit": 0.27791378479176715
+  }
+ },
+ "Rome": {
+  "first": 2006,
+  "last": 2022,
+  "killed, crashes": 2251,
+  "killed or badly hurt, crashes": 6621,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": -0.6095752311781395,
+   "se": 0.7292999526320402,
+   "counting": 0.6788224580897944,
+   "n_ahead": 190,
+   "n_not": 208,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": null
+ },
+ "Slovakia": {
+  "first": 2012,
+  "last": 2025,
+  "killed, crashes": 1979,
+  "killed or badly hurt, crashes": 7548,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": 1.2510285210655985,
+   "se": 0.73365284234693,
+   "counting": 0.73365284234693,
+   "n_ahead": 185,
+   "n_not": 278,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": null
+ },
+ "Lithuania": {
+  "first": 2013,
+  "last": 2023,
+  "killed, crashes": 1803,
+  "killed or badly hurt, crashes": 1803,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": null,
+  "killed or badly hurt, morning": null
+ },
+ "Estonia": {
+  "first": 2011,
+  "last": 2025,
+  "killed, crashes": 902,
+  "killed or badly hurt, crashes": 902,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": null,
+  "killed or badly hurt, morning": null
+ },
+ "Madrid": {
+  "first": 2010,
+  "last": 2025,
+  "killed, crashes": 467,
+  "killed or badly hurt, crashes": 11961,
+  "killed, evening": null,
+  "killed, morning": null,
+  "killed or badly hurt, evening": {
+   "log": -0.5814698236396457,
+   "se": 0.646395719782415,
+   "counting": 0.6194706709151228,
+   "n_ahead": 339,
+   "n_not": 344,
+   "share_lit": 0.0
+  },
+  "killed or badly hurt, morning": {
+   "log": 0.743558150158125,
+   "se": 0.7085003778712804,
+   "counting": 0.7085003778712804,
+   "n_ahead": 233,
+   "n_not": 219,
+   "share_lit": 0.0
+  }
+ }
+}

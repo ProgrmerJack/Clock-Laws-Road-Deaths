@@ -1,0 +1,1 @@
+Written by the pipeline. `log` and `se` are on the logarithmic scale: change in per cent = 100 (exp(log) − 1), 95% interval = log ± 1.96 se. Which file belongs to which figure or table is listed in the main README; every number of the paper is in `docs/FINDINGS.md`.

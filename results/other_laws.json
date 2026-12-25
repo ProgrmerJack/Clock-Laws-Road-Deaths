@@ -1,0 +1,240 @@
+{
+ "killed_a_year": 36830.375,
+ "killed_a_year_on_standard_days_1998_1999": 16451.5,
+ "share_june_to_august": 0.3964928981186904,
+ "share_december_to_february": 0.693197121454423,
+ "DST all year, effects of United States": {
+  "around sunset": {
+   "killed_now": 1717.125,
+   "change": -467.86052840002975,
+   "low": -578.5455585607144,
+   "high": -346.41544456563327
+  },
+  "late evening": {
+   "killed_now": 2499.5,
+   "change": 247.65856100376902,
+   "low": 95.78948644400893,
+   "high": 408.4145886098496
+  },
+  "rest of the night": {
+   "killed_now": 3202.0,
+   "change": 45.06891803009941,
+   "low": -145.2432952269425,
+   "high": 247.22987883654196
+  },
+  "around sunrise": {
+   "killed_now": 795.625,
+   "change": 170.7912844649364,
+   "low": 110.82856297543978,
+   "high": 234.72059411215898
+  },
+  "forenoon": {
+   "killed_now": 859.625,
+   "change": 39.166403775162756,
+   "low": -11.236194174683382,
+   "high": 92.56340931578625
+  },
+  "midday and afternoon": {
+   "killed_now": 2807.125,
+   "change": 11.974367835917143,
+   "low": -101.0014278828218,
+   "high": 129.66669998698794
+  },
+  "around sunset and sunrise": {
+   "killed_now": 2512.75,
+   "change": -327.5846975363717,
+   "low": -413.573206503487,
+   "high": -238.07384414486341
+  },
+  "all other hours": {
+   "killed_now": 9368.25,
+   "change": 311.1275904360407,
+   "low": -29.51380154929431,
+   "high": 664.1942780361039
+  },
+  "all": {
+   "killed_now": 11881.0,
+   "change": 24.92771631445894,
+   "low": -279.00920471706513,
+   "high": 336.8268615535486
+  }
+ },
+ "DST all year, effects of all countries": {
+  "around sunset": {
+   "killed_now": 1717.125,
+   "change": -491.6668060622585,
+   "low": -558.0952256926892,
+   "high": -421.4311201886169
+  },
+  "late evening": {
+   "killed_now": 2499.5,
+   "change": 197.60661553690247,
+   "low": 115.69125133678877,
+   "high": 282.08780618990227
+  },
+  "rest of the night": {
+   "killed_now": 3202.0,
+   "change": 53.6280505114236,
+   "low": -92.30252129325461,
+   "high": 206.40679064535558
+  },
+  "around sunrise": {
+   "killed_now": 795.625,
+   "change": 122.5187983033844,
+   "low": 56.97752097310501,
+   "high": 193.09836596053492
+  },
+  "forenoon": {
+   "killed_now": 859.625,
+   "change": 34.2070702565082,
+   "low": -7.363725670840847,
+   "high": 77.80556722588067
+  },
+  "midday and afternoon": {
+   "killed_now": 2807.125,
+   "change": 38.9782246026122,
+   "low": -43.44348506074111,
+   "high": 123.85800991147964
+  },
+  "around sunset and sunrise": {
+   "killed_now": 2512.75,
+   "change": -353.7187970214452,
+   "low": -421.1869038766274,
+   "high": -284.07435350634626
+  },
+  "all other hours": {
+   "killed_now": 9368.25,
+   "change": 346.7132209525506,
+   "low": 154.7882757766708,
+   "high": 542.506173744702
+  },
+  "all": {
+   "killed_now": 11881.0,
+   "change": -0.804099369033808,
+   "low": -225.82073347871454,
+   "high": 228.55673953306018
+  }
+ },
+ "standard time all year, effects of United States": {
+  "around sunset": {
+   "killed_now": 2398.5,
+   "change": 898.2593380969871,
+   "low": 606.165938288344,
+   "high": 1218.748092319098
+  },
+  "late evening": {
+   "killed_now": 5562.75,
+   "change": -501.48640117821896,
+   "low": -781.2843821783446,
+   "high": -205.31542569708128
+  },
+  "rest of the night": {
+   "killed_now": 4022.875,
+   "change": -55.837011223749705,
+   "low": -288.346945191149,
+   "high": 191.14888024085232
+  },
+  "around sunrise": {
+   "killed_now": 1737.125,
+   "change": -306.9958720639884,
+   "low": -395.730339778305,
+   "high": -212.39153920555248
+  },
+  "forenoon": {
+   "killed_now": 1736.75,
+   "change": -75.68191181046288,
+   "low": -168.83160890890136,
+   "high": 23.00178891905315
+  },
+  "midday and afternoon": {
+   "killed_now": 9491.375,
+   "change": -40.31543436011429,
+   "low": -419.06794908009715,
+   "high": 354.2493171593454
+  },
+  "around sunset and sunrise": {
+   "killed_now": 4135.625,
+   "change": 619.9839724809138,
+   "low": 432.84585331288974,
+   "high": 814.7878241818154
+  },
+  "all other hours": {
+   "killed_now": 20813.75,
+   "change": -669.0235838962078,
+   "low": -1377.9666521287804,
+   "high": 65.7790169828889
+  },
+  "all": {
+   "killed_now": 24949.375,
+   "change": -52.23708366470775,
+   "low": -687.8162355874125,
+   "high": 599.9923116443124
+  }
+ },
+ "standard time all year, effects of all countries": {
+  "around sunset": {
+   "killed_now": 2398.5,
+   "change": 962.3036021743214,
+   "low": 780.1245012591575,
+   "high": 1154.9240826223972
+  },
+  "late evening": {
+   "killed_now": 5562.75,
+   "change": -407.5612711213059,
+   "low": -564.1324499593197,
+   "high": -246.0858294951681
+  },
+  "rest of the night": {
+   "killed_now": 4022.875,
+   "change": -66.26645929876801,
+   "low": -243.61784520450811,
+   "high": 119.40759764902477
+  },
+  "around sunrise": {
+   "killed_now": 1737.125,
+   "change": -231.80515720527754,
+   "low": -339.26172933449527,
+   "high": -116.08818140420101
+  },
+  "forenoon": {
+   "killed_now": 1736.75,
+   "change": -66.46564969518461,
+   "low": -144.1480826461975,
+   "high": 15.005903640171093
+  },
+  "midday and afternoon": {
+   "killed_now": 9491.375,
+   "change": -129.98718505344212,
+   "low": -401.08824065106916,
+   "high": 149.19896007896298
+  },
+  "around sunset and sunrise": {
+   "killed_now": 4135.625,
+   "change": 677.5484754058666,
+   "low": 527.1404118710677,
+   "high": 832.8082918336354
+  },
+  "all other hours": {
+   "killed_now": 20813.75,
+   "change": -742.8131366506171,
+   "low": -1139.3265736566268,
+   "high": -338.30846644202103
+  },
+  "all": {
+   "killed_now": 24949.375,
+   "change": 1.6886738958726542,
+   "low": -470.89649324418843,
+   "high": 483.3976409542713
+  }
+ },
+ "DST all year, by whole winters of other countries": {
+  "change": 7.867927575690871,
+  "low": -422.0783181544524,
+  "high": 453.94603800915445
+ },
+ "first week after the clock goes forward": {
+  "change": 29.179831029894487,
+  "low": 8.090396276118263,
+  "high": 50.890126820612466
+ }
+}

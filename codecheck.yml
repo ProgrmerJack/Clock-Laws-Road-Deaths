@@ -1,0 +1,122 @@
+# Manifest for an independent code check (CODECHECK-style; https://codecheck.org.uk).
+# A checker follows step 2 (tables on Zenodo) or step 3 (files of the agencies) of the README and compares these outputs.
+version: https://codecheck.org.uk/spec/config/1.0/
+paper:
+  title: Daylight saving time shifts road deaths but changes their number far less than darkness does
+  authors:
+    - name: Abduxoliq Ashuraliyev
+      ORCID: 0009-0003-5482-5526
+  reference: (to be added on publication)
+manifest:
+  - file: results/table1_fatal_crashes.csv
+    comment: Fatal crashes and people killed by country (Extended Data Table 1)
+  - file: results/countries.json
+    comment: The two hours in all countries and together (Fig. 2a,b)
+  - file: results/events.json
+    comment: Every change of a clock law (Extended Data Table 2)
+  - file: results/years.json
+    comment: Six large changes year by year (Extended Data Fig. 2a-f)
+  - file: results/profile.json
+    comment: Intervals of 20 minutes from sunset and sunrise (Fig. 2c,d, Extended Data Fig. 1)
+  - file: results/checks.json
+    comment: Other reference hours, days, areas; time since the change (Extended Data Fig. 2)
+  - file: results/made_up.json
+    comment: 200 placebo changes in Russian regions without one
+  - file: results/hours_seasons.json
+    comment: Clock time, season, people on foot (Fig. 3a-c)
+  - file: results/people.json
+    comment: Road users, ages, women and men in Brazil and Mexico (Fig. 3c)
+  - file: results/street_lighting.json
+    comment: The light evening hour by the share of lit streets (Extended Data Fig. 3)
+  - file: results/severity.json
+    comment: Fatal crashes and crashes with injuries (Fig. 3d)
+  - file: results/numbers.json
+    comment: The two hours counted as numbers (abstract, Fig. 2, Extended Data Fig. 2)
+  - file: results/steps.json
+    comment: The step at 452 switches of the clock, by part of the day and over the whole day (abstract, Figs. 1b,c and 4)
+  - file: results/steps_made_up.json
+    comment: The same at dates without a switch (Extended Data Fig. 4a)
+  - file: results/april.json
+    comment: April since the American law of 1987 (Supplementary Note 3)
+  - file: results/registers.json
+    comment: Road deaths by month in 26 countries (abstract, Fig. 4d, Extended Data Fig. 6, Supplementary Table 2)
+  - file: results/registers_on_foot.json
+    comment: The same for people on foot and for all others (Supplementary Note 3)
+  - file: results/registers_midday.json
+    comment: The models of the registers for crashes at midday, a check (Extended Data Fig. 4b, Supplementary Note 3)
+  - file: results/whole_day.json
+    comment: Switches and registers together, and their correlation (Methods, Supplementary Note 3)
+  - file: results/injuries.json
+    comment: All crashes with somebody hurt at the switches (Fig. 4d, Supplementary Note 3)
+  - file: results/weekly_counts.json
+    comment: Plain counts of fatal crashes by week from the switch (Fig. 4a)
+  - file: results/season_model.json
+    comment: The step at the switches with the season learned from all years (Extended Data Fig. 4b,c, Supplementary Note 3)
+  - file: results/season_model_made_up.json
+    comment: The same model at dates without a switch, against straight lines (Supplementary Note 3)
+  - file: results/steps_odd_even.json
+    comment: Steps at dates without a switch in odd and in even years (Supplementary Note 3)
+  - file: results/steps_smooth_season.json
+    comment: False step of the straight lines in a smooth season without an effect of the clock (Supplementary Note 3)
+  - file: results/winters.json
+    comment: Whole winters with the clock ahead (Figs. 4d and 5, Supplementary Table 3)
+  - file: results/winter_two_hours.json
+    comment: What the deaths of a winter would change by if only the two hours changed (Supplementary Note 7)
+  - file: results/windows.json
+    comment: All other hours with other windows, without midday, against midday, with curved lines (Extended Data Fig. 4c)
+  - file: results/new_laws.json
+    comment: The weeks that the US laws of 1987 and 2007 added to DST, by part of the day (Fig. 4d, Extended Data Fig. 4c, Supplementary Note 3)
+  - file: results/equal_days.json
+    comment: The same days of the year in Great Britain and on the continent, by part of the day (Extended Data Fig. 4c, Supplementary Note 3)
+  - file: results/moved_for_good.json
+    comment: Ten Russian regions ahead for good, level of fatal crashes by period (Supplementary Note 7)
+  - file: results/morocco_hours.json
+    comment: Yearly tables of Morocco by hour of the clock before and after the law of 2018 (Supplementary Note 8)
+  - file: results/table1_continent.csv
+    comment: Fatal crashes in continental Europe and Israel by country (Extended Data Table 1)
+  - file: results/continent_by_country.json
+    comment: The countries of the continent one by one (Supplementary Table 4)
+  - file: results/first_dark_hour.json
+    comment: Share of the first hour after sunset in all fatal crashes (Discussion)
+  - file: results/darkness.json
+    comment: Fatal crashes in the dark and the part added by the dark, by country (abstract, Fig. 6a, Supplementary Note 9)
+  - file: results/darkness_by_place.json
+    comment: Dark against light in the same week at the same clock time, from places (Fig. 6b,c, Supplementary Note 9)
+  - file: results/nights.json
+    comment: The same at night, by the height of the sun, in Russia, Kazakhstan, Great Britain, the United States and Norway (Fig. 6d, Supplementary Note 9)
+  - file: results/nights_traffic.json
+    comment: Vehicles in dark and light nights in Norway (Supplementary Note 9)
+  - file: results/other_hours.json
+    comment: Hours whose light no law changed, each part against the others
+  - file: results/traffic.json
+    comment: Traffic in the United States around the switch (Fig. 4c)
+  - file: results/traffic_europe.json
+    comment: Traffic in Norway, England and Germany around the switch (Fig. 4c, Supplementary Note 6)
+  - file: results/walkers.json
+    comment: People on foot and on bicycles at automatic counters (Supplementary Note 6)
+  - file: results/totals.json
+    comment: Weeks compared between years, all fatal crashes (Extended Data Fig. 4b, Supplementary Note 3)
+  - file: results/totals_midday.json
+    comment: The same for midday and afternoon (Supplementary Note 3)
+  - file: results/other_laws.json
+    comment: Other laws in the United States, whole day (Extended Data Table 3)
+  - file: results/end_of_dst.json
+    comment: Mexico 2022 and Brazil 2019, deaths (Extended Data Table 4)
+  - file: results/end_of_dst_choices.json
+    comment: The same under other choices (Extended Data Table 4)
+  - file: results/end_of_dst_balance.json
+    comment: Deaths a season in the two hours
+  - file: results/mexico_places.json
+    comment: Mexico against places with an unchanged summer clock (Supplementary Note 2)
+  - file: results/police.json
+    comment: Police records of Brazil's highways, Mexico's cities and California (Fig. 3d)
+  - file: results/since_the_law.json
+    comment: Periods since the law
+  - file: results/legal_time.json
+    comment: Checks of the recorded times (Supplementary Note 1)
+  - file: results/sleepiness.json
+    comment: Crashes of sleeping drivers (Extended Data Fig. 5, Supplementary Note 4)
+  - file: results/serious_by_hour.json
+    comment: Serious crashes by hour and the part of sleepiness (Extended Data Fig. 5c)
+  - file: docs/FINDINGS.md
+    comment: Every number of the paper with its result file

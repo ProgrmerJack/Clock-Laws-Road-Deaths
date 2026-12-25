@@ -1,0 +1,62 @@
+{
+ "United States": {
+  "share": 0.06568662161034262,
+  "crashes": 120411,
+  "on_foot": 0.2998978498642151,
+  "on_foot_other_hours": 0.14941478435828298
+ },
+ "Mexico": {
+  "share": 0.06394836846573104,
+  "crashes": 16121,
+  "on_foot": 0.34532597233422246,
+  "on_foot_other_hours": 0.29887741394142553
+ },
+ "Brazil": {
+  "share": 0.08033450393892964,
+  "crashes": 23699,
+  "on_foot": 0.19418540866703238,
+  "on_foot_other_hours": 0.15454562208584435
+ },
+ "Uruguay": {
+  "share": 0.07021943573667712,
+  "crashes": 224,
+  "on_foot": 0.26785714285714285,
+  "on_foot_other_hours": 0.16790289952798382
+ },
+ "Australia": {
+  "share": 0.05791321795836468,
+  "crashes": 2309,
+  "on_foot": 0.32654828930272845,
+  "on_foot_other_hours": 0.1671680732674849
+ },
+ "Russia": {
+  "share": 0.07346982513243991,
+  "crashes": 10970,
+  "on_foot": 0.43281677301731997,
+  "on_foot_other_hours": 0.29885863397497525
+ },
+ "Kazakhstan": {
+  "share": 0.06298721546616776,
+  "crashes": 1616,
+  "on_foot": 0.46163366336633666,
+  "on_foot_other_hours": 0.34987520798668886
+ },
+ "Great Britain": {
+  "share": 0.0638623954898124,
+  "crashes": 9334,
+  "on_foot": 0.4282194128990786,
+  "on_foot_other_hours": 0.30421563468397356
+ },
+ "Continental Europe and Israel": {
+  "share": 0.06603934017345955,
+  "crashes": 11650,
+  "on_foot": 0.37004291845493564,
+  "on_foot_other_hours": 0.20647608642874485
+ },
+ "all": {
+  "share": 0.06721907088723394,
+  "crashes": 196334,
+  "on_foot": 0.3101653305082156,
+  "on_foot_other_hours": 0.1837180314438677
+ }
+}

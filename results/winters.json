@@ -1,0 +1,4944 @@
+{
+ "together": {
+  "log": 0.0006620085468721327,
+  "se": 0.018792796552729467,
+  "tau": 0.0,
+  "Q": 15.904172628982064,
+  "k": 19,
+  "cases": 19,
+  "countries": 13,
+  "winters_ahead": 54,
+  "deaths_ahead": 53903
+ },
+ "with_shortage": {
+  "log": 0.00016397114709818816,
+  "se": 0.018407080766682467,
+  "tau": 0.0,
+  "Q": 15.92629204933624,
+  "k": 21,
+  "cases": 21,
+  "countries": 15,
+  "winters_ahead": 56,
+  "deaths_ahead": 60842
+ },
+ "made_up": {
+  "changes": 94,
+  "against_error": 1.1677468599276755
+ },
+ "plain": {
+  "log": 0.004292622937445055,
+  "se": 0.018792796552729467,
+  "tau": 0.0,
+  "Q": 14.069549653419287,
+  "k": 19
+ },
+ "cases": {
+  "United States, 1973/74": {
+   "first": 1974,
+   "log": -0.000794834275113343,
+   "scatter": 0.1543399364314455,
+   "own_error": 0.1311820177542094,
+   "against the winters before": 0.03846305305961175,
+   "against the winters after": -0.05968166527720098,
+   "winters_ahead": 1,
+   "winters_not": 10,
+   "deaths_ahead": 5104,
+   "deaths": 66419,
+   "plain": -0.15962549202894305,
+   "range": [
+    1968,
+    1978
+   ],
+   "ahead": [
+    1974
+   ],
+   "se": 0.18022997612925754,
+   "record": "United States"
+  },
+  "Armenia, 1995/96": {
+   "first": 1996,
+   "log": 0.05168892222462984,
+   "scatter": 0.2505289949752108,
+   "own_error": 0.22536898234916744,
+   "against the winters before": 0.05168892222462984,
+   "winters_ahead": 1,
+   "winters_not": 2,
+   "deaths_ahead": 104,
+   "deaths": 280,
+   "plain": 0.10121992034662425,
+   "range": [
+    1994,
+    1996
+   ],
+   "ahead": [
+    1996
+   ],
+   "se": 0.2925544472031388,
+   "record": "Armenia"
+  },
+  "Belarus, since 2011": {
+   "first": 2012,
+   "log": 0.0719018391836983,
+   "scatter": 0.09652482649309051,
+   "own_error": 0.08757239620214599,
+   "against the winters before": 0.0719018391836983,
+   "winters_ahead": 5,
+   "winters_not": 3,
+   "deaths_ahead": 1072,
+   "deaths": 2737,
+   "plain": 0.12942657209758923,
+   "range": [
+    2002,
+    2019
+   ],
+   "ahead": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ],
+   "se": 0.11271656304237014,
+   "record": "Belarus"
+  },
+  "Colombia, 1992/93": {
+   "first": 1993,
+   "log": -0.015327545030862089,
+   "scatter": 0.09070936282602916,
+   "own_error": 0.08766376265255318,
+   "winters_ahead": 1,
+   "winters_not": 1,
+   "deaths_ahead": 1835,
+   "deaths": 3549,
+   "plain": -0.015327545030862089,
+   "range": [
+    1992,
+    1993
+   ],
+   "ahead": [
+    1993
+   ],
+   "se": 0.10592557360613578,
+   "record": "Colombia"
+  },
+  "Georgia, 1996/97": {
+   "first": 1997,
+   "log": 0.043131188185869945,
+   "scatter": 0.16194103081995256,
+   "own_error": 0.14421015923337338,
+   "against the winters after": 0.02270653722208732,
+   "winters_ahead": 1,
+   "winters_not": 7,
+   "deaths_ahead": 161,
+   "deaths": 1429,
+   "plain": 0.03398488442030015,
+   "range": [
+    1996,
+    2003
+   ],
+   "ahead": [
+    1997
+   ],
+   "se": 0.18910613023345052,
+   "record": "Georgia"
+  },
+  "Great Britain, 1968\u20131971": {
+   "first": 1969,
+   "log": 0.05208994458248384,
+   "scatter": 0.04234577163757914,
+   "own_error": 0.03965444746554445,
+   "against the winters before": 0.030556066856994468,
+   "against the winters after": 0.06501027121777747,
+   "winters_ahead": 3,
+   "winters_not": 16,
+   "deaths_ahead": 7808,
+   "deaths": 46998,
+   "plain": 0.029998660293643453,
+   "range": [
+    1963,
+    1981
+   ],
+   "ahead": [
+    1969,
+    1970,
+    1971
+   ],
+   "se": 0.04944914186099746,
+   "record": "Great Britain"
+  },
+  "Jordan, 2012/13": {
+   "first": 2013,
+   "log": 0.007483688385381937,
+   "scatter": 0.13106617173207588,
+   "own_error": 0.12117979830949852,
+   "against the winters before": -0.016867607806414275,
+   "against the winters after": 0.04806918203837551,
+   "winters_ahead": 1,
+   "winters_not": 16,
+   "deaths_ahead": 222,
+   "deaths": 3706,
+   "plain": -0.054178247608107744,
+   "range": [
+    2003,
+    2019
+   ],
+   "ahead": [
+    2013
+   ],
+   "se": 0.15305211048287307,
+   "record": "Jordan"
+  },
+  "Jordan, since 2022": {
+   "first": 2023,
+   "log": 0.11422956715012866,
+   "scatter": 0.13734078959818596,
+   "own_error": 0.1269811192562849,
+   "against the winters before": 0.11422956715012866,
+   "winters_ahead": 1,
+   "winters_not": 6,
+   "deaths_ahead": 169,
+   "deaths": 1228,
+   "plain": 0.1201300552179646,
+   "range": [
+    2014,
+    2023
+   ],
+   "ahead": [
+    2023
+   ],
+   "se": 0.16037927579326922,
+   "record": "Jordan"
+  },
+  "Kyrgyzstan, since 2005": {
+   "first": 2006,
+   "log": -0.07609266163931233,
+   "scatter": 0.17063875867151557,
+   "own_error": 0.15010373644264735,
+   "against the winters before": -0.07609266163931233,
+   "winters_ahead": 1,
+   "winters_not": 10,
+   "deaths_ahead": 364,
+   "deaths": 2478,
+   "plain": 0.04535137330833472,
+   "range": [
+    1996,
+    2014
+   ],
+   "ahead": [
+    2014
+   ],
+   "se": 0.1992628746206187,
+   "record": "Kyrgyzstan"
+  },
+  "Morocco, since 2018": {
+   "first": 2019,
+   "log": 0.10028634018498017,
+   "scatter": 0.08857466939254141,
+   "own_error": 0.05455122737535223,
+   "against the winters before": 0.10028634018498017,
+   "winters_ahead": 3,
+   "winters_not": 5,
+   "deaths_ahead": 3468,
+   "deaths": 9209,
+   "plain": 0.03414131308967672,
+   "range": [
+    2012,
+    2024
+   ],
+   "ahead": [
+    2019,
+    2023,
+    2024
+   ],
+   "se": 0.10343279205227222,
+   "record": "Morocco"
+  },
+  "Namibia, since 2018": {
+   "first": 2018,
+   "log": -0.15840420937569205,
+   "scatter": 0.05797256232032094,
+   "own_error": 0.04927407562422648,
+   "against the winters before": -0.15840420937569205,
+   "winters_ahead": 5,
+   "winters_not": 6,
+   "deaths_ahead": 831,
+   "deaths": 2262,
+   "plain": -0.1461120156156434,
+   "range": [
+    2012,
+    2024
+   ],
+   "ahead": [
+    2018,
+    2019,
+    2022,
+    2023,
+    2024
+   ],
+   "se": 0.06769727761151625,
+   "record": "Namibia"
+  },
+  "Russia, 2011\u20132014": {
+   "first": 2012,
+   "log": -0.00685919480401409,
+   "scatter": 0.03371093750921197,
+   "own_error": 0.029208155208953323,
+   "against the winters before": -0.00685919480401409,
+   "winters_ahead": 3,
+   "winters_not": 7,
+   "deaths_ahead": 24107,
+   "deaths": 86128,
+   "plain": 0.000885746089805739,
+   "range": [
+    2005,
+    2014
+   ],
+   "ahead": [
+    2012,
+    2013,
+    2014
+   ],
+   "se": 0.03936584142160037,
+   "record": "Russia"
+  },
+  "Turkey, 1978\u20131984": {
+   "first": 1985,
+   "log": 0.0441003219155407,
+   "scatter": 0.03965342430822523,
+   "own_error": 0.038392084421905656,
+   "against the winters after": 0.0441003219155407,
+   "winters_ahead": 6,
+   "winters_not": 10,
+   "deaths_ahead": 7585,
+   "deaths": 24376,
+   "plain": 0.04778310556455678,
+   "range": [
+    1979,
+    1994
+   ],
+   "ahead": [
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984
+   ],
+   "se": 0.046305161721309766,
+   "record": "Turkey"
+  },
+  "Turkey, since 2016": {
+   "first": 2017,
+   "log": -0.003992513988949731,
+   "scatter": 0.03965342430822523,
+   "own_error": 0.038392084421905656,
+   "against the winters before": -0.003992513988949731,
+   "winters_ahead": 6,
+   "winters_not": 10,
+   "deaths_ahead": 4683,
+   "deaths": 15106,
+   "plain": 0.017174303872323216,
+   "range": [
+    2007,
+    2025
+   ],
+   "ahead": [
+    2017,
+    2018,
+    2019,
+    2023,
+    2024,
+    2025
+   ],
+   "se": 0.046305161721309766,
+   "record": "Turkey"
+  },
+  "Chile, 2015": {
+   "first": 2015,
+   "log": -0.02439213891017966,
+   "scatter": 0.07553727646261803,
+   "own_error": 0.07047051676879226,
+   "against the winters before": -0.024434309097160156,
+   "against the winters after": -0.0243218552652123,
+   "winters_ahead": 1,
+   "winters_not": 16,
+   "deaths_ahead": 687,
+   "deaths": 12077,
+   "plain": -0.01885706603723858,
+   "range": [
+    2005,
+    2023
+   ],
+   "ahead": [
+    2015
+   ],
+   "se": 0.08820841739671091,
+   "record": "Chile"
+  },
+  "Lithuania, 1999\u20132002": {
+   "first": 1999,
+   "log": -0.08888848825825302,
+   "scatter": 0.18258455574206797,
+   "own_error": 0.17339308041000087,
+   "winters_ahead": 3,
+   "winters_not": 1,
+   "deaths_ahead": 627,
+   "deaths": 868,
+   "plain": 0.004414543089193423,
+   "range": [
+    1999,
+    2002
+   ],
+   "ahead": [
+    2000,
+    2001,
+    2002
+   ],
+   "se": 0.2132125416390895,
+   "record": "Lithuania"
+  },
+  "Mexico, Quintana Roo, 1997/98": {
+   "first": 1998,
+   "log": -0.2577005299097169,
+   "scatter": 0.31774075711729965,
+   "own_error": 0.30352013918684273,
+   "against the winters after": -0.226524309828745,
+   "winters_ahead": 1,
+   "winters_not": 9,
+   "deaths_ahead": 34,
+   "deaths": 544,
+   "plain": -0.2301934891758491,
+   "range": [
+    1997,
+    2008
+   ],
+   "ahead": [
+    1998
+   ],
+   "se": 0.3710407713947689,
+   "record": "Mexico, Quintana Roo"
+  },
+  "Mexico, Quintana Roo, 2015\u20132025": {
+   "first": 2016,
+   "log": 0.15985654975017044,
+   "scatter": 0.14854896199195763,
+   "own_error": 0.14190059225928983,
+   "against the winters before": 0.15985654975017044,
+   "winters_ahead": 7,
+   "winters_not": 10,
+   "deaths_ahead": 588,
+   "deaths": 1131,
+   "plain": 0.0921346701252182,
+   "range": [
+    2006,
+    2025
+   ],
+   "ahead": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2023,
+    2024,
+    2025
+   ],
+   "se": 0.17346758391162415,
+   "record": "Mexico, Quintana Roo"
+  },
+  "Mexico, Chihuahua, 1990\u20131998": {
+   "first": 1999,
+   "log": -0.27168090911804166,
+   "scatter": 0.10722638750010807,
+   "own_error": 0.1025986070894198,
+   "against the winters after": -0.27168090911804166,
+   "winters_ahead": 7,
+   "winters_not": 9,
+   "deaths_ahead": 592,
+   "deaths": 1941,
+   "plain": -0.2758337959324634,
+   "range": [
+    1991,
+    2008
+   ],
+   "ahead": [
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1998
+   ],
+   "se": 0.12521327730463935,
+   "record": "Mexico, Chihuahua"
+  },
+  "Mexico, Chihuahua, since 2022": {
+   "first": 2023,
+   "log": 0.0029647395168350688,
+   "scatter": 0.1468257779839979,
+   "own_error": 0.14048892867871168,
+   "against the winters before": 0.0029647395168350688,
+   "winters_ahead": 3,
+   "winters_not": 7,
+   "deaths_ahead": 565,
+   "deaths": 1590,
+   "plain": 0.015588963554030832,
+   "range": [
+    2013,
+    2025
+   ],
+   "ahead": [
+    2023,
+    2024,
+    2025
+   ],
+   "se": 0.17145534119725156,
+   "record": "Mexico, Chihuahua"
+  },
+  "Mexico, Ciudad Ju\u00e1rez, 1990\u20131998": {
+   "first": 1999,
+   "log": 0.0024484667434968577,
+   "scatter": 0.19707243914129022,
+   "own_error": 0.1888599562414647,
+   "against the winters after": 0.0024484667434968577,
+   "winters_ahead": 7,
+   "winters_not": 9,
+   "deaths_ahead": 236,
+   "deaths": 734,
+   "plain": -0.0058140756305637975,
+   "range": [
+    1991,
+    2008
+   ],
+   "ahead": [
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1998
+   ],
+   "se": 0.23013072198552958,
+   "record": "Mexico, Ciudad Ju\u00e1rez"
+  }
+ },
+ "apart": [
+  "United States, 1973/74",
+  "Colombia, 1992/93"
+ ],
+ "records": {
+  "United States": {
+   "sd": 0.12507714631038974,
+   "df": 8,
+   "coefficients": [],
+   "by_winter": [
+    {
+     "winter": 1968,
+     "ahead": false,
+     "deaths": 6449,
+     "ratio": 0.2970110072306913,
+     "reference": 1.0,
+     "value": 0.060627721960081704,
+     "used": true
+    },
+    {
+     "winter": 1969,
+     "ahead": false,
+     "deaths": 6544,
+     "ratio": 0.2957405942831319,
+     "reference": 0.9888888888888889,
+     "value": 0.03951437757939513,
+     "used": true
+    },
+    {
+     "winter": 1970,
+     "ahead": false,
+     "deaths": 6670,
+     "ratio": 0.3013803854234914,
+     "reference": 0.9777777777777776,
+     "value": 0.07358360268214592,
+     "used": true
+    },
+    {
+     "winter": 1971,
+     "ahead": false,
+     "deaths": 6474,
+     "ratio": 0.29747053552967123,
+     "reference": 0.9777777777777776,
+     "value": -0.18998917143511407,
+     "used": true
+    },
+    {
+     "winter": 1972,
+     "ahead": false,
+     "deaths": 6826,
+     "ratio": 0.30695206403453545,
+     "reference": 0.9777777777777776,
+     "value": -0.20576440179427713,
+     "used": true
+    },
+    {
+     "winter": 1973,
+     "ahead": false,
+     "deaths": 6738,
+     "ratio": 0.2973521624007061,
+     "reference": 0.9888888888888889,
+     "value": -0.03589397867748234,
+     "used": true
+    },
+    {
+     "winter": 1974,
+     "ahead": true,
+     "deaths": 5104,
+     "ratio": 0.24572130082083624,
+     "reference": 1.0,
+     "value": -0.004523921887930049,
+     "used": true
+    },
+    {
+     "winter": 1975,
+     "ahead": false,
+     "deaths": 5547,
+     "ratio": 0.2925941555016352,
+     "reference": 1.0,
+     "value": 0.06259217307859832,
+     "used": true
+    },
+    {
+     "winter": 1976,
+     "ahead": false,
+     "deaths": 5567,
+     "ratio": 0.2896160649256061,
+     "reference": 1.0,
+     "value": -0.11801964525355424,
+     "used": true
+    },
+    {
+     "winter": 1977,
+     "ahead": false,
+     "deaths": 5293,
+     "ratio": 0.26543968305709487,
+     "reference": 1.0,
+     "value": 0.10573625058204428,
+     "used": true
+    },
+    {
+     "winter": 1978,
+     "ahead": false,
+     "deaths": 5207,
+     "ratio": 0.24492579787859545,
+     "reference": 1.0,
+     "value": 0.17032219514999536,
+     "used": true
+    }
+   ]
+  },
+  "Armenia": {
+   "sd": 0.18401300353525626,
+   "df": 12,
+   "coefficients": [
+    0.08614086629912093
+   ],
+   "by_winter": [
+    {
+     "winter": 1994,
+     "ahead": false,
+     "deaths": 92,
+     "ratio": 0.5661538461538461,
+     "reference": 0.9694444444444446,
+     "value": -0.49610039269799466,
+     "used": true
+    },
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 84,
+     "ratio": 0.536741214057508,
+     "reference": 0.9833333333333334,
+     "value": -0.5752924390038734,
+     "used": true
+    },
+    {
+     "winter": 1996,
+     "ahead": true,
+     "deaths": 104,
+     "ratio": 0.6099706744868035,
+     "reference": 1.0,
+     "value": -0.48400749362630424,
+     "used": true
+    },
+    {
+     "winter": 1997,
+     "ahead": true,
+     "deaths": 133,
+     "ratio": 0.86084142394822,
+     "reference": 1.5,
+     "value": -0.2041137138844926,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": true,
+     "deaths": 79,
+     "ratio": 0.4876543209876543,
+     "reference": 2.0,
+     "value": -0.6324383207977372,
+     "used": false
+    },
+    {
+     "winter": 1999,
+     "ahead": true,
+     "deaths": 98,
+     "ratio": 0.6758620689655173,
+     "reference": 2.0,
+     "value": -0.6247773070891246,
+     "used": false
+    },
+    {
+     "winter": 2000,
+     "ahead": true,
+     "deaths": 77,
+     "ratio": 0.719626168224299,
+     "reference": 2.0,
+     "value": -0.3036118570499817,
+     "used": false
+    },
+    {
+     "winter": 2001,
+     "ahead": true,
+     "deaths": 75,
+     "ratio": 0.5859375,
+     "reference": 2.0,
+     "value": -0.5823503311793189,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": true,
+     "deaths": 57,
+     "ratio": 0.41911764705882354,
+     "reference": 2.0,
+     "value": -0.8700343222329975,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": true,
+     "deaths": 55,
+     "ratio": 0.41198501872659177,
+     "reference": 2.0,
+     "value": -0.8269003905299442,
+     "used": false
+    },
+    {
+     "winter": 2004,
+     "ahead": true,
+     "deaths": 83,
+     "ratio": 0.6014492753623188,
+     "reference": 2.0,
+     "value": -0.5540677364991408,
+     "used": false
+    },
+    {
+     "winter": 2005,
+     "ahead": true,
+     "deaths": 81,
+     "ratio": 0.5765124555160143,
+     "reference": 2.0,
+     "value": -0.40905660903930774,
+     "used": false
+    },
+    {
+     "winter": 2017,
+     "ahead": true,
+     "deaths": 69,
+     "ratio": 0.4423076923076923,
+     "reference": 1.0,
+     "value": -0.6115956495233612,
+     "used": false
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 107,
+     "ratio": 0.6369047619047619,
+     "reference": 1.0,
+     "value": -0.6066194086112662,
+     "used": false
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 116,
+     "ratio": 0.6444444444444445,
+     "reference": 1.0,
+     "value": -0.5496269686467204,
+     "used": false
+    }
+   ]
+  },
+  "Belarus": {
+   "sd": 0.11991344203673775,
+   "df": 13,
+   "coefficients": [
+    0.03219667886971511
+   ],
+   "by_winter": [
+    {
+     "winter": 1994,
+     "ahead": false,
+     "deaths": 468,
+     "ratio": 0.5315161839863713,
+     "reference": 0.9694444444444446,
+     "value": -0.5878015058834898,
+     "used": false
+    },
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 541,
+     "ratio": 0.5758382118147951,
+     "reference": 0.963888888888889,
+     "value": -0.5817607752722589,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": false,
+     "deaths": 413,
+     "ratio": 0.4225063938618926,
+     "reference": 0.9805555555555555,
+     "value": -0.723155287069447,
+     "used": false
+    },
+    {
+     "winter": 1997,
+     "ahead": false,
+     "deaths": 531,
+     "ratio": 0.5625,
+     "reference": 1.0,
+     "value": -0.5762193691860386,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": false,
+     "deaths": 515,
+     "ratio": 0.5409663865546218,
+     "reference": 1.0,
+     "value": -0.6466451203080783,
+     "used": false
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 549,
+     "ratio": 0.5941558441558441,
+     "reference": 1.0,
+     "value": -0.4619049985056574,
+     "used": false
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 553,
+     "ratio": 0.6505882352941177,
+     "reference": 1.0,
+     "value": -0.4564909153402762,
+     "used": false
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 503,
+     "ratio": 0.607487922705314,
+     "reference": 1.0,
+     "value": -0.559646981448713,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 512,
+     "ratio": 0.6048434731246308,
+     "reference": 1.0,
+     "value": -0.510885053561845,
+     "used": true
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 575,
+     "ratio": 0.6655092592592593,
+     "reference": 1.0,
+     "value": -0.3195170853974654,
+     "used": true
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 578,
+     "ratio": 0.6780058651026393,
+     "reference": 1.0,
+     "value": -0.3942840665982285,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": true,
+     "deaths": 282,
+     "ratio": 0.8417910447761194,
+     "reference": 1.0,
+     "value": -0.21815403558703078,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": true,
+     "deaths": 197,
+     "ratio": 0.6501650165016502,
+     "reference": 1.0,
+     "value": -0.4973874927367734,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": true,
+     "deaths": 197,
+     "ratio": 0.6840277777777778,
+     "reference": 1.0,
+     "value": -0.37578247384997693,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 218,
+     "ratio": 0.8195488721804511,
+     "reference": 1.0,
+     "value": -0.2280285642860876,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 178,
+     "ratio": 0.714859437751004,
+     "reference": 1.0,
+     "value": -0.36228191355087136,
+     "used": true
+    }
+   ]
+  },
+  "Colombia": {
+   "sd": 0.06198764103594836,
+   "df": 36,
+   "coefficients": [],
+   "by_winter": [
+    {
+     "winter": 1980,
+     "ahead": false,
+     "deaths": 1130,
+     "ratio": 0.5624688899950224,
+     "reference": 0.0,
+     "value": -0.5754194531085481,
+     "used": false
+    },
+    {
+     "winter": 1981,
+     "ahead": false,
+     "deaths": 1598,
+     "ratio": 0.7230769230769231,
+     "reference": 0.0,
+     "value": -0.32423966818557853,
+     "used": false
+    },
+    {
+     "winter": 1982,
+     "ahead": false,
+     "deaths": 1543,
+     "ratio": 0.6740934906072521,
+     "reference": 0.0,
+     "value": -0.3943864675894058,
+     "used": false
+    },
+    {
+     "winter": 1983,
+     "ahead": false,
+     "deaths": 1639,
+     "ratio": 0.7063132945485887,
+     "reference": 0.0,
+     "value": -0.34769637993740077,
+     "used": false
+    },
+    {
+     "winter": 1984,
+     "ahead": false,
+     "deaths": 1534,
+     "ratio": 0.6476672999788896,
+     "reference": 0.0,
+     "value": -0.43437814043660494,
+     "used": false
+    },
+    {
+     "winter": 1985,
+     "ahead": false,
+     "deaths": 1767,
+     "ratio": 0.7846358792184724,
+     "reference": 0.0,
+     "value": -0.24253551693988465,
+     "used": false
+    },
+    {
+     "winter": 1986,
+     "ahead": false,
+     "deaths": 1640,
+     "ratio": 0.7916968380400676,
+     "reference": 0.0,
+     "value": -0.23357674069921233,
+     "used": false
+    },
+    {
+     "winter": 1987,
+     "ahead": false,
+     "deaths": 1408,
+     "ratio": 0.683163512857836,
+     "reference": 0.0,
+     "value": -0.38102104417247123,
+     "used": false
+    },
+    {
+     "winter": 1988,
+     "ahead": false,
+     "deaths": 1524,
+     "ratio": 0.7358763882182521,
+     "reference": 0.0,
+     "value": -0.30669312514899255,
+     "used": false
+    },
+    {
+     "winter": 1989,
+     "ahead": false,
+     "deaths": 1506,
+     "ratio": 0.7231692677070828,
+     "reference": 0.0,
+     "value": -0.3241119656811589,
+     "used": false
+    },
+    {
+     "winter": 1990,
+     "ahead": false,
+     "deaths": 1503,
+     "ratio": 0.6923076923076923,
+     "reference": 0.0,
+     "value": -0.3677247801253174,
+     "used": false
+    },
+    {
+     "winter": 1991,
+     "ahead": false,
+     "deaths": 1449,
+     "ratio": 0.6328892771347456,
+     "reference": 0.0,
+     "value": -0.4574597897764677,
+     "used": false
+    },
+    {
+     "winter": 1992,
+     "ahead": false,
+     "deaths": 1714,
+     "ratio": 0.6882152178277454,
+     "reference": 0.41397849462365593,
+     "value": -0.373653673355613,
+     "used": true
+    },
+    {
+     "winter": 1993,
+     "ahead": true,
+     "deaths": 1835,
+     "ratio": 0.6777469990766389,
+     "reference": 0.41397849462365593,
+     "value": -0.3889812183864751,
+     "used": true
+    },
+    {
+     "winter": 1994,
+     "ahead": false,
+     "deaths": 1909,
+     "ratio": 0.6563520715145263,
+     "reference": 0.0,
+     "value": -0.42105793962506866,
+     "used": false
+    },
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 2291,
+     "ratio": 0.712043512043512,
+     "reference": 0.0,
+     "value": -0.33961625701678627,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": false,
+     "deaths": 2280,
+     "ratio": 0.6740576496674058,
+     "reference": 0.0,
+     "value": -0.39443963809645666,
+     "used": false
+    },
+    {
+     "winter": 1997,
+     "ahead": false,
+     "deaths": 2325,
+     "ratio": 0.6976744186046512,
+     "reference": 0.0,
+     "value": -0.36000273403140703,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": false,
+     "deaths": 2900,
+     "ratio": 0.7766470273165507,
+     "reference": 0.0,
+     "value": -0.25276930812710247,
+     "used": false
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 2729,
+     "ratio": 0.6903617505691879,
+     "reference": 0.0,
+     "value": -0.3705395425883471,
+     "used": false
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 2580,
+     "ratio": 0.7120187663860909,
+     "reference": 0.0,
+     "value": -0.3396510106336729,
+     "used": false
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 2521,
+     "ratio": 0.7266176682519095,
+     "reference": 0.0,
+     "value": -0.31935484315168366,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 2507,
+     "ratio": 0.7257200752641482,
+     "reference": 0.0,
+     "value": -0.32059090977055626,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 2284,
+     "ratio": 0.6793575252825699,
+     "reference": 0.0,
+     "value": -0.3866077431926601,
+     "used": false
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 2263,
+     "ratio": 0.700510756848785,
+     "reference": 0.0,
+     "value": -0.35594555736468275,
+     "used": false
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 1991,
+     "ratio": 0.6411205924971825,
+     "reference": 0.0,
+     "value": -0.44453770793516134,
+     "used": false
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 2065,
+     "ratio": 0.669151004536617,
+     "reference": 0.0,
+     "value": -0.40174552752797293,
+     "used": false
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 2246,
+     "ratio": 0.6975155279503106,
+     "reference": 0.0,
+     "value": -0.36023050324006545,
+     "used": false
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 2297,
+     "ratio": 0.7086225512879839,
+     "reference": 0.0,
+     "value": -0.34443226192595217,
+     "used": false
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 2207,
+     "ratio": 0.6748203638587372,
+     "reference": 0.0,
+     "value": -0.393308751144531,
+     "used": false
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 2206,
+     "ratio": 0.700428639466582,
+     "reference": 0.0,
+     "value": -0.35606278924853596,
+     "used": false
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 1976,
+     "ratio": 0.68279198341396,
+     "reference": 0.0,
+     "value": -0.381565028883616,
+     "used": false
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 2120,
+     "ratio": 0.715008431703204,
+     "reference": 0.0,
+     "value": -0.3354609437657677,
+     "used": false
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 2182,
+     "ratio": 0.6812363409303778,
+     "reference": 0.0,
+     "value": -0.383845983216142,
+     "used": false
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 2239,
+     "ratio": 0.6881819578915015,
+     "reference": 0.0,
+     "value": -0.37370200233628387,
+     "used": false
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 2393,
+     "ratio": 0.7124144090503126,
+     "reference": 0.0,
+     "value": -0.3390955017039194,
+     "used": false
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 2637,
+     "ratio": 0.7406263165285775,
+     "reference": 0.0,
+     "value": -0.3002590770688927,
+     "used": false
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 2374,
+     "ratio": 0.6696755994358251,
+     "reference": 0.0,
+     "value": -0.4009618637966145,
+     "used": false
+    },
+    {
+     "winter": 2018,
+     "ahead": false,
+     "deaths": 2510,
+     "ratio": 0.7218866839229221,
+     "reference": 0.0,
+     "value": -0.3258870998820318,
+     "used": false
+    }
+   ]
+  },
+  "Georgia": {
+   "sd": 0.13489625188584944,
+   "df": 11,
+   "coefficients": [
+    -0.02724430908893121
+   ],
+   "by_winter": [
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 160,
+     "ratio": 0.7017543859649122,
+     "reference": 0.48055555555555557,
+     "value": -0.3687021119013772,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": false,
+     "deaths": 146,
+     "ratio": 0.6952380952380952,
+     "reference": 0.9805555555555555,
+     "value": -0.38620449991657496,
+     "used": true
+    },
+    {
+     "winter": 1997,
+     "ahead": true,
+     "deaths": 161,
+     "ratio": 0.7990074441687345,
+     "reference": 1.0,
+     "value": -0.22052540594800943,
+     "used": true
+    },
+    {
+     "winter": 1998,
+     "ahead": false,
+     "deaths": 175,
+     "ratio": 0.8373205741626795,
+     "reference": 1.0,
+     "value": -0.2029762998576327,
+     "used": true
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 175,
+     "ratio": 0.7246376811594203,
+     "reference": 1.0,
+     "value": -0.2855307178081306,
+     "used": true
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 198,
+     "ratio": 0.8215767634854771,
+     "reference": 1.0,
+     "value": -0.20220580052298046,
+     "used": true
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 200,
+     "ratio": 0.8492569002123143,
+     "reference": 1.0,
+     "value": -0.14931732054582125,
+     "used": true
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 200,
+     "ratio": 0.796812749003984,
+     "reference": 1.0,
+     "value": -0.2266815007655984,
+     "used": true
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 174,
+     "ratio": 0.6987951807228916,
+     "reference": 1.0,
+     "value": -0.392680019520417,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 148,
+     "ratio": 0.5411334552102377,
+     "reference": 0.0,
+     "value": -0.6156785994614417,
+     "used": false
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 198,
+     "ratio": 0.6746166950596252,
+     "reference": 0.0,
+     "value": -0.38157770539267133,
+     "used": false
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 182,
+     "ratio": 0.6275862068965518,
+     "reference": 0.0,
+     "value": -0.4395380704510908,
+     "used": false
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 188,
+     "ratio": 0.6962962962962963,
+     "reference": 0.0,
+     "value": -0.4105656807103528,
+     "used": false
+    },
+    {
+     "winter": 2018,
+     "ahead": false,
+     "deaths": 156,
+     "ratio": 0.6129666011787819,
+     "reference": 0.0,
+     "value": -0.4542542628345043,
+     "used": false
+    },
+    {
+     "winter": 2019,
+     "ahead": false,
+     "deaths": 165,
+     "ratio": 0.7236842105263158,
+     "reference": 0.0,
+     "value": -0.29910731278289643,
+     "used": false
+    }
+   ]
+  },
+  "Great Britain": {
+   "sd": 0.06302831852357946,
+   "df": 19,
+   "coefficients": [
+    0.07560653446448036
+   ],
+   "by_winter": [
+    {
+     "winter": 1963,
+     "ahead": false,
+     "deaths": 2019,
+     "ratio": 0.5775171624713958,
+     "reference": 1.0,
+     "value": -0.3642741951189453,
+     "used": true
+    },
+    {
+     "winter": 1964,
+     "ahead": false,
+     "deaths": 2652,
+     "ratio": 0.7330016583747927,
+     "reference": 1.0,
+     "value": -0.32811187099832895,
+     "used": true
+    },
+    {
+     "winter": 1965,
+     "ahead": false,
+     "deaths": 2787,
+     "ratio": 0.7273913610857367,
+     "reference": 1.0,
+     "value": -0.2998820754067243,
+     "used": true
+    },
+    {
+     "winter": 1966,
+     "ahead": false,
+     "deaths": 2729,
+     "ratio": 0.7080954852101713,
+     "reference": 1.0,
+     "value": -0.3135366372129026,
+     "used": true
+    },
+    {
+     "winter": 1967,
+     "ahead": false,
+     "deaths": 2998,
+     "ratio": 0.8115863562533838,
+     "reference": 1.0,
+     "value": -0.23761001861515602,
+     "used": true
+    },
+    {
+     "winter": 1968,
+     "ahead": false,
+     "deaths": 2297,
+     "ratio": 0.6649298017079172,
+     "reference": 1.0,
+     "value": -0.37832427754829284,
+     "used": true
+    },
+    {
+     "winter": 1969,
+     "ahead": true,
+     "deaths": 2376,
+     "ratio": 0.6905972969045197,
+     "reference": 1.0,
+     "value": -0.33099806366048046,
+     "used": true
+    },
+    {
+     "winter": 1970,
+     "ahead": true,
+     "deaths": 2705,
+     "ratio": 0.7641242937853108,
+     "reference": 1.0,
+     "value": -0.19958185656192742,
+     "used": true
+    },
+    {
+     "winter": 1971,
+     "ahead": true,
+     "deaths": 2727,
+     "ratio": 0.7518610421836228,
+     "reference": 1.0,
+     "value": -0.33862141665678364,
+     "used": true
+    },
+    {
+     "winter": 1972,
+     "ahead": false,
+     "deaths": 2837,
+     "ratio": 0.7710286723739639,
+     "reference": 1.0,
+     "value": -0.31911786786210816,
+     "used": true
+    },
+    {
+     "winter": 1973,
+     "ahead": false,
+     "deaths": 2755,
+     "ratio": 0.7579092159559835,
+     "reference": 1.0,
+     "value": -0.3249388385152387,
+     "used": true
+    },
+    {
+     "winter": 1974,
+     "ahead": false,
+     "deaths": 2453,
+     "ratio": 0.710911462106941,
+     "reference": 1.0,
+     "value": -0.41163651327614514,
+     "used": true
+    },
+    {
+     "winter": 1975,
+     "ahead": false,
+     "deaths": 2388,
+     "ratio": 0.763183125599233,
+     "reference": 1.0,
+     "value": -0.3860503203090556,
+     "used": true
+    },
+    {
+     "winter": 1976,
+     "ahead": false,
+     "deaths": 2345,
+     "ratio": 0.7560857649524424,
+     "reference": 1.0,
+     "value": -0.34435910392193436,
+     "used": true
+    },
+    {
+     "winter": 1977,
+     "ahead": false,
+     "deaths": 2223,
+     "ratio": 0.6911238924296595,
+     "reference": 1.0,
+     "value": -0.32456534230250383,
+     "used": true
+    },
+    {
+     "winter": 1978,
+     "ahead": false,
+     "deaths": 2440,
+     "ratio": 0.7422053231939163,
+     "reference": 1.0,
+     "value": -0.281610974038598,
+     "used": true
+    },
+    {
+     "winter": 1979,
+     "ahead": false,
+     "deaths": 2119,
+     "ratio": 0.6546184738955824,
+     "reference": 1.0,
+     "value": -0.35425973737263444,
+     "used": true
+    },
+    {
+     "winter": 1980,
+     "ahead": false,
+     "deaths": 2265,
+     "ratio": 0.739712606139778,
+     "reference": 1.0,
+     "value": -0.32844891145739635,
+     "used": true
+    },
+    {
+     "winter": 1981,
+     "ahead": false,
+     "deaths": 1883,
+     "ratio": 0.6380887834632328,
+     "reference": 1.0,
+     "value": -0.4724528927194646,
+     "used": true
+    },
+    {
+     "winter": 1982,
+     "ahead": false,
+     "deaths": 1814,
+     "ratio": 0.6144986449864499,
+     "reference": 1.0,
+     "value": -0.45530886399221054,
+     "used": false
+    },
+    {
+     "winter": 1983,
+     "ahead": false,
+     "deaths": 1916,
+     "ratio": 0.6766731414444641,
+     "reference": 1.0,
+     "value": -0.41374197345673147,
+     "used": false
+    },
+    {
+     "winter": 1984,
+     "ahead": false,
+     "deaths": 1764,
+     "ratio": 0.6398258977149075,
+     "reference": 1.0,
+     "value": -0.4810752010604099,
+     "used": false
+    },
+    {
+     "winter": 1985,
+     "ahead": false,
+     "deaths": 1814,
+     "ratio": 0.6704860469414157,
+     "reference": 1.0,
+     "value": -0.37000285871624944,
+     "used": false
+    }
+   ]
+  },
+  "Jordan": {
+   "sd": 0.11756167249908395,
+   "df": 16,
+   "coefficients": [
+    0.009432136536249781,
+    0.007103675595174433,
+    0.003000144833534007
+   ],
+   "by_winter": [
+    {
+     "winter": 1998,
+     "ahead": false,
+     "deaths": 192,
+     "ratio": 0.6075949367088608,
+     "reference": 0.9166666666666666,
+     "value": -0.5779039406556475,
+     "used": false
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 202,
+     "ratio": 0.617737003058104,
+     "reference": 0.688888888888889,
+     "value": -0.5861680773861956,
+     "used": false
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 228,
+     "ratio": 0.6775631500742942,
+     "reference": 0.725,
+     "value": -0.4966267690983334,
+     "used": false
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 229,
+     "ratio": 0.6361111111111111,
+     "reference": 0.9861111111111112,
+     "value": -0.5658970233434659,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 277,
+     "ratio": 0.7308707124010554,
+     "reference": 0.9805555555555556,
+     "value": -0.47628781668204623,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 264,
+     "ratio": 0.6518518518518519,
+     "reference": 0.9888888888888889,
+     "value": -0.5949515431884936,
+     "used": true
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 281,
+     "ratio": 0.687041564792176,
+     "reference": 1.0,
+     "value": -0.5259585212892193,
+     "used": true
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 245,
+     "ratio": 0.5997552019583844,
+     "reference": 0.9972222222222222,
+     "value": -0.621349735478367,
+     "used": true
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 245,
+     "ratio": 0.5426356589147286,
+     "reference": 0.9972222222222222,
+     "value": -0.6866189380165003,
+     "used": true
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 250,
+     "ratio": 0.5091649694501018,
+     "reference": 1.0,
+     "value": -0.6799184919756299,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 298,
+     "ratio": 0.6850574712643678,
+     "reference": 1.0,
+     "value": -0.3604793542738339,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 245,
+     "ratio": 0.6740027510316369,
+     "reference": 1.0,
+     "value": -0.3651696349570992,
+     "used": true
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 189,
+     "ratio": 0.5206611570247934,
+     "reference": 1.0,
+     "value": -0.6217834239738249,
+     "used": true
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 197,
+     "ratio": 0.5246338215712384,
+     "reference": 1.0,
+     "value": -0.61276752675438,
+     "used": true
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 211,
+     "ratio": 0.49588719153936545,
+     "reference": 1.0,
+     "value": -0.6405873858033858,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": true,
+     "deaths": 222,
+     "ratio": 0.5103448275862069,
+     "reference": 1.0,
+     "value": -0.5878260633774877,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 220,
+     "ratio": 0.547945205479452,
+     "reference": 1.0,
+     "value": -0.5117855295140069,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 146,
+     "ratio": 0.3857331571994716,
+     "reference": 1.0,
+     "value": -0.8427026993922183,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 169,
+     "ratio": 0.435006435006435,
+     "reference": 1.0,
+     "value": -0.706855673705898,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 188,
+     "ratio": 0.47837150127226463,
+     "reference": 1.0,
+     "value": -0.5995670903634567,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": false,
+     "deaths": 182,
+     "ratio": 0.5368731563421829,
+     "reference": 1.0,
+     "value": -0.5056509722477677,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": false,
+     "deaths": 154,
+     "ratio": 0.4597014925373134,
+     "reference": 1.0,
+     "value": -0.6488095072718317,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 169,
+     "ratio": 0.5306122448979592,
+     "reference": 1.0,
+     "value": -0.5216656782657345,
+     "used": true
+    }
+   ]
+  },
+  "Kyrgyzstan": {
+   "sd": 0.1431182972040445,
+   "df": 10,
+   "coefficients": [
+    0.057622665696205264,
+    -0.011491112714429852,
+    -0.0022288140885694217
+   ],
+   "by_winter": [
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 258,
+     "ratio": 0.8229665071770335,
+     "reference": 0.9166666666666669,
+     "value": -0.27018626748839814,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": false,
+     "deaths": 175,
+     "ratio": 0.5239520958083832,
+     "reference": 0.9361111111111112,
+     "value": -0.5531863881029586,
+     "used": true
+    },
+    {
+     "winter": 1997,
+     "ahead": false,
+     "deaths": 204,
+     "ratio": 0.5754583921015515,
+     "reference": 0.9777777777777779,
+     "value": -0.5415320197948307,
+     "used": true
+    },
+    {
+     "winter": 1998,
+     "ahead": false,
+     "deaths": 190,
+     "ratio": 0.5792682926829268,
+     "reference": 1.0,
+     "value": -0.42256900578292217,
+     "used": true
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 172,
+     "ratio": 0.581081081081081,
+     "reference": 1.0,
+     "value": -0.6168689179289973,
+     "used": true
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 203,
+     "ratio": 0.6580226904376013,
+     "reference": 1.0,
+     "value": -0.3749515099168521,
+     "used": true
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 169,
+     "ratio": 0.4794326241134752,
+     "reference": 1.0,
+     "value": -0.6416590494806726,
+     "used": true
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 189,
+     "ratio": 0.5142857142857142,
+     "reference": 1.0,
+     "value": -0.5976475882816427,
+     "used": true
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 262,
+     "ratio": 0.6683673469387755,
+     "reference": 1.0,
+     "value": -0.28084708830636423,
+     "used": true
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 298,
+     "ratio": 0.6592920353982301,
+     "reference": 1.0,
+     "value": -0.35032008196123143,
+     "used": true
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 252,
+     "ratio": 0.5137614678899083,
+     "reference": 1.0,
+     "value": -0.5299553841500884,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": true,
+     "deaths": 364,
+     "ratio": 0.5981922760887428,
+     "reference": 1.0,
+     "value": -0.5670463650099683,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": true,
+     "deaths": 273,
+     "ratio": 0.5711297071129707,
+     "reference": 1.0,
+     "value": -0.7346740823860038,
+     "used": false
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 266,
+     "ratio": 0.652760736196319,
+     "reference": 1.0,
+     "value": -0.602520335621131,
+     "used": false
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 260,
+     "ratio": 0.7046070460704607,
+     "reference": 1.0,
+     "value": -0.5534614909526098,
+     "used": false
+    }
+   ]
+  },
+  "Morocco": {
+   "sd": 0.07469734443268439,
+   "df": 3,
+   "coefficients": [
+    0.021209854768464206,
+    0.001455465805690925,
+    -0.018093778354403664
+   ],
+   "by_winter": [
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 1272,
+     "ratio": 0.5520833333333334,
+     "reference": 0.6612007168458781,
+     "value": -0.6108084486154103,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 1173,
+     "ratio": 0.5418013856812933,
+     "reference": 0.6697132616487456,
+     "value": -0.6395690638730152,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 1110,
+     "ratio": 0.5809997382884062,
+     "reference": 0.739247311827957,
+     "value": -0.566006520085994,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 997,
+     "ratio": 0.5184607384295372,
+     "reference": 0.8100358422939067,
+     "value": -0.6717242189295106,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 1189,
+     "ratio": 0.5841316629820683,
+     "reference": 0.8079749103942652,
+     "value": -0.5803505634583602,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 1232,
+     "ratio": 0.643510054844607,
+     "reference": 0.8096774193548386,
+     "value": -0.4596782324154703,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 1085,
+     "ratio": 0.5472887767969735,
+     "reference": 0.8367383512544803,
+     "value": -0.5901585519389174,
+     "used": true
+    },
+    {
+     "winter": 2024,
+     "ahead": true,
+     "deaths": 1151,
+     "ratio": 0.5375992526856609,
+     "reference": 0.9027777777777777,
+     "value": -0.4903794840680461,
+     "used": true
+    }
+   ]
+  },
+  "Namibia": {
+   "sd": 0.0813734577335541,
+   "df": 8,
+   "coefficients": [
+    -0.06614633413479062
+   ],
+   "by_winter": [
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 193,
+     "ratio": 0.6701388888888888,
+     "reference": 1.0,
+     "value": -0.4307878044796116,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 231,
+     "ratio": 0.7252747252747253,
+     "reference": 1.0,
+     "value": -0.3203027690249501,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 263,
+     "ratio": 0.7645348837209303,
+     "reference": 1.0,
+     "value": -0.2593173379633106,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 231,
+     "ratio": 0.6705370101596516,
+     "reference": 1.0,
+     "value": -0.3673548757524198,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 242,
+     "ratio": 0.6836158192090396,
+     "reference": 1.0,
+     "value": -0.35795963291780664,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 271,
+     "ratio": 0.7958883994126285,
+     "reference": 1.0,
+     "value": -0.22904796759776155,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 209,
+     "ratio": 0.6401225114854517,
+     "reference": 1.0,
+     "value": -0.4666912598800073,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 199,
+     "ratio": 0.603030303030303,
+     "reference": 1.0,
+     "value": -0.4966175425037103,
+     "used": true
+    },
+    {
+     "winter": 2022,
+     "ahead": true,
+     "deaths": 157,
+     "ratio": 0.7072072072072072,
+     "reference": 1.0,
+     "value": -0.36041250623882487,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 133,
+     "ratio": 0.5846153846153846,
+     "reference": 1.0,
+     "value": -0.5425137481172558,
+     "used": true
+    },
+    {
+     "winter": 2024,
+     "ahead": true,
+     "deaths": 133,
+     "ratio": 0.5708154506437768,
+     "reference": 1.0,
+     "value": -0.5630946465852119,
+     "used": true
+    }
+   ]
+  },
+  "Russia": {
+   "sd": 0.04232663811941181,
+   "df": 9,
+   "coefficients": [
+    0.026662911273805406
+   ],
+   "by_winter": [
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 9400,
+     "ratio": 0.49473684210526314,
+     "reference": 1.0,
+     "value": -0.6946023702621412,
+     "used": true
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 9200,
+     "ratio": 0.4986449864498645,
+     "reference": 1.0,
+     "value": -0.6687365016933818,
+     "used": true
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 10200,
+     "ratio": 0.5619834710743802,
+     "reference": 1.0,
+     "value": -0.6091500060485369,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 9100,
+     "ratio": 0.5321637426900585,
+     "reference": 1.0,
+     "value": -0.6596717789226414,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 8840,
+     "ratio": 0.5704329870297477,
+     "reference": 1.0,
+     "value": -0.5562320972183756,
+     "used": true
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 7453,
+     "ratio": 0.5029693615872587,
+     "reference": 1.0,
+     "value": -0.6094421059365185,
+     "used": true
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 7828,
+     "ratio": 0.5189776908542447,
+     "reference": 1.0,
+     "value": -0.638768588596222,
+     "used": true
+    },
+    {
+     "winter": 2012,
+     "ahead": true,
+     "deaths": 8426,
+     "ratio": 0.5377153797064455,
+     "reference": 1.0,
+     "value": -0.6119655459646086,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": true,
+     "deaths": 7497,
+     "ratio": 0.48931240413797605,
+     "reference": 1.0,
+     "value": -0.6809640176690719,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": true,
+     "deaths": 8184,
+     "ratio": 0.5512781651005355,
+     "reference": 1.0,
+     "value": -0.6290494987831406,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 7524,
+     "ratio": 0.5527069712774554,
+     "reference": 0.5,
+     "value": -0.6351264916652863,
+     "used": false
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 6400,
+     "ratio": 0.5455397860461152,
+     "reference": 0.0,
+     "value": -0.6475121531539016,
+     "used": false
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 5700,
+     "ratio": 0.5428571428571428,
+     "reference": 0.0,
+     "value": -0.6104476088586189,
+     "used": false
+    }
+   ]
+  },
+  "Turkey": {
+   "sd": 0.07434595179611492,
+   "df": 38,
+   "coefficients": [
+    0.025713831980596763,
+    0.0005339278856201738,
+    0.002388632757836218
+   ],
+   "by_winter": [
+    {
+     "winter": 1979,
+     "ahead": true,
+     "deaths": 1529,
+     "ratio": 0.5611009174311926,
+     "reference": 0.9972222222222222,
+     "value": -0.5472554958229013,
+     "used": true
+    },
+    {
+     "winter": 1980,
+     "ahead": true,
+     "deaths": 1175,
+     "ratio": 0.5014938113529663,
+     "reference": 1.0,
+     "value": -0.6353547020303779,
+     "used": true
+    },
+    {
+     "winter": 1981,
+     "ahead": true,
+     "deaths": 1033,
+     "ratio": 0.43294216261525564,
+     "reference": 1.0,
+     "value": -0.8201714695804037,
+     "used": true
+    },
+    {
+     "winter": 1982,
+     "ahead": true,
+     "deaths": 1147,
+     "ratio": 0.4329935824839562,
+     "reference": 1.0,
+     "value": -0.7987697387529088,
+     "used": true
+    },
+    {
+     "winter": 1983,
+     "ahead": true,
+     "deaths": 1233,
+     "ratio": 0.4218990590248075,
+     "reference": 1.1693548387096773,
+     "value": -0.7868385144866248,
+     "used": true
+    },
+    {
+     "winter": 1984,
+     "ahead": true,
+     "deaths": 1468,
+     "ratio": 0.4662537716372876,
+     "reference": 1.1693548387096773,
+     "value": -0.7396968165332002,
+     "used": true
+    },
+    {
+     "winter": 1985,
+     "ahead": false,
+     "deaths": 1483,
+     "ratio": 0.45595695618754806,
+     "reference": 0.938888888888889,
+     "value": -0.7093151104673685,
+     "used": true
+    },
+    {
+     "winter": 1986,
+     "ahead": false,
+     "deaths": 1596,
+     "ratio": 0.4258271077908218,
+     "reference": 0.9305555555555555,
+     "value": -0.8329648463254822,
+     "used": true
+    },
+    {
+     "winter": 1987,
+     "ahead": false,
+     "deaths": 1863,
+     "ratio": 0.4202571621926461,
+     "reference": 0.9805555555555556,
+     "value": -0.8120606177460976,
+     "used": true
+    },
+    {
+     "winter": 1988,
+     "ahead": false,
+     "deaths": 2028,
+     "ratio": 0.4737764279873847,
+     "reference": 0.9722222222222223,
+     "value": -0.6954061220716737,
+     "used": true
+    },
+    {
+     "winter": 1989,
+     "ahead": false,
+     "deaths": 1609,
+     "ratio": 0.4212041884816754,
+     "reference": 0.963888888888889,
+     "value": -0.7763817266360945,
+     "used": true
+    },
+    {
+     "winter": 1990,
+     "ahead": false,
+     "deaths": 1616,
+     "ratio": 0.4375253824285908,
+     "reference": 0.9777777777777777,
+     "value": -0.7595492559791412,
+     "used": true
+    },
+    {
+     "winter": 1991,
+     "ahead": false,
+     "deaths": 1621,
+     "ratio": 0.44338074398249455,
+     "reference": 0.9916666666666667,
+     "value": -0.7884120252961363,
+     "used": true
+    },
+    {
+     "winter": 1992,
+     "ahead": false,
+     "deaths": 1617,
+     "ratio": 0.4416826003824092,
+     "reference": 0.9833333333333334,
+     "value": -0.748206176591365,
+     "used": true
+    },
+    {
+     "winter": 1993,
+     "ahead": false,
+     "deaths": 1680,
+     "ratio": 0.45295227824211376,
+     "reference": 0.9750000000000001,
+     "value": -0.7572470720807514,
+     "used": true
+    },
+    {
+     "winter": 1994,
+     "ahead": false,
+     "deaths": 1678,
+     "ratio": 0.48441108545034645,
+     "reference": 0.9694444444444446,
+     "value": -0.7749381613053241,
+     "used": true
+    },
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 1494,
+     "ratio": 0.4533454710969504,
+     "reference": 0.963888888888889,
+     "value": -0.8572070209941214,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": false,
+     "deaths": 1635,
+     "ratio": 0.5169143218463484,
+     "reference": 0.9805555555555555,
+     "value": -0.7270027931170286,
+     "used": false
+    },
+    {
+     "winter": 1997,
+     "ahead": false,
+     "deaths": 1551,
+     "ratio": 0.5318930041152263,
+     "reference": 1.0,
+     "value": -0.7299370272709745,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": false,
+     "deaths": 1423,
+     "ratio": 0.44399375975039,
+     "reference": 1.0,
+     "value": -0.8944977235960097,
+     "used": false
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 1808,
+     "ratio": 0.5486269154908208,
+     "reference": 1.0,
+     "value": -0.7154568918192159,
+     "used": false
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 1482,
+     "ratio": 0.4790690156780346,
+     "reference": 1.0,
+     "value": -0.8098488703587033,
+     "used": false
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 1466,
+     "ratio": 0.5292418772563177,
+     "reference": 1.0,
+     "value": -0.7477110103122182,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 1027,
+     "ratio": 0.4323300357819406,
+     "reference": 1.0,
+     "value": -0.9196339721008991,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 1111,
+     "ratio": 0.4926829268292683,
+     "reference": 1.0,
+     "value": -0.781886119904966,
+     "used": false
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 1168,
+     "ratio": 0.4953350296861747,
+     "reference": 1.0,
+     "value": -0.7761456359190486,
+     "used": false
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 1229,
+     "ratio": 0.47867575462512174,
+     "reference": 1.0,
+     "value": -0.7804072657535186,
+     "used": false
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 1216,
+     "ratio": 0.45432467775079394,
+     "reference": 1.0,
+     "value": -0.7917703428598055,
+     "used": false
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 1264,
+     "ratio": 0.4408789675619114,
+     "reference": 1.0,
+     "value": -0.7987476536392284,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 1147,
+     "ratio": 0.42053162236480296,
+     "reference": 1.0,
+     "value": -0.8027678908357874,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 1107,
+     "ratio": 0.4479967624443545,
+     "reference": 1.0,
+     "value": -0.7849847372549916,
+     "used": true
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 1120,
+     "ratio": 0.4576098059244127,
+     "reference": 1.0,
+     "value": -0.7942100733376438,
+     "used": true
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 1067,
+     "ratio": 0.4572530533533319,
+     "reference": 1.0,
+     "value": -0.7911329025131462,
+     "used": true
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 960,
+     "ratio": 0.41893955924067205,
+     "reference": 1.0,
+     "value": -0.7880019501807224,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 922,
+     "ratio": 0.4144751629579681,
+     "reference": 1.0,
+     "value": -0.8817622451181011,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 960,
+     "ratio": 0.45933014354066987,
+     "reference": 1.0,
+     "value": -0.7577921675415809,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 861,
+     "ratio": 0.39953596287703014,
+     "reference": 1.0,
+     "value": -0.8998688482186993,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 1015,
+     "ratio": 0.46795758414015676,
+     "reference": 1.0,
+     "value": -0.7463347499220891,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": true,
+     "deaths": 815,
+     "ratio": 0.3855250709555345,
+     "reference": 1.0,
+     "value": -0.8738930664103861,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 972,
+     "ratio": 0.471959213401311,
+     "reference": 1.0,
+     "value": -0.7538909849746719,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 624,
+     "ratio": 0.3616343088959722,
+     "reference": 1.0,
+     "value": -0.9995789841431284,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 747,
+     "ratio": 0.4953580901856764,
+     "reference": 1.0,
+     "value": -0.713954228866598,
+     "used": true
+    },
+    {
+     "winter": 2024,
+     "ahead": true,
+     "deaths": 814,
+     "ratio": 0.5010772545398584,
+     "reference": 1.0,
+     "value": -0.7564803402148474,
+     "used": true
+    },
+    {
+     "winter": 2025,
+     "ahead": true,
+     "deaths": 711,
+     "ratio": 0.4784656796769852,
+     "reference": 1.0,
+     "value": -0.7535194104612599,
+     "used": true
+    }
+   ]
+  },
+  "Chile": {
+   "sd": 0.06836644332460966,
+   "df": 18,
+   "coefficients": [
+    0.006303285833954286
+   ],
+   "by_winter": [
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 709,
+     "ratio": 0.6971484759095379,
+     "reference": 0.8118279569892474,
+     "value": -0.3575479240009648,
+     "used": false
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 643,
+     "ratio": 0.6191622532498796,
+     "reference": 0.8118279569892474,
+     "value": -0.4769668842923243,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 651,
+     "ratio": 0.6109807602064758,
+     "reference": 0.8118279569892474,
+     "value": -0.48885053523123945,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 752,
+     "ratio": 0.6756513926325247,
+     "reference": 0.8279569892473119,
+     "value": -0.3945420390607962,
+     "used": false
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 759,
+     "ratio": 0.657997399219766,
+     "reference": 0.846774193548387,
+     "value": -0.4186545797655367,
+     "used": false
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 748,
+     "ratio": 0.6723595505617977,
+     "reference": 0.849462365591398,
+     "value": -0.3950137477172413,
+     "used": true
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 751,
+     "ratio": 0.6969837587006961,
+     "reference": 0.8306451612903225,
+     "value": -0.3634571819488593,
+     "used": true
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 697,
+     "ratio": 0.6179078014184397,
+     "reference": 0.8655913978494624,
+     "value": -0.4728492828231516,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 838,
+     "ratio": 0.7033151489718842,
+     "reference": 0.8844086021505376,
+     "value": -0.3509474005831301,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 711,
+     "ratio": 0.6540938362465502,
+     "reference": 0.8978494623655915,
+     "value": -0.42618055832381546,
+     "used": true
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 776,
+     "ratio": 0.7748377433849226,
+     "reference": 0.9489247311827956,
+     "value": -0.25220785369888427,
+     "used": true
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 773,
+     "ratio": 0.7627035027133695,
+     "reference": 0.9758064516129034,
+     "value": -0.2692527932476537,
+     "used": true
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 708,
+     "ratio": 0.6847195357833655,
+     "reference": 1.0,
+     "value": -0.3791614052137108,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 744,
+     "ratio": 0.7099236641221374,
+     "reference": 1.0,
+     "value": -0.3439587667620449,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 675,
+     "ratio": 0.6709741550695825,
+     "reference": 1.0,
+     "value": -0.40259174654318797,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": true,
+     "deaths": 687,
+     "ratio": 0.6808721506442021,
+     "reference": 1.0,
+     "value": -0.38999638278332804,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 711,
+     "ratio": 0.7288569964120963,
+     "reference": 1.0,
+     "value": -0.3176386669740743,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 605,
+     "ratio": 0.6512378902045209,
+     "reference": 1.0,
+     "value": -0.43228978539318147,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": false,
+     "deaths": 630,
+     "ratio": 0.6877729257641921,
+     "reference": 1.0,
+     "value": -0.3723482569398751,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": false,
+     "deaths": 663,
+     "ratio": 0.7350332594235033,
+     "reference": 1.0,
+     "value": -0.3093580487367593,
+     "used": true
+    },
+    {
+     "winter": 2022,
+     "ahead": false,
+     "deaths": 721,
+     "ratio": 0.7268145161290323,
+     "reference": 1.0,
+     "value": -0.31682051735954925,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": false,
+     "deaths": 639,
+     "ratio": 0.6441532258064516,
+     "reference": 1.0,
+     "value": -0.4455918897052552,
+     "used": true
+    }
+   ]
+  },
+  "Lithuania": {
+   "sd": 0.15016281247549865,
+   "df": 24,
+   "coefficients": [
+    0.03332251119551656
+   ],
+   "by_winter": [
+    {
+     "winter": 1995,
+     "ahead": true,
+     "deaths": 214,
+     "ratio": 0.596100278551532,
+     "reference": 1.9638888888888888,
+     "value": -0.5427845404951477,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": true,
+     "deaths": 187,
+     "ratio": 0.49340369393139843,
+     "reference": 1.9805555555555554,
+     "value": -0.5610878853795376,
+     "used": false
+    },
+    {
+     "winter": 1997,
+     "ahead": true,
+     "deaths": 243,
+     "ratio": 0.6797202797202797,
+     "reference": 2.0,
+     "value": -0.37902263740660547,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": true,
+     "deaths": 242,
+     "ratio": 0.605,
+     "reference": 1.5,
+     "value": -0.5254657996403521,
+     "used": false
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 241,
+     "ratio": 0.5724465558194775,
+     "reference": 1.0,
+     "value": -0.491637161432776,
+     "used": true
+    },
+    {
+     "winter": 2000,
+     "ahead": true,
+     "deaths": 204,
+     "ratio": 0.5491251682368775,
+     "reference": 1.0,
+     "value": -0.6265331629020936,
+     "used": true
+    },
+    {
+     "winter": 2001,
+     "ahead": true,
+     "deaths": 210,
+     "ratio": 0.5923836389280677,
+     "reference": 1.0,
+     "value": -0.576530054019735,
+     "used": true
+    },
+    {
+     "winter": 2002,
+     "ahead": true,
+     "deaths": 213,
+     "ratio": 0.5843621399176955,
+     "reference": 1.0,
+     "value": -0.5385137321512584,
+     "used": true
+    },
+    {
+     "winter": 2003,
+     "ahead": true,
+     "deaths": 207,
+     "ratio": 0.5648021828103683,
+     "reference": 1.5,
+     "value": -0.4667601014275428,
+     "used": false
+    },
+    {
+     "winter": 2004,
+     "ahead": true,
+     "deaths": 258,
+     "ratio": 0.6963562753036437,
+     "reference": 2.0,
+     "value": -0.35817482954716734,
+     "used": false
+    },
+    {
+     "winter": 2005,
+     "ahead": true,
+     "deaths": 279,
+     "ratio": 0.7351778656126482,
+     "reference": 2.0,
+     "value": -0.3180858520050568,
+     "used": false
+    },
+    {
+     "winter": 2006,
+     "ahead": true,
+     "deaths": 266,
+     "ratio": 0.6927083333333334,
+     "reference": 2.0,
+     "value": -0.3009475050470774,
+     "used": false
+    },
+    {
+     "winter": 2007,
+     "ahead": true,
+     "deaths": 259,
+     "ratio": 0.6523929471032746,
+     "reference": 2.0,
+     "value": -0.48336970887222575,
+     "used": false
+    },
+    {
+     "winter": 2008,
+     "ahead": true,
+     "deaths": 207,
+     "ratio": 0.6225563909774436,
+     "reference": 2.0,
+     "value": -0.5285164311553369,
+     "used": false
+    },
+    {
+     "winter": 2009,
+     "ahead": true,
+     "deaths": 150,
+     "ratio": 0.6976744186046512,
+     "reference": 2.0,
+     "value": -0.3737780221416965,
+     "used": false
+    },
+    {
+     "winter": 2010,
+     "ahead": true,
+     "deaths": 101,
+     "ratio": 0.5821325648414986,
+     "reference": 2.0,
+     "value": -0.4598632137487217,
+     "used": false
+    },
+    {
+     "winter": 2011,
+     "ahead": true,
+     "deaths": 88,
+     "ratio": 0.5534591194968553,
+     "reference": 2.0,
+     "value": -0.5170380211841956,
+     "used": false
+    },
+    {
+     "winter": 2012,
+     "ahead": true,
+     "deaths": 113,
+     "ratio": 0.7558528428093646,
+     "reference": 2.0,
+     "value": -0.263693602152725,
+     "used": false
+    },
+    {
+     "winter": 2013,
+     "ahead": true,
+     "deaths": 109,
+     "ratio": 0.8226415094339623,
+     "reference": 2.0,
+     "value": -0.16735691231302688,
+     "used": false
+    },
+    {
+     "winter": 2014,
+     "ahead": true,
+     "deaths": 100,
+     "ratio": 0.8130081300813008,
+     "reference": 2.0,
+     "value": -0.2532789059102442,
+     "used": false
+    },
+    {
+     "winter": 2015,
+     "ahead": true,
+     "deaths": 103,
+     "ratio": 0.9196428571428571,
+     "reference": 2.0,
+     "value": -0.12670236847182526,
+     "used": false
+    },
+    {
+     "winter": 2016,
+     "ahead": true,
+     "deaths": 85,
+     "ratio": 0.9392265193370166,
+     "reference": 2.0,
+     "value": -0.1197931468800249,
+     "used": false
+    },
+    {
+     "winter": 2017,
+     "ahead": true,
+     "deaths": 67,
+     "ratio": 0.7444444444444445,
+     "reference": 2.0,
+     "value": -0.29473027179149386,
+     "used": false
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 74,
+     "ratio": 0.8087431693989071,
+     "reference": 2.0,
+     "value": -0.22771529274737112,
+     "used": false
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 60,
+     "ratio": 0.6629834254143646,
+     "reference": 2.0,
+     "value": -0.43727651829238795,
+     "used": false
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 42,
+     "ratio": 0.5753424657534246,
+     "reference": 2.0,
+     "value": -0.5973884338311651,
+     "used": false
+    },
+    {
+     "winter": 2024,
+     "ahead": true,
+     "deaths": 51,
+     "ratio": 0.6986301369863014,
+     "reference": 2.0,
+     "value": -0.3865711637924493,
+     "used": false
+    },
+    {
+     "winter": 2025,
+     "ahead": true,
+     "deaths": 41,
+     "ratio": 0.6074074074074074,
+     "reference": 2.0,
+     "value": -0.5664798999771802,
+     "used": false
+    }
+   ]
+  },
+  "Mexico, Quintana Roo": {
+   "sd": 0.28794448666852496,
+   "df": 27,
+   "coefficients": [
+    -0.08183912945613563
+   ],
+   "by_winter": [
+    {
+     "winter": 1991,
+     "ahead": false,
+     "deaths": 42,
+     "ratio": 0.6774193548387096,
+     "reference": 0.0,
+     "value": -0.4115229696229473,
+     "used": false
+    },
+    {
+     "winter": 1992,
+     "ahead": false,
+     "deaths": 39,
+     "ratio": 0.5693430656934306,
+     "reference": 0.0,
+     "value": -0.6405717143826488,
+     "used": false
+    },
+    {
+     "winter": 1993,
+     "ahead": false,
+     "deaths": 58,
+     "ratio": 0.9508196721311475,
+     "reference": 0.0,
+     "value": -0.08681090414293977,
+     "used": false
+    },
+    {
+     "winter": 1994,
+     "ahead": false,
+     "deaths": 39,
+     "ratio": 0.6290322580645161,
+     "reference": 0.0,
+     "value": -0.49586083295868616,
+     "used": false
+    },
+    {
+     "winter": 1995,
+     "ahead": false,
+     "deaths": 29,
+     "ratio": 0.4393939393939394,
+     "reference": 0.0,
+     "value": -0.7748538548634603,
+     "used": false
+    },
+    {
+     "winter": 1996,
+     "ahead": false,
+     "deaths": 35,
+     "ratio": 0.6422018348623854,
+     "reference": 0.48333333333333334,
+     "value": -0.4301292130221511,
+     "used": false
+    },
+    {
+     "winter": 1997,
+     "ahead": false,
+     "deaths": 49,
+     "ratio": 1.065217391304348,
+     "reference": 0.9694444444444444,
+     "value": 0.030890807578290602,
+     "used": true
+    },
+    {
+     "winter": 1998,
+     "ahead": true,
+     "deaths": 34,
+     "ratio": 0.6415094339622641,
+     "reference": 1.3110215053763443,
+     "value": -0.4762194829792015,
+     "used": true
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 75,
+     "ratio": 1.2396694214876034,
+     "reference": 1.3165770609318996,
+     "value": 0.24598197978477884,
+     "used": true
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 47,
+     "ratio": 0.7966101694915254,
+     "reference": 0.9888888888888889,
+     "value": -0.2044365238560103,
+     "used": true
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 60,
+     "ratio": 1.0526315789473684,
+     "reference": 0.8976702508960573,
+     "value": -0.030098277329371897,
+     "used": false
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 41,
+     "ratio": 0.7663551401869159,
+     "reference": 0.8837813620071685,
+     "value": -0.2963517030044907,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 40,
+     "ratio": 0.6896551724137931,
+     "reference": 0.9694444444444444,
+     "value": -0.39975969400291717,
+     "used": true
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 35,
+     "ratio": 0.49645390070921985,
+     "reference": 0.9777777777777779,
+     "value": -0.7407366553176639,
+     "used": true
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 65,
+     "ratio": 1.0236220472440944,
+     "reference": 0.9861111111111112,
+     "value": 0.01765698702699417,
+     "used": true
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 78,
+     "ratio": 1.1729323308270676,
+     "reference": 0.9916666666666667,
+     "value": 0.19064411031304734,
+     "used": true
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 66,
+     "ratio": 0.6633165829145728,
+     "reference": 0.9972222222222222,
+     "value": -0.44892893089057284,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 55,
+     "ratio": 0.5092592592592593,
+     "reference": 0.9861111111111112,
+     "value": -0.6579826582613084,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 42,
+     "ratio": 0.47191011235955055,
+     "reference": 0.975,
+     "value": -0.7259674548727175,
+     "used": true
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 58,
+     "ratio": 0.8992248062015504,
+     "reference": 0.9805555555555555,
+     "value": -0.1917057414450366,
+     "used": true
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 45,
+     "ratio": 0.7894736842105263,
+     "reference": 0.9861111111111112,
+     "value": -0.2809527415258917,
+     "used": true
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 41,
+     "ratio": 0.5899280575539568,
+     "reference": 0.9944444444444445,
+     "value": -0.5313990846000323,
+     "used": true
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 58,
+     "ratio": 0.6744186046511628,
+     "reference": 0.9833333333333334,
+     "value": -0.35662911971261413,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 56,
+     "ratio": 0.6627218934911243,
+     "reference": 0.9694444444444444,
+     "value": -0.4252741335435893,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 44,
+     "ratio": 0.55,
+     "reference": 0.9861111111111112,
+     "value": -0.6219411818532479,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": true,
+     "deaths": 77,
+     "ratio": 0.8603351955307262,
+     "reference": 1.0,
+     "value": -0.10292814625063453,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": true,
+     "deaths": 64,
+     "ratio": 0.8311688311688312,
+     "reference": 1.0,
+     "value": -0.06989999951620884,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": true,
+     "deaths": 68,
+     "ratio": 1.0225563909774436,
+     "reference": 1.0,
+     "value": 0.0779947276364029,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": true,
+     "deaths": 58,
+     "ratio": 0.7388535031847133,
+     "reference": 1.0,
+     "value": -0.3001620782663269,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 91,
+     "ratio": 0.6066666666666667,
+     "reference": 1.0,
+     "value": -0.4665925780577382,
+     "used": true
+    },
+    {
+     "winter": 2024,
+     "ahead": true,
+     "deaths": 133,
+     "ratio": 0.6945169712793734,
+     "reference": 1.0,
+     "value": -0.29657384085842176,
+     "used": true
+    },
+    {
+     "winter": 2025,
+     "ahead": true,
+     "deaths": 97,
+     "ratio": 0.5271739130434783,
+     "reference": 1.0,
+     "value": -0.5579380919102539,
+     "used": true
+    }
+   ]
+  },
+  "Mexico, Chihuahua": {
+   "sd": 0.2035877994151749,
+   "df": 28,
+   "coefficients": [
+    0.03476835472539175
+   ],
+   "by_winter": [
+    {
+     "winter": 1991,
+     "ahead": true,
+     "deaths": 78,
+     "ratio": 0.5977011494252874,
+     "reference": 1.0,
+     "value": -0.505293241963578,
+     "used": true
+    },
+    {
+     "winter": 1992,
+     "ahead": true,
+     "deaths": 60,
+     "ratio": 0.625,
+     "reference": 1.0,
+     "value": -0.4371638316965179,
+     "used": true
+    },
+    {
+     "winter": 1993,
+     "ahead": true,
+     "deaths": 36,
+     "ratio": 0.3364485981308411,
+     "reference": 1.0,
+     "value": -1.0738542758192744,
+     "used": true
+    },
+    {
+     "winter": 1994,
+     "ahead": true,
+     "deaths": 100,
+     "ratio": 0.7017543859649122,
+     "reference": 1.0,
+     "value": -0.3404546112703617,
+     "used": true
+    },
+    {
+     "winter": 1995,
+     "ahead": true,
+     "deaths": 110,
+     "ratio": 0.6875,
+     "reference": 1.0,
+     "value": -0.39487539284841544,
+     "used": true
+    },
+    {
+     "winter": 1996,
+     "ahead": true,
+     "deaths": 119,
+     "ratio": 0.7083333333333334,
+     "reference": 1.4833333333333334,
+     "value": -0.35024587894044273,
+     "used": true
+    },
+    {
+     "winter": 1997,
+     "ahead": true,
+     "deaths": 133,
+     "ratio": 0.6683417085427136,
+     "reference": 1.9694444444444443,
+     "value": -0.38923849405248634,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": true,
+     "deaths": 89,
+     "ratio": 0.4671916010498688,
+     "reference": 1.486111111111111,
+     "value": -0.7472986223843635,
+     "used": true
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 124,
+     "ratio": 0.8184818481848185,
+     "reference": 0.9916666666666667,
+     "value": -0.21353233180631334,
+     "used": true
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 127,
+     "ratio": 0.8063492063492064,
+     "reference": 0.9888888888888889,
+     "value": -0.2249898087964837,
+     "used": true
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 107,
+     "ratio": 0.6445783132530121,
+     "reference": 0.8976702508960573,
+     "value": -0.4045807386091498,
+     "used": true
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 106,
+     "ratio": 0.7464788732394366,
+     "reference": 0.8837813620071685,
+     "value": -0.2795399699070762,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 114,
+     "ratio": 0.7524752475247525,
+     "reference": 0.9694444444444444,
+     "value": -0.27240839184094573,
+     "used": true
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 164,
+     "ratio": 0.9111111111111111,
+     "reference": 0.9777777777777779,
+     "value": -0.0758963851432206,
+     "used": true
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 185,
+     "ratio": 0.9181141439205955,
+     "reference": 0.9861111111111112,
+     "value": -0.08301606914391295,
+     "used": true
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 186,
+     "ratio": 0.7167630057803468,
+     "reference": 0.9916666666666667,
+     "value": -0.3462383013546685,
+     "used": true
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 183,
+     "ratio": 0.6841121495327103,
+     "reference": 0.9972222222222222,
+     "value": -0.3633085844399837,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 159,
+     "ratio": 0.5988700564971752,
+     "reference": 0.9861111111111112,
+     "value": -0.5198544488467447,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 215,
+     "ratio": 0.8067542213883677,
+     "reference": 0.975,
+     "value": -0.22535686133575847,
+     "used": false
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 173,
+     "ratio": 0.6336996336996337,
+     "reference": 0.9805555555555555,
+     "value": -0.419863567665424,
+     "used": false
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 142,
+     "ratio": 0.47333333333333333,
+     "reference": 0.9861111111111112,
+     "value": -0.7290229613958793,
+     "used": false
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 175,
+     "ratio": 0.6469500924214417,
+     "reference": 0.9944444444444445,
+     "value": -0.4339378460666571,
+     "used": false
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 153,
+     "ratio": 0.6401673640167364,
+     "reference": 0.9833333333333334,
+     "value": -0.46186152960540605,
+     "used": true
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 158,
+     "ratio": 0.6810344827586207,
+     "reference": 0.9694444444444444,
+     "value": -0.3782480160023042,
+     "used": true
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 110,
+     "ratio": 0.4782608695652174,
+     "reference": 0.975,
+     "value": -0.7273585761530661,
+     "used": true
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 180,
+     "ratio": 0.7072691552062869,
+     "reference": 0.9833333333333334,
+     "value": -0.3665259285073718,
+     "used": true
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 159,
+     "ratio": 0.5760869565217391,
+     "reference": 0.9916666666666667,
+     "value": -0.6003624995523714,
+     "used": true
+    },
+    {
+     "winter": 2018,
+     "ahead": false,
+     "deaths": 139,
+     "ratio": 0.5650406504065041,
+     "reference": 0.9972222222222222,
+     "value": -0.5945163816812149,
+     "used": true
+    },
+    {
+     "winter": 2019,
+     "ahead": false,
+     "deaths": 126,
+     "ratio": 0.5454545454545454,
+     "reference": 0.9833333333333334,
+     "value": -0.6071951518783548,
+     "used": true
+    },
+    {
+     "winter": 2023,
+     "ahead": true,
+     "deaths": 184,
+     "ratio": 0.5575757575757576,
+     "reference": 0.9944444444444445,
+     "value": -0.5982543781816014,
+     "used": true
+    },
+    {
+     "winter": 2024,
+     "ahead": true,
+     "deaths": 181,
+     "ratio": 0.6104553119730185,
+     "reference": 1.0,
+     "value": -0.5224242192603071,
+     "used": true
+    },
+    {
+     "winter": 2025,
+     "ahead": true,
+     "deaths": 200,
+     "ratio": 0.6462035541195477,
+     "reference": 1.0,
+     "value": -0.4715992197419103,
+     "used": true
+    }
+   ]
+  },
+  "Mexico, Ciudad Ju\u00e1rez": {
+   "sd": 0.3747573576250923,
+   "df": 29,
+   "coefficients": [
+    0.06917477336422966
+   ],
+   "by_winter": [
+    {
+     "winter": 1991,
+     "ahead": true,
+     "deaths": 5,
+     "ratio": 0.37037037037037035,
+     "reference": 1.0,
+     "value": -0.9746070098769559,
+     "used": true
+    },
+    {
+     "winter": 1992,
+     "ahead": true,
+     "deaths": 6,
+     "ratio": 0.48,
+     "reference": 1.0,
+     "value": -0.6686314399260179,
+     "used": true
+    },
+    {
+     "winter": 1993,
+     "ahead": true,
+     "deaths": 9,
+     "ratio": 0.33962264150943394,
+     "reference": 1.0,
+     "value": -1.0491698071838895,
+     "used": true
+    },
+    {
+     "winter": 1994,
+     "ahead": true,
+     "deaths": 29,
+     "ratio": 0.5043478260869565,
+     "reference": 1.0,
+     "value": -0.6571975080129745,
+     "used": true
+    },
+    {
+     "winter": 1995,
+     "ahead": true,
+     "deaths": 59,
+     "ratio": 0.6020408163265306,
+     "reference": 1.0,
+     "value": -0.5475838289911202,
+     "used": true
+    },
+    {
+     "winter": 1996,
+     "ahead": true,
+     "deaths": 57,
+     "ratio": 0.4892703862660944,
+     "reference": 1.4833333333333334,
+     "value": -0.725594520717675,
+     "used": true
+    },
+    {
+     "winter": 1997,
+     "ahead": true,
+     "deaths": 62,
+     "ratio": 0.5535714285714286,
+     "reference": 1.9694444444444443,
+     "value": -0.5640728764461467,
+     "used": false
+    },
+    {
+     "winter": 1998,
+     "ahead": true,
+     "deaths": 71,
+     "ratio": 0.6454545454545455,
+     "reference": 1.486111111111111,
+     "value": -0.41050887894724447,
+     "used": true
+    },
+    {
+     "winter": 1999,
+     "ahead": false,
+     "deaths": 65,
+     "ratio": 0.5909090909090909,
+     "reference": 0.9916666666666667,
+     "value": -0.5524119354502008,
+     "used": true
+    },
+    {
+     "winter": 2000,
+     "ahead": false,
+     "deaths": 77,
+     "ratio": 0.7586206896551724,
+     "reference": 0.9888888888888889,
+     "value": -0.2956547388451571,
+     "used": true
+    },
+    {
+     "winter": 2001,
+     "ahead": false,
+     "deaths": 66,
+     "ratio": 0.6839378238341969,
+     "reference": 0.8976702508960573,
+     "value": -0.3110917924961207,
+     "used": true
+    },
+    {
+     "winter": 2002,
+     "ahead": false,
+     "deaths": 64,
+     "ratio": 0.5818181818181818,
+     "reference": 0.8837813620071685,
+     "value": -0.5160350419629939,
+     "used": false
+    },
+    {
+     "winter": 2003,
+     "ahead": false,
+     "deaths": 56,
+     "ratio": 0.48068669527896996,
+     "reference": 0.9694444444444444,
+     "value": -0.7087067111349613,
+     "used": true
+    },
+    {
+     "winter": 2004,
+     "ahead": false,
+     "deaths": 58,
+     "ratio": 0.4978540772532189,
+     "reference": 0.9777777777777779,
+     "value": -0.6632391753190567,
+     "used": true
+    },
+    {
+     "winter": 2005,
+     "ahead": false,
+     "deaths": 80,
+     "ratio": 0.6530612244897959,
+     "reference": 0.9861111111111112,
+     "value": -0.4212745868504185,
+     "used": true
+    },
+    {
+     "winter": 2006,
+     "ahead": false,
+     "deaths": 59,
+     "ratio": 0.5412844036697247,
+     "reference": 0.9916666666666667,
+     "value": -0.640129277876846,
+     "used": true
+    },
+    {
+     "winter": 2007,
+     "ahead": false,
+     "deaths": 27,
+     "ratio": 0.4426229508196721,
+     "reference": 0.9972222222222222,
+     "value": -0.7825572803628087,
+     "used": true
+    },
+    {
+     "winter": 2008,
+     "ahead": false,
+     "deaths": 10,
+     "ratio": 0.12195121951219512,
+     "reference": 0.9861111111111112,
+     "value": -2.118347408484889,
+     "used": true
+    },
+    {
+     "winter": 2009,
+     "ahead": false,
+     "deaths": 72,
+     "ratio": 0.6792452830188679,
+     "reference": 0.975,
+     "value": -0.40790370664711645,
+     "used": false
+    },
+    {
+     "winter": 2010,
+     "ahead": false,
+     "deaths": 42,
+     "ratio": 0.3700440528634361,
+     "reference": 0.9888888888888889,
+     "value": -0.9218780061474836,
+     "used": false
+    },
+    {
+     "winter": 2011,
+     "ahead": false,
+     "deaths": 38,
+     "ratio": 0.3220338983050847,
+     "reference": 1.0,
+     "value": -1.0954306389307884,
+     "used": false
+    },
+    {
+     "winter": 2012,
+     "ahead": false,
+     "deaths": 70,
+     "ratio": 0.8333333333333334,
+     "reference": 1.0,
+     "value": -0.1792411176675787,
+     "used": false
+    },
+    {
+     "winter": 2013,
+     "ahead": false,
+     "deaths": 39,
+     "ratio": 0.46706586826347307,
+     "reference": 1.0,
+     "value": -0.7927919332829023,
+     "used": false
+    },
+    {
+     "winter": 2014,
+     "ahead": false,
+     "deaths": 54,
+     "ratio": 0.7448275862068966,
+     "reference": 1.0,
+     "value": -0.28287522949945015,
+     "used": false
+    },
+    {
+     "winter": 2015,
+     "ahead": false,
+     "deaths": 21,
+     "ratio": 0.4375,
+     "reference": 1.0,
+     "value": -0.8063044407170347,
+     "used": false
+    },
+    {
+     "winter": 2016,
+     "ahead": false,
+     "deaths": 19,
+     "ratio": 0.3275862068965517,
+     "reference": 1.0,
+     "value": -1.1561578256062466,
+     "used": false
+    },
+    {
+     "winter": 2017,
+     "ahead": false,
+     "deaths": 32,
+     "ratio": 0.5079365079365079,
+     "reference": 1.0,
+     "value": -0.7746218058435632,
+     "used": false
+    },
+    {
+     "winter": 2018,
+     "ahead": false,
+     "deaths": 38,
+     "ratio": 0.7169811320754716,
+     "reference": 1.0,
+     "value": -0.3797770253884267,
+     "used": false
+    },
+    {
+     "winter": 2019,
+     "ahead": false,
+     "deaths": 35,
+     "ratio": 0.6862745098039216,
+     "reference": 1.0,
+     "value": -0.3785852401108534,
+     "used": false
+    },
+    {
+     "winter": 2023,
+     "ahead": false,
+     "deaths": 73,
+     "ratio": 0.73,
+     "reference": 1.0,
+     "value": -0.3427589537272277,
+     "used": false
+    },
+    {
+     "winter": 2024,
+     "ahead": false,
+     "deaths": 52,
+     "ratio": 0.5226130653266332,
+     "reference": 1.0,
+     "value": -0.7063614131504448,
+     "used": false
+    },
+    {
+     "winter": 2025,
+     "ahead": false,
+     "deaths": 55,
+     "ratio": 0.5913978494623656,
+     "reference": 1.0,
+     "value": -0.5948193808268503,
+     "used": false
+    }
+   ]
+  }
+ },
+ "together, without temperature and feasts": {
+  "log": -0.0029615024361991987,
+  "se": 0.02556455218589071,
+  "tau": 0.0,
+  "Q": 9.726067120896365,
+  "k": 19,
+  "cases": 19,
+  "countries": 13,
+  "winters_ahead": 54,
+  "deaths_ahead": 53903
+ },
+ "with_shortage, without temperature and feasts": {
+  "log": -0.0034057393769293437,
+  "se": 0.024898267496005794,
+  "tau": 0.0,
+  "Q": 9.735281160039671,
+  "k": 21,
+  "cases": 21,
+  "countries": 15,
+  "winters_ahead": 56,
+  "deaths_ahead": 60842
+ },
+ "made_up, without temperature and feasts": {
+  "changes": 94,
+  "against_error": 1.4036811984404223
+ },
+ "plain, without temperature and feasts": {
+  "log": -0.0029615024361991987,
+  "se": 0.02556455218589071,
+  "tau": 0.0,
+  "Q": 9.726067120896365,
+  "k": 19
+ },
+ "cases, without temperature and feasts": {
+  "United States, 1973/74": {
+   "first": 1974,
+   "log": -0.000794834275113343,
+   "scatter": 0.1543399364314455,
+   "own_error": 0.1311820177542094,
+   "against the winters before": 0.03846305305961175,
+   "against the winters after": -0.05968166527720098,
+   "winters_ahead": 1,
+   "winters_not": 10,
+   "deaths_ahead": 5104,
+   "deaths": 66419,
+   "plain": -0.15962549202894305,
+   "range": [
+    1968,
+    1978
+   ],
+   "ahead": [
+    1974
+   ],
+   "se": 0.21664406693731,
+   "record": "United States"
+  },
+  "Armenia, 1995/96": {
+   "first": 1996,
+   "log": 0.10121992034662425,
+   "scatter": 0.2843888053399155,
+   "own_error": 0.2580124724540664,
+   "against the winters before": 0.10121992034662425,
+   "winters_ahead": 1,
+   "winters_not": 2,
+   "deaths_ahead": 104,
+   "deaths": 280,
+   "plain": 0.10121992034662425,
+   "range": [
+    1994,
+    1996
+   ],
+   "ahead": [
+    1996
+   ],
+   "se": 0.39919121910257255,
+   "record": "Armenia"
+  },
+  "Belarus, since 2011": {
+   "first": 2012,
+   "log": 0.12942657209758923,
+   "scatter": 0.1015214658188396,
+   "own_error": 0.09277476129717163,
+   "against the winters before": 0.12942657209758923,
+   "winters_ahead": 5,
+   "winters_not": 3,
+   "deaths_ahead": 1072,
+   "deaths": 2737,
+   "plain": 0.12942657209758923,
+   "range": [
+    2002,
+    2019
+   ],
+   "ahead": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ],
+   "se": 0.14250377280801713,
+   "record": "Belarus"
+  },
+  "Colombia, 1992/93": {
+   "first": 1993,
+   "log": -0.015327545030862089,
+   "scatter": 0.09070936282602916,
+   "own_error": 0.08766376265255318,
+   "winters_ahead": 1,
+   "winters_not": 1,
+   "deaths_ahead": 1835,
+   "deaths": 3549,
+   "plain": -0.015327545030862089,
+   "range": [
+    1992,
+    1993
+   ],
+   "ahead": [
+    1993
+   ],
+   "se": 0.1273270271214077,
+   "record": "Colombia"
+  },
+  "Georgia, 1996/97": {
+   "first": 1997,
+   "log": 0.03398488442030015,
+   "scatter": 0.15665685907497628,
+   "own_error": 0.1409241948670961,
+   "against the winters after": 0.016463049722540563,
+   "winters_ahead": 1,
+   "winters_not": 7,
+   "deaths_ahead": 161,
+   "deaths": 1429,
+   "plain": 0.03398488442030015,
+   "range": [
+    1996,
+    2003
+   ],
+   "ahead": [
+    1997
+   ],
+   "se": 0.21989628769027506,
+   "record": "Georgia"
+  },
+  "Great Britain, 1968\u20131971": {
+   "first": 1969,
+   "log": 0.029998660293643453,
+   "scatter": 0.05764159862519126,
+   "own_error": 0.05416084037975735,
+   "against the winters before": 0.048512618792308615,
+   "against the winters after": 0.01889028519444441,
+   "winters_ahead": 3,
+   "winters_not": 16,
+   "deaths_ahead": 7808,
+   "deaths": 46998,
+   "plain": 0.029998660293643453,
+   "range": [
+    1963,
+    1981
+   ],
+   "ahead": [
+    1969,
+    1970,
+    1971
+   ],
+   "se": 0.08091042823823026,
+   "record": "Great Britain"
+  },
+  "Jordan, 2012/13": {
+   "first": 2013,
+   "log": -0.054178247608107744,
+   "scatter": 0.14092368134781524,
+   "own_error": 0.13196714813667143,
+   "against the winters before": -0.1353962958273951,
+   "against the winters after": 0.08118516609070459,
+   "winters_ahead": 1,
+   "winters_not": 16,
+   "deaths_ahead": 222,
+   "deaths": 3706,
+   "plain": -0.054178247608107744,
+   "range": [
+    2003,
+    2019
+   ],
+   "ahead": [
+    2013
+   ],
+   "se": 0.19781192192293748,
+   "record": "Jordan"
+  },
+  "Jordan, since 2022": {
+   "first": 2023,
+   "log": 0.1201300552179646,
+   "scatter": 0.14767021431705896,
+   "own_error": 0.1382848990444391,
+   "against the winters before": 0.1201300552179646,
+   "winters_ahead": 1,
+   "winters_not": 6,
+   "deaths_ahead": 169,
+   "deaths": 1228,
+   "plain": 0.1201300552179646,
+   "range": [
+    2014,
+    2023
+   ],
+   "ahead": [
+    2023
+   ],
+   "se": 0.20728190340652333,
+   "record": "Jordan"
+  },
+  "Kyrgyzstan, since 2005": {
+   "first": 2006,
+   "log": 0.04535137330833472,
+   "scatter": 0.16751408589565683,
+   "own_error": 0.15197758372085615,
+   "against the winters before": 0.04535137330833472,
+   "winters_ahead": 1,
+   "winters_not": 10,
+   "deaths_ahead": 364,
+   "deaths": 2478,
+   "plain": 0.04535137330833472,
+   "range": [
+    1996,
+    2014
+   ],
+   "ahead": [
+    2014
+   ],
+   "se": 0.23513637284566744,
+   "record": "Kyrgyzstan"
+  },
+  "Morocco, since 2018": {
+   "first": 2019,
+   "log": 0.03414131308967672,
+   "scatter": 0.06402349893511158,
+   "own_error": 0.05128344033075822,
+   "against the winters before": 0.03414131308967672,
+   "winters_ahead": 3,
+   "winters_not": 5,
+   "deaths_ahead": 3468,
+   "deaths": 9209,
+   "plain": 0.03414131308967672,
+   "range": [
+    2012,
+    2024
+   ],
+   "ahead": [
+    2019,
+    2023,
+    2024
+   ],
+   "se": 0.08986858171358653,
+   "record": "Morocco"
+  },
+  "Namibia, since 2018": {
+   "first": 2018,
+   "log": -0.1461120156156434,
+   "scatter": 0.05506257367557767,
+   "own_error": 0.04770784549320875,
+   "against the winters before": -0.1461120156156434,
+   "winters_ahead": 5,
+   "winters_not": 6,
+   "deaths_ahead": 831,
+   "deaths": 2262,
+   "plain": -0.1461120156156434,
+   "range": [
+    2012,
+    2024
+   ],
+   "ahead": [
+    2018,
+    2019,
+    2022,
+    2023,
+    2024
+   ],
+   "se": 0.07729029940614891,
+   "record": "Namibia"
+  },
+  "Russia, 2011\u20132014": {
+   "first": 2012,
+   "log": 0.000885746089805739,
+   "scatter": 0.04146545477448611,
+   "own_error": 0.03647541592192184,
+   "against the winters before": 0.000885746089805739,
+   "winters_ahead": 3,
+   "winters_not": 7,
+   "deaths_ahead": 24107,
+   "deaths": 86128,
+   "plain": 0.000885746089805739,
+   "range": [
+    2005,
+    2014
+   ],
+   "ahead": [
+    2012,
+    2013,
+    2014
+   ],
+   "se": 0.058204279251727796,
+   "record": "Russia"
+  },
+  "Turkey, 1978\u20131984": {
+   "first": 1985,
+   "log": 0.04778310556455678,
+   "scatter": 0.04871984861442025,
+   "own_error": 0.047283469205080746,
+   "against the winters after": 0.04778310556455678,
+   "winters_ahead": 6,
+   "winters_not": 10,
+   "deaths_ahead": 7585,
+   "deaths": 24376,
+   "plain": 0.04778310556455678,
+   "range": [
+    1979,
+    1994
+   ],
+   "ahead": [
+    1979,
+    1980,
+    1981,
+    1982,
+    1983,
+    1984
+   ],
+   "se": 0.06838713549092536,
+   "record": "Turkey"
+  },
+  "Turkey, since 2016": {
+   "first": 2017,
+   "log": 0.017174303872323216,
+   "scatter": 0.04871984861442025,
+   "own_error": 0.047283469205080746,
+   "against the winters before": 0.017174303872323216,
+   "winters_ahead": 6,
+   "winters_not": 10,
+   "deaths_ahead": 4683,
+   "deaths": 15106,
+   "plain": 0.017174303872323216,
+   "range": [
+    2007,
+    2025
+   ],
+   "ahead": [
+    2017,
+    2018,
+    2019,
+    2023,
+    2024,
+    2025
+   ],
+   "se": 0.06838713549092536,
+   "record": "Turkey"
+  },
+  "Chile, 2015": {
+   "first": 2015,
+   "log": -0.01885706603723858,
+   "scatter": 0.07332690355527649,
+   "own_error": 0.06866654526288822,
+   "against the winters before": -0.01816253969237558,
+   "against the winters after": -0.020014609945343542,
+   "winters_ahead": 1,
+   "winters_not": 16,
+   "deaths_ahead": 687,
+   "deaths": 12077,
+   "plain": -0.01885706603723858,
+   "range": [
+    2005,
+    2023
+   ],
+   "ahead": [
+    2015
+   ],
+   "se": 0.10292759586039577,
+   "record": "Chile"
+  },
+  "Lithuania, 1999\u20132002": {
+   "first": 1999,
+   "log": 0.004414543089193423,
+   "scatter": 0.19008864767751596,
+   "own_error": 0.1809015660084903,
+   "winters_ahead": 3,
+   "winters_not": 1,
+   "deaths_ahead": 627,
+   "deaths": 868,
+   "plain": 0.004414543089193423,
+   "range": [
+    1999,
+    2002
+   ],
+   "ahead": [
+    2000,
+    2001,
+    2002
+   ],
+   "se": 0.2668238607818948,
+   "record": "Lithuania"
+  },
+  "Mexico, Quintana Roo, 1997/98": {
+   "first": 1998,
+   "log": -0.2301934891758491,
+   "scatter": 0.314292995434909,
+   "own_error": 0.300728433563525,
+   "against the winters after": -0.19557888900314369,
+   "winters_ahead": 1,
+   "winters_not": 9,
+   "deaths_ahead": 34,
+   "deaths": 544,
+   "plain": -0.2301934891758491,
+   "range": [
+    1997,
+    2008
+   ],
+   "ahead": [
+    1998
+   ],
+   "se": 0.44116716849350324,
+   "record": "Mexico, Quintana Roo"
+  },
+  "Mexico, Quintana Roo, 2015\u20132025": {
+   "first": 2016,
+   "log": 0.0921346701252182,
+   "scatter": 0.14693707743625453,
+   "own_error": 0.14059542456127916,
+   "against the winters before": 0.0921346701252182,
+   "winters_ahead": 7,
+   "winters_not": 10,
+   "deaths_ahead": 588,
+   "deaths": 1131,
+   "plain": 0.0921346701252182,
+   "range": [
+    2006,
+    2025
+   ],
+   "ahead": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2023,
+    2024,
+    2025
+   ],
+   "se": 0.20625281295105488,
+   "record": "Mexico, Quintana Roo"
+  },
+  "Mexico, Chihuahua, 1990\u20131998": {
+   "first": 1999,
+   "log": -0.2758337959324634,
+   "scatter": 0.10565351445795604,
+   "own_error": 0.1012506781984913,
+   "against the winters after": -0.2758337959324634,
+   "winters_ahead": 7,
+   "winters_not": 9,
+   "deaths_ahead": 592,
+   "deaths": 1941,
+   "plain": -0.2758337959324634,
+   "range": [
+    1991,
+    2008
+   ],
+   "ahead": [
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1998
+   ],
+   "se": 0.14830385179378622,
+   "record": "Mexico, Chihuahua"
+  },
+  "Mexico, Chihuahua, since 2022": {
+   "first": 2023,
+   "log": 0.015588963554030832,
+   "scatter": 0.14467203287080183,
+   "own_error": 0.13864320103002556,
+   "against the winters before": 0.015588963554030832,
+   "winters_ahead": 3,
+   "winters_not": 7,
+   "deaths_ahead": 565,
+   "deaths": 1590,
+   "plain": 0.015588963554030832,
+   "range": [
+    2013,
+    2025
+   ],
+   "ahead": [
+    2023,
+    2024,
+    2025
+   ],
+   "se": 0.20307341248089927,
+   "record": "Mexico, Chihuahua"
+  },
+  "Mexico, Ciudad Ju\u00e1rez, 1990\u20131998": {
+   "first": 1999,
+   "log": -0.0058140756305637975,
+   "scatter": 0.1945931481651987,
+   "own_error": 0.18675400984183477,
+   "against the winters after": -0.0058140756305637975,
+   "winters_ahead": 7,
+   "winters_not": 9,
+   "deaths_ahead": 236,
+   "deaths": 734,
+   "plain": -0.0058140756305637975,
+   "range": [
+    1991,
+    2008
+   ],
+   "ahead": [
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1998
+   ],
+   "se": 0.27314674342482076,
+   "record": "Mexico, Ciudad Ju\u00e1rez"
+  }
+ },
+ "one left out": {
+  "Armenia, 1995/96": {
+   "log": 0.0004505795791785489,
+   "se": 0.018831690088800323,
+   "tau": 0.0,
+   "Q": 15.873624756704231,
+   "k": 18
+  },
+  "Belarus, since 2011": {
+   "log": -0.001374909423361312,
+   "se": 0.019059568687274302,
+   "tau": 0.0,
+   "Q": 15.493293961513588,
+   "k": 18
+  },
+  "Georgia, 1996/97": {
+   "log": 0.00023840869544920594,
+   "se": 0.018886286395060466,
+   "tau": 0.0,
+   "Q": 15.85323404750501,
+   "k": 18
+  },
+  "Great Britain, 1968\u20131971": {
+   "log": -0.008019799625744582,
+   "se": 0.020317220997382538,
+   "tau": 0.0,
+   "Q": 14.639941567773738,
+   "k": 18
+  },
+  "Jordan, 2012/13": {
+   "log": 0.0005575862917350269,
+   "se": 0.018936084819931445,
+   "tau": 0.0,
+   "Q": 15.902155649052961,
+   "k": 18
+  },
+  "Jordan, since 2022": {
+   "log": -0.0009190393060103991,
+   "se": 0.018923157782320985,
+   "tau": 0.0,
+   "Q": 15.39575982420879,
+   "k": 18
+  },
+  "Kyrgyzstan, since 2005": {
+   "log": 0.0013508432869377125,
+   "se": 0.01887693616717022,
+   "tau": 0.0,
+   "Q": 15.75446738020514,
+   "k": 18
+  },
+  "Morocco, since 2018": {
+   "log": -0.0027390215581933634,
+   "se": 0.01911088397512806,
+   "tau": 0.0,
+   "Q": 14.944787300594871,
+   "k": 18
+  },
+  "Namibia, since 2018": {
+   "log": 0.013943469663044293,
+   "se": 0.01956163514057317,
+   "tau": 0.0,
+   "Q": 9.922247323370783,
+   "k": 18
+  },
+  "Russia, 2011\u20132014": {
+   "log": 0.0028820309383093537,
+   "se": 0.021387230529390004,
+   "tau": 0.0,
+   "Q": 15.856894327980475,
+   "k": 18
+  },
+  "Turkey, 1978\u20131984": {
+   "log": -0.00790364458616421,
+   "se": 0.020562370024433917,
+   "tau": 0.0,
+   "Q": 14.850633638021883,
+   "k": 18
+  },
+  "Turkey, since 2016": {
+   "log": 0.0015798394304834583,
+   "se": 0.020562370024433917,
+   "tau": 0.0,
+   "Q": 15.892076261279682,
+   "k": 18
+  },
+  "Chile, 2015": {
+   "log": 0.0018532959140155323,
+   "se": 0.019234392931003985,
+   "tau": 0.0,
+   "Q": 15.819661609425145,
+   "k": 18
+  },
+  "Lithuania, 1999\u20132002": {
+   "log": 0.001363161030804342,
+   "se": 0.01886622397487636,
+   "tau": 0.0,
+   "Q": 15.726386590821612,
+   "k": 18
+  },
+  "Mexico, Quintana Roo, 1997/98": {
+   "log": 0.0013264927021341734,
+   "se": 0.018816947686919692,
+   "tau": 0.0,
+   "Q": 15.418066218759677,
+   "k": 18
+  },
+  "Mexico, Quintana Roo, 2015\u20132025": {
+   "log": -0.0012286002356206545,
+   "se": 0.018904059661598565,
+   "tau": 0.0,
+   "Q": 15.0519618592224,
+   "k": 18
+  },
+  "Mexico, Chihuahua, 1990\u20131998": {
+   "log": 0.006938152318021221,
+   "se": 0.019008103223054747,
+   "tau": 0.0,
+   "Q": 11.064386783212198,
+   "k": 18
+  },
+  "Mexico, Chihuahua, since 2022": {
+   "log": 0.0006340075743855617,
+   "se": 0.018906710543086718,
+   "tau": 0.0,
+   "Q": 15.903990057268228,
+   "k": 18
+  },
+  "Mexico, Ciudad Ju\u00e1rez, 1990\u20131998": {
+   "log": 0.0006500154232181418,
+   "se": 0.01885577236895539,
+   "tau": 0.0,
+   "Q": 15.904111963403306,
+   "k": 18
+  }
+ },
+ "without the two that stand apart": {
+  "log": 0.021089025523556834,
+  "se": 0.01980481344020544,
+  "tau": 0.0,
+  "Q": 4.588640681147272,
+  "k": 17
+ },
+ "without the five cases found last": {
+  "log": -0.0028145248301400284,
+  "se": 0.022574873504689,
+  "tau": 0.030491977835063373,
+  "Q": 15.094516026301621,
+  "k": 14
+ },
+ "scatter between the cases": {
+  "Q": 15.904172628982064,
+  "P": 0.5992351258077366,
+  "Q_errors_not_widened": 28.07910818087923,
+  "P_errors_not_widened": 0.06086150469272333,
+  "freedom": 18,
+  "estimate_errors_not_widened": {
+   "log": -0.0008612979129506148,
+   "se": 0.02166333297309895,
+   "tau": 0.04952665012183251,
+   "Q": 28.07910818087923,
+   "k": 19
+  },
+  "one_more_case": [
+   -10.855557333401233,
+   11.984421813517798
+  ]
+ },
+ "made-up changes by record": {
+  "Armenia": {
+   "changes": 2,
+   "without_overlap": 1,
+   "against_error": 1.2212921386409654
+  },
+  "Belarus": {
+   "changes": 2,
+   "without_overlap": 1,
+   "against_error": 2.053126332380256
+  },
+  "Colombia": {
+   "changes": 14,
+   "without_overlap": 2,
+   "against_error": 0.8037994883931405
+  },
+  "Georgia": {
+   "changes": 1,
+   "without_overlap": 1,
+   "against_error": 2.44242207514984
+  },
+  "Great Britain": {
+   "changes": 3,
+   "without_overlap": 1,
+   "against_error": 1.6724150922343315
+  },
+  "Jordan": {
+   "changes": 4,
+   "without_overlap": 1,
+   "against_error": 0.27377340505124365
+  },
+  "Kyrgyzstan": {
+   "changes": 2,
+   "without_overlap": 1,
+   "against_error": 0.3007989002619852
+  },
+  "Turkey": {
+   "changes": 21,
+   "without_overlap": 2,
+   "against_error": 0.4898824707176874
+  },
+  "Chile": {
+   "changes": 4,
+   "without_overlap": 1,
+   "against_error": 1.7314515703528774
+  },
+  "Lithuania": {
+   "changes": 12,
+   "without_overlap": 1,
+   "against_error": 1.5431746945815479
+  },
+  "Mexico, Quintana Roo": {
+   "changes": 6,
+   "without_overlap": 1,
+   "against_error": 0.8408449665527917
+  },
+  "Mexico, Chihuahua": {
+   "changes": 10,
+   "without_overlap": 1,
+   "against_error": 1.4469685953609364
+  },
+  "Mexico, Ciudad Ju\u00e1rez": {
+   "changes": 13,
+   "without_overlap": 2,
+   "against_error": 1.3037800538917141
+  }
+ },
+ "other choices": {
+  "months of reference 5, 6, 7, 8": {
+   "log": -0.010206084434721452,
+   "se": 0.02022037747631961,
+   "tau": 0.019632611599143267,
+   "Q": 18.930723798793963,
+   "k": 19
+  },
+  "months of reference 5, 6, 7, 8, 9": {
+   "log": -0.006338034950123011,
+   "se": 0.019230353745748014,
+   "tau": 0.0,
+   "Q": 17.61775849986698,
+   "k": 19
+  },
+  "months of reference 6, 7, 8": {
+   "log": -0.010110754695866754,
+   "se": 0.021171106193850105,
+   "tau": 0.026792587174267683,
+   "Q": 19.73238772051885,
+   "k": 19
+  },
+  "months of reference 6, 7, 8, 9": {
+   "log": -0.001087738348071078,
+   "se": 0.02078433326993529,
+   "tau": 0.019087258171577644,
+   "Q": 18.822880542745402,
+   "k": 19
+  },
+  "months of reference 4, 5, 6, 7, 8, 9, 10": {
+   "log": 0.0058962064978997095,
+   "se": 0.019321244630812893,
+   "tau": 0.0,
+   "Q": 14.771324681817834,
+   "k": 19
+  },
+  "months of reference 3, 4, 5, 6, 7, 8, 9, 10": {
+   "log": 0.00645938601642004,
+   "se": 0.01908133278728629,
+   "tau": 0.0,
+   "Q": 13.772845182010235,
+   "k": 19
+  },
+  "months of reference 4, 5, 9, 10": {
+   "log": 0.008862845298667201,
+   "se": 0.019577144814407983,
+   "tau": 0.0,
+   "Q": 14.385956826656123,
+   "k": 19
+  },
+  "3 winters on each side": {
+   "log": -0.01753496412873186,
+   "se": 0.02571670405539825,
+   "tau": 0.0,
+   "Q": 9.067078955378834,
+   "k": 13
+  },
+  "5 winters on each side": {
+   "log": -0.013963982183069672,
+   "se": 0.022178751086971468,
+   "tau": 0.0,
+   "Q": 8.852935421480863,
+   "k": 17
+  },
+  "7 winters on each side": {
+   "log": -0.010381768149528544,
+   "se": 0.024378848221874944,
+   "tau": 0.03688400182600134,
+   "Q": 18.823287010267197,
+   "k": 17
+  },
+  "15 winters on each side": {
+   "log": 0.006172546792986943,
+   "se": 0.019625577216235195,
+   "tau": 0.022626995731465104,
+   "Q": 19.38420312080618,
+   "k": 19
+  },
+  "all winters on each side": {
+   "log": 0.00539143030842031,
+   "se": 0.021635638855951045,
+   "tau": 0.03807143027975645,
+   "Q": 22.201497064523373,
+   "k": 19
+  }
+ }
+}

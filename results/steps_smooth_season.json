@@ -1,0 +1,78 @@
+{
+ "whole day, 1 wave": {
+  "together": 0.0009007781767820627,
+  "spring": -0.0005268795907772207,
+  "autumn": 0.0023284359443413462,
+  "by_country": {
+   "United States, spring": 0.0014258147198593356,
+   "United States, autumn": 0.00426728316613978,
+   "Mexico, spring": -0.002156253035294079,
+   "Mexico, autumn": -0.0019557634836337326,
+   "Brazil, spring": -0.00292458255287994,
+   "Brazil, autumn": 0.0016847572822338835,
+   "Australia, spring": -8.572565263913547e-05,
+   "Australia, autumn": 0.000702368703314281,
+   "Great Britain, spring": -0.005232070555448624,
+   "Great Britain, autumn": -0.0019555718246555016,
+   "Continental Europe and Israel, spring": -0.0018165155269535473,
+   "Continental Europe and Israel, autumn": 0.002958629393155546
+  }
+ },
+ "all other hours, 1 wave": {
+  "together": 0.002614896392119809,
+  "spring": 0.001219256016015473,
+  "autumn": 0.004010536768224145,
+  "by_country": {
+   "United States, spring": 0.003432155781610373,
+   "United States, autumn": 0.006047119036296722,
+   "Mexico, spring": -0.0014176449075279328,
+   "Mexico, autumn": -0.0012039618248536053,
+   "Brazil, spring": -0.0011493702082525064,
+   "Brazil, autumn": 0.002349942655189397,
+   "Australia, spring": 0.002159834692179432,
+   "Australia, autumn": 0.0031207729589731495,
+   "Great Britain, spring": -0.0008617969739153219,
+   "Great Britain, autumn": 0.0028443090804029466,
+   "Continental Europe and Israel, spring": 0.0024035213142648937,
+   "Continental Europe and Israel, autumn": 0.007245459144309414
+  }
+ },
+ "whole day, 2 waves": {
+  "together": 0.001351293845206859,
+  "spring": 0.008883723193961423,
+  "autumn": -0.006181135503547704,
+  "by_country": {
+   "United States, spring": 0.011702629076956628,
+   "United States, autumn": -0.003529762393609389,
+   "Mexico, spring": 0.008151001744913329,
+   "Mexico, autumn": -0.01225220021772794,
+   "Brazil, spring": 0.0026535999246230526,
+   "Brazil, autumn": 0.0030439129703170704,
+   "Australia, spring": 0.0013232299107477233,
+   "Australia, autumn": -0.00829410938067409,
+   "Great Britain, spring": 0.005848452278121813,
+   "Great Britain, autumn": -0.014902617701903863,
+   "Continental Europe and Israel, spring": 0.002933306797978813,
+   "Continental Europe and Israel, autumn": -0.008716959270304778
+  }
+ },
+ "all other hours, 2 waves": {
+  "together": 0.004176386591994257,
+  "spring": 0.010615379084743705,
+  "autumn": -0.0022626059007551888,
+  "by_country": {
+   "United States, spring": 0.013781417160677198,
+   "United States, autumn": -0.0010908327336403715,
+   "Mexico, spring": 0.008900469496711137,
+   "Mexico, autumn": -0.012094355138234739,
+   "Brazil, spring": 0.005282452771301317,
+   "Brazil, autumn": 0.006715084619431456,
+   "Australia, spring": 0.0033060897016458264,
+   "Australia, autumn": -0.00519828666124075,
+   "Great Britain, spring": 0.011926159450648358,
+   "Great Britain, autumn": -0.005393576001188799,
+   "Continental Europe and Israel, spring": 0.00697936492095265,
+   "Continental Europe and Israel, autumn": -0.0029439640634903383
+  }
+ }
+}

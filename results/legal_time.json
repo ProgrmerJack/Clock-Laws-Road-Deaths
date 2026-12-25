@@ -1,0 +1,333 @@
+{
+ "United States": {
+  "in_the_hour": 33,
+  "two_and_one_week_before_and_after": [
+   404,
+   414,
+   423,
+   426
+  ]
+ },
+ "Mexico, road deaths": {
+  "in_the_hour": 56,
+  "two_and_one_week_before_and_after": [
+   72,
+   64,
+   113,
+   87
+  ]
+ },
+ "Mexico, crashes in cities": {
+  "in_the_hour": 625,
+  "two_and_one_week_before_and_after": [
+   1207,
+   1094,
+   1153,
+   1134
+  ]
+ },
+ "Brazil, road deaths": {
+  "in_the_hour": 6,
+  "two_and_one_week_before_and_after": [
+   28,
+   28,
+   44,
+   61
+  ]
+ },
+ "Uruguay": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "Australia": {
+  "in_the_hour": 2,
+  "two_and_one_week_before_and_after": [
+   2,
+   6,
+   3,
+   3
+  ]
+ },
+ "Great Britain, all crashes": {
+  "in_the_hour": 142,
+  "two_and_one_week_before_and_after": [
+   530,
+   531,
+   563,
+   459
+  ]
+ },
+ "Russia, all crashes": {
+  "in_the_hour": 1,
+  "two_and_one_week_before_and_after": [
+   2,
+   0,
+   4,
+   0
+  ]
+ },
+ "France, all crashes": {
+  "in_the_hour": 7,
+  "two_and_one_week_before_and_after": [
+   81,
+   63,
+   74,
+   85
+  ]
+ },
+ "Poland, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   6,
+   14,
+   9,
+   8
+  ]
+ },
+ "Belgium, all crashes": {
+  "in_the_hour": 1,
+  "two_and_one_week_before_and_after": [
+   13,
+   8,
+   11,
+   8
+  ]
+ },
+ "Czechia, all crashes": {
+  "in_the_hour": 1,
+  "two_and_one_week_before_and_after": [
+   3,
+   6,
+   5,
+   0
+  ]
+ },
+ "Portugal, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   5,
+   8,
+   4,
+   9
+  ]
+ },
+ "Slovenia, all crashes": {
+  "in_the_hour": 1,
+  "two_and_one_week_before_and_after": [
+   2,
+   1,
+   1,
+   2
+  ]
+ },
+ "Israel, all crashes": {
+  "in_the_hour": 1,
+  "two_and_one_week_before_and_after": [
+   2,
+   3,
+   0,
+   2
+  ]
+ },
+ "Catalonia, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   1,
+   0,
+   4,
+   1
+  ]
+ },
+ "Rome, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   1,
+   0,
+   1,
+   1
+  ]
+ },
+ "Slovakia, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "Lithuania, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   0,
+   2,
+   2,
+   2
+  ]
+ },
+ "Estonia, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   3,
+   0,
+   0,
+   0
+  ]
+ },
+ "Madrid, all crashes": {
+  "in_the_hour": 0,
+  "two_and_one_week_before_and_after": [
+   0,
+   3,
+   2,
+   2
+  ]
+ },
+ "Russia, before the change": {
+  "half_noted_as_daylight_minutes_after_sunset": -0.3815558851287584,
+  "share": [
+   [
+    -70,
+    0.9448123620309051
+   ],
+   [
+    -50,
+    0.92018779342723
+   ],
+   [
+    -30,
+    0.8413978494623656
+   ],
+   [
+    -10,
+    0.612987012987013
+   ],
+   [
+    10,
+    0.3780487804878049
+   ],
+   [
+    30,
+    0.10074626865671642
+   ],
+   [
+    50,
+    0.04821150855365474
+   ],
+   [
+    70,
+    0.04153846153846154
+   ],
+   [
+    90,
+    0.02622950819672131
+   ],
+   [
+    110,
+    0.026362038664323375
+   ],
+   [
+    130,
+    0.029850746268656716
+   ]
+  ]
+ },
+ "Russia, since the change": {
+  "half_noted_as_daylight_minutes_after_sunset": 50.59080176618896,
+  "share": [
+   [
+    -70,
+    0.9701666020922123
+   ],
+   [
+    -50,
+    0.9599841521394612
+   ],
+   [
+    -30,
+    0.9505969534787979
+   ],
+   [
+    -10,
+    0.9142973192526401
+   ],
+   [
+    10,
+    0.8444724674232871
+   ],
+   [
+    30,
+    0.7044403330249769
+   ],
+   [
+    50,
+    0.50753524550316
+   ],
+   [
+    70,
+    0.25244983667755483
+   ],
+   [
+    90,
+    0.10555555555555556
+   ],
+   [
+    110,
+    0.058108995403808275
+   ],
+   [
+    130,
+    0.037298387096774195
+   ]
+  ]
+ },
+ "Kazakhstan, moved in 2024, 2019 to 2023": {
+  "crashes": 44135,
+  "hour_with_most": 18,
+  "share": 0.07601676673841622
+ },
+ "Kazakhstan, moved in 2024, June 2024 on": {
+  "crashes": 49879,
+  "hour_with_most": 18,
+  "share": 0.08368251167826139
+ },
+ "Kazakhstan, not moved in 2024, 2019 to 2023": {
+  "crashes": 8003,
+  "hour_with_most": 18,
+  "share": 0.08096963638635511
+ },
+ "Kazakhstan, not moved in 2024, June 2024 on": {
+  "crashes": 14526,
+  "hour_with_most": 18,
+  "share": 0.08515764835467438
+ },
+ "Mexico, road user not stated": {
+  "2004": 0.4051951476793249,
+  "2005": 0.423043424163245,
+  "2006": 0.4199903892359443,
+  "2007": 0.42983659723088435,
+  "2008": 0.47288404810528706,
+  "2009": 0.42752231386284034,
+  "2010": 0.4264532831254413,
+  "2011": 0.4381193823461627,
+  "2012": 0.44687330070690595,
+  "2013": 0.41121157323688967,
+  "2014": 0.424963924963925,
+  "2015": 0.4278055754110079,
+  "2016": 0.4143905667188064,
+  "2017": 0.429584473749689,
+  "2018": 0.45569620253164556,
+  "2019": 0.4819616685456595,
+  "2020": 0.5261037955073586,
+  "2021": 0.5078987837271075,
+  "2022": 0.5381912817176318,
+  "2023": 0.5339560716990659,
+  "2024": 0.5072937625754527,
+  "2025": 0.5175097276264592
+ }
+}
