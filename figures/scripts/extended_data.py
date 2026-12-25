@@ -220,7 +220,7 @@ def extended3():
                 ms=4.2,
                 mec="white",
                 mew=0.6,
-                label=k,
+                label="without pedestrians" if k == "nobody on foot" else "with pedestrians",
             )
         percent_axis(ax, "y", (-90, -80, -60, -40, 0, 50), -94, 118)
         ax.set(xlim=(0, 102), xticks=(0, 25, 50, 75, 100), xlabel="night crashes on lit streets, %")
@@ -304,8 +304,8 @@ def extended4():
         ("season learned from all years", L["whole day"]["together"], GREY),
         ("clock forward only", W["spring"], GREY),
         ("clock back only", W["autumn"], GREY),
-        ("somebody on foot", S["somebody on foot"]["together"], EVENING),
-        ("nobody on foot", S["nobody on foot"]["together"], GREY),
+        ("with pedestrians", S["somebody on foot"]["together"], EVENING),
+        ("without pedestrians", S["nobody on foot"]["together"], GREY),
     ]
     names = {
         "none": "no drift of the seasons",

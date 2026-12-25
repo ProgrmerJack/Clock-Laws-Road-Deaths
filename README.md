@@ -1,4 +1,4 @@
-# Daylight saving time shifts road deaths but changes their number far less than darkness does
+# Daylight saving time shifts road deaths within the day but hardly changes their number
 
 Code for the paper by **Abduxoliq Ashuraliyev** (Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan; ORCID [0009-0003-5482-5526](https://orcid.org/0009-0003-5482-5526)).
 
@@ -10,7 +10,8 @@ From this it shows:
 - that all other hours of the day have more fatal crashes with the clock ahead and give the gain back, so that the number of road deaths over the whole day hardly changes;
 - that road deaths by month and whole winters with the clock ahead agree;
 - for whom the light matters (people on foot, age, severity), that traffic and people on foot are not fewer in the light hour, and that street lamps do not replace daylight;
-- what the dark itself adds to road deaths, whatever the clock, in the evening, in the morning and at night;
+- what darkness itself adds to road deaths, whatever the clock, in the evening, in the morning and at night;
+- how this toll has changed over the years in fifteen countries, and whether darkness itself has become more dangerous;
 - what permanent daylight saving time or permanent standard time would move in the United States.
 
 | Country | Source | Years | Fatal crashes |
@@ -39,7 +40,7 @@ From this it shows:
 
 The registers by month are those of Armenia, Australia, Azerbaijan, Belarus, Brazil, Canada, Chile, Estonia, Finland, France, Georgia, Great Britain, Israel, Jordan, Kyrgyzstan, Latvia, Lithuania, Mexico, Morocco, Namibia, New Zealand, Norway, Russia, Turkey, the United States (1962–1973 and 1975–2024) and West Germany; three more records are shown apart (Australia 1969–1978, Colombia, Iran). The records typed or read for whole winters are described in `data/typed/road_deaths_winters_sources.md`. All sources are public. No file with names of persons is used.
 
-**Data:** Zenodo, doi:[10.5281/zenodo.25629575](https://doi.org/10.5281/zenodo.25629575)
+**Data:** Zenodo, doi:[10.5281/zenodo.25629574](https://doi.org/10.5281/zenodo.25629574) (all versions)
 
 ---
 
@@ -49,7 +50,8 @@ The registers by month are those of Armenia, Australia, Azerbaijan, Belarus, Bra
 git clone https://github.com/ProgrmerJack/Clock-Laws-Road-Deaths.git && cd Clock-Laws-Road-Deaths
 pip install -r requirements.txt
 
-# 1. figures and list of numbers, from the results in this repository (seconds)
+# 1. figures and list of numbers, from the results in this repository (seconds); Extended Data Fig. 5 also needs the
+#    crash records of Brazil and California from step 3
 python figures/scripts/main_figures.py && python figures/scripts/extended_data.py extended1 extended2 extended3 extended4 extended6
 python pipeline/13_numbers.py
 
@@ -64,6 +66,7 @@ python pipeline/06b_season_model.py
 python pipeline/07_registers.py fit midday on_foot both
 python pipeline/07b_winters.py
 python pipeline/08_other_laws.py
+python pipeline/04b_dark.py by_year                      # with results/darkness.json and nights.json of this repository
 
 # 3. everything from the files of the agencies: about 9 GB of public files, 15 GB once California's crash database is
 #    unpacked; allow several hours, servers are asked for one file at a time. Brazil's highway crashes are saved by hand,
@@ -91,7 +94,7 @@ The data can lie in another folder: set `CLOCK_LAWS_DATA`. Results are written t
 │   ├── 02_fatal_crashes.py    one table for all countries, one row a fatal crash
 │   ├── 03_two_hours.py        the evening hour and the morning hour: countries, single changes, years, profile, other choices
 │   ├── 04_when_and_whom.py    clock time, season, road user, age, severity, street lighting; the first hour after sunset
-│   ├── 04b_dark.py            the added risk in the dark: dark against light places in the evening, in the morning and at night
+│   ├── 04b_dark.py            the added risk in the dark, by laws and by dark against light places, and its toll over the years
 │   ├── 05_other_hours.py      unchanged hours; the two hours in number; weeks compared between years
 │   ├── 06_total_number.py     the whole day and its parts: the step at every switch of the clock, and at dates without a switch; plain counts; all injuries
 │   ├── 06b_season_model.py    the same steps with the season learned from all years together
@@ -120,13 +123,16 @@ Each script starts with a description of what it computes and which file it writ
 |---|---|---|
 | Fig. 4a (plain counts by week from the switch) | `06_total_number.py counts` | `weekly_counts.json` |
 | Fig. 1b,c, Fig. 4b, Supplementary Note 3 (parts of the day and whole day at the switches; first week after a switch) | `06_total_number.py steps` | `steps.json` |
+| Fig. 1d (what a clock law changes and what darkness adds) | `06_total_number.py steps`, `04b_dark.py darkness` | `steps.json`, `darkness.json` |
 | Fig. 2a,b (all countries) | `03_two_hours.py countries`, `05_other_hours.py numbers` | `countries.json`, `numbers.json` |
 | Fig. 2c,d, Extended Data Fig. 1 (profile by minutes) | `03_two_hours.py profile` | `profile.json` |
 | Fig. 3a–c (clock time, season, people on foot) | `04_when_and_whom.py hours` | `hours_seasons.json` |
 | Fig. 3c (road user, age) | `04_when_and_whom.py people` | `people.json` |
 | Fig. 6a, Supplementary Note 9 (the added risk in the dark) | `04b_dark.py darkness` | `darkness.json` |
-| Fig. 6b,c, Supplementary Note 9 (dark and light at the same clock time in different places) | `04b_dark.py by_place` | `darkness_by_place.json` |
-| Fig. 6d, Supplementary Note 9 (dark and light nights in the north; vehicles at night) | `04b_dark.py nights`, `traffic` | `nights.json`, `nights_traffic.json` |
+| Fig. 6b, Supplementary Note 9 (the toll of darkness by country and year) | `04b_dark.py by_year` | `darkness_by_year.json` |
+| Fig. 6c, Supplementary Note 9 (the same evening hour in light and in dark over fifty years) | `04b_dark.py same_hour` | `darkness_same_hour.json` |
+| Fig. 6d,e, Supplementary Note 9 (dark and light at the same clock time in different places) | `04b_dark.py by_place` | `darkness_by_place.json` |
+| Fig. 6f, Supplementary Note 9 (dark and light nights in the north; vehicles at night) | `04b_dark.py nights`, `traffic` | `nights.json`, `nights_traffic.json` |
 | Fig. 3d (severity) | `04_when_and_whom.py severity`, `09_mexico_brazil.py police` | `severity.json`, `police.json` |
 | Fig. 4c, Supplementary Note 6 (crashes and traffic by hours from sunset; people on foot counted) | `06_total_number.py steps`, `12_traffic.py` | `steps.json`, `traffic.json`, `traffic_europe.json`, `walkers.json` |
 | Fig. 4d (all injuries at the switches) | `06_total_number.py injuries` | `injuries.json` |
@@ -159,16 +165,16 @@ A few numbers of the supplement are not recomputed here: the injuries among 133 
 
 ## Names in the result files
 
-`evening`: the evening hour, light (clock ahead) against dark (clock not ahead). `morning`: the morning hour, dark (clock ahead) against light. `late evening` is called the later evening in the paper, `badly hurt` seriously injured, `made up` placebo. `log` is the logarithm of the ratio, `se` its error; the change in per cent is 100 (exp(log) − 1). In `end_of_dst*.json`, `police.json` and `mexico_places.json` the comparison runs the other way, years after the law against years before: `evening` is the hour that turned dark. `n_ahead`, `n_not`: crashes in the hour with the clock ahead and not ahead. In `steps.json`, `of 1,000` gives the share of each part of the day among 1,000 fatal crashes with the clock not ahead and its change, with `low` and `high`; `se_model` is the error of the model alone, `se` the larger of this and the scatter at dates without a switch. In `registers.json`, `first` and `last` of Iran are years of the Persian calendar. In `winters.json`, a winter bears the year of its January; `ratio` is the number of deaths in the winter for each death in the halves of the year beside it, `value` its logarithm without temperature and feasts, `plain` the difference before they were taken out, `own_error` the error before it was widened.
+`evening`: the evening hour, light (clock ahead) against dark (clock not ahead). `morning`: the morning hour, dark (clock ahead) against light. `late evening` is called the later evening in the paper, `badly hurt` seriously injured, `made up` placebo, `somebody on foot` a crash involving pedestrians, `nobody on foot` one without. `log` is the logarithm of the ratio, `se` its error; the change in per cent is 100 (exp(log) − 1). In `end_of_dst*.json`, `police.json` and `mexico_places.json` the comparison runs the other way, years after the law against years before: `evening` is the hour that turned dark. `n_ahead`, `n_not`: crashes in the hour with the clock ahead and not ahead. In `steps.json`, `of 1,000` gives the share of each part of the day among 1,000 fatal crashes with the clock not ahead and its change, with `low` and `high`; `se_model` is the error of the model alone, `se` the larger of this and the scatter at dates without a switch. In `registers.json`, `first` and `last` of Iran are years of the Persian calendar. In `winters.json`, a winter bears the year of its January; `ratio` is the number of deaths in the winter for each death in the halves of the year beside it, `value` its logarithm without temperature and feasts, `plain` the difference before they were taken out, `own_error` the error before it was widened.
 
 ## Reproduction
 
-Random draws have fixed seeds, so that a second run gives the same files, exactly or to rounding error (relative differences below 1e-8). Version 1.0.0 was run in full from the raw files into empty folders, and step 2 above from the tables on Zenodo alone; all tables and result files agreed with those in this repository. The figures were also drawn from the result files alone, in a fresh copy of this repository: they were identical, and with another version of the font library (FreeType) only the edges of letters differed. `codecheck.yml` lists the outputs for an independent check. The main estimates were also recalculated from the raw files with separate code.
+Random draws have fixed seeds, so that a second run gives the same files, exactly or to rounding error (relative differences below 1e-8). Version 1.0.0 was run in full from the raw files into empty folders, and step 2 above from the tables on Zenodo alone; all tables and result files agreed with those in this repository. Version 1.1.0 adds the toll of darkness over the years (`04b_dark.py by_year`, `same_hour`) and changes no earlier result; its new parts were run from the raw files in the same way. All figures but Extended Data Fig. 5, which reads single crash records, were also drawn from the result files alone, in a fresh copy of this repository: they were identical, and with another version of the font library (FreeType) only the edges of letters differed. `codecheck.yml` lists the outputs for an independent check. The main estimates were also recalculated from the raw files with separate code.
 
 ## Citation
 
-> Ashuraliyev, A. Daylight saving time shifts road deaths but changes their number far less than darkness does. (2026).
-> Data and code: doi:10.5281/zenodo.25629575.
+> Ashuraliyev, A. Daylight saving time shifts road deaths within the day but hardly changes their number. (2026).
+> Data and code: doi:10.5281/zenodo.25629574.
 
 ## Licence
 

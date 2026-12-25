@@ -9,7 +9,12 @@ traffic    vehicles at Norway's permanent stations between 58 and 71 degrees nor
            -> results/nights_traffic.json
 darkness   the added risk as a share of all fatal crashes of the day, from the effects of the laws and of the
            nights, and from places -> results/darkness.json (Fig. 6a)
-usage: 04b_dark.py [mode ...] (default: all; `darkness` needs the results of `by_place` and `nights`)"""
+by_year    lives added by the dark, by country and year, where ten years or more are on record
+           -> results/darkness_by_year.json (Fig. 6b)
+same_hour  has the dark itself become more dangerous? The same hour in light and in dark over fifty years
+           -> results/darkness_same_hour.json (Fig. 6c)
+usage: 04b_dark.py [mode ...] (default: all; `darkness` needs the results of `by_place` and `nights`, `by_year`
+those of `darkness`, `same_hour` those of `by_year`)"""
 
 import importlib
 import json
@@ -21,11 +26,11 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from paths import DERIVED, RESULTS
+from paths import DERIVED, RESULTS, TYPED
 import clocks
 import light
 from crashes import COUNTRIES, HOURS, load, run, write
-from estimate import many_places, say, together
+from estimate import average, many_places, odds_model, poisson_model, say, together
 
 ON_FOOT = {
     "all": lambda X: np.ones(len(X), bool),
@@ -672,6 +677,308 @@ def darkness():
     write("darkness", out)
 
 
+# ---------------------------------------------------------------- the years
+# police records of all fatal crashes for ten years or more, whole years. Not used: Mexico (deaths with an
+# unknown road user rose from 41 to 52 %), Uruguay (seven years), single regions and cities, Slovakia (main
+# roads). Brazil: death certificates, which name the road user more often in later years
+YEARS = {
+    "United States": (1975, 2024),
+    "Great Britain": (1979, 2025),
+    "Australia": (1989, 2014),
+    "Russia": (2015, 2025),
+    "Kazakhstan": (2013, 2025),
+    "France": (2005, 2025),
+    "Poland": (2007, 2024),
+    "Belgium": (2005, 2025),
+    "Czechia": (2007, 2025),
+    "Portugal": (2004, 2018),
+    "Slovenia": (1995, 2024),
+    "Israel": (2013, 2025),
+    "Lithuania": (2013, 2023),
+    "Estonia": (2011, 2025),
+    "Brazil": (2006, 2024),
+}
+GAPS = ["moskovskaia-oblast", "kamchatskii-krai"]  # Russian regions missing from the source in some years
+
+
+def by_year():
+    """People killed because of the dark in every year: those killed in the dark, by group and part of the day,
+    times the part that the dark adds in this country, which is held constant over the years"""
+    D, N = json.load(open(RESULTS / "darkness.json")), json.load(open(RESULTS / "nights.json"))
+    P = pd.read_csv(TYPED / "population.csv").set_index(["country", "year"]).people / 1e6
+    Y = load(switch_weeks=True)
+    Y = Y[~Y.area.isin(GAPS)]
+    dark, _, _ = _dark(Y)
+    year, rng = Y.d.dt.year.values, np.random.default_rng(2)
+    draw, out = rng.standard_normal((len(GROUPS), len(PARTS), 20000)), {}
+    for c, (first, last) in YEARS.items():
+        here = (Y.country == c).values if c in COUNTRIES else (Y.area == c).values
+        effects = c if c in COUNTRIES else "Continental Europe and Israel"
+        years = [y for y in range(first, last + 1) if (here & (year == y)).any()]
+        sums = lambda q: np.bincount(year[q] - first, Y.dead.values[q], last - first + 1)[
+            np.array(years) - first
+        ]
+        number, drawn, on_foot, killed_dark = 0.0, 0.0, 0.0, 0.0
+        for i, g in enumerate(GROUPS):
+            r = [_own(v, effects) for v in (*(D["effects"][g][w] for w in HOURS), N[f"fatal, {g}"]["night"])]
+            sign = (-1, 1, 1)  # the evening effect is light against dark, the others dark against light
+            for p, (e, s), k, z in zip(("evening", "morning", "night"), r, sign, draw[i]):
+                n = sums(here & dark[p] & ON_FOOT[g](Y))
+                part, parts = 1 - np.exp(-k * e), 1 - np.exp(-k * (e + s * z))
+                number, killed_dark = number + n * part, killed_dark + n
+                on_foot = on_foot + n * part * (g == "somebody on foot")
+                drawn = drawn + rng.poisson(n[:, None], (len(n), 20000)) * parts
+        people = np.array([P.get(("United Kingdom" if c == "Great Britain" else c, y)) for y in years])
+        killed, years_ = sums(here), np.array(years)
+
+        def mean(q):
+            v = drawn[q].mean(axis=0)
+            return dict(
+                years=[int(years_[q].min()), int(years_[q].max())],
+                number=float(number[q].mean()),
+                low=float(np.percentile(v, 2.5)),
+                high=float(np.percentile(v, 97.5)),
+                per_million=float(number[q].sum() / people[q].sum()),
+                share=float(number[q].sum() / killed[q].sum()),
+            )
+
+        def change(a, b):
+            v = drawn[b].mean(axis=0) / drawn[a].mean(axis=0)
+            return dict(
+                ratio=float(number[b].mean() / number[a].mean()),
+                low=float(np.percentile(v, 2.5)),
+                high=float(np.percentile(v, 97.5)),
+            )
+
+        a, b = np.isin(years_, years[:3]), np.isin(years_, years[-3:])
+        out[c] = dict(
+            years=years,
+            added=[float(v) for v in number],
+            added_on_foot=[float(v) for v in on_foot],
+            killed_in_the_dark=[int(v) for v in killed_dark],
+            killed=[int(v) for v in killed],
+            per_million=[float(v) for v in number / people],
+            first=mean(a),
+            last=mean(b),
+            change=change(a, b),
+        )
+        if (
+            first <= 2008 and last >= 2022
+        ):  # countries on record from the lowest years of the United States on
+            out[c]["since 2008 to 2010"] = change(np.isin(years_, [2008, 2009, 2010]), b)
+        if first <= 1979:
+            out[c]["around 1980"] = mean(np.isin(years_, [1979, 1980, 1981]))
+        k = int(np.argmin(np.convolve(number, np.ones(3), "valid")))
+        q = np.isin(years_, years[k : k + 3])  # the lowest three years in a row
+        out[c]["lowest"], out[c]["since the lowest"] = mean(q), change(q, b)
+        r = out[c]
+        print(
+            f"{c}: {r['first']['number']:,.0f} a year in {r['first']['years']}, {r['last']['number']:,.0f} ({r['last']['low']:,.0f} to {r['last']['high']:,.0f}) in {r['last']['years']}, times {r['change']['ratio']:.2f} ({r['change']['low']:.2f} to {r['change']['high']:.2f}); per million {r['first']['per_million']:.1f} and {r['last']['per_million']:.1f}; lowest {r['lowest']['number']:,.0f} in {r['lowest']['years']}, since then times {r['since the lowest']['ratio']:.2f} ({r['since the lowest']['low']:.2f} to {r['since the lowest']['high']:.2f})",
+            flush=True,
+        )
+    write("darkness_by_year", out)
+
+
+PERIODS_US = [(1976, 1986), (1987, 1996), (1997, 2006), (2007, 2015), (2016, 2024)]  # by the law on the dates
+AGES = {
+    "16 and over": lambda W: W.age >= 16,
+    "under 16": lambda W: W.age < 16,
+    "16 to 64": lambda W: W.age.between(16, 64),
+    "65 and over": lambda W: W.age >= 65,
+    "all ages": lambda W: W.m >= 0,
+}
+BEFORE, SINCE_THEN = (2005, 2011), (2015, 2024)  # around the lowest years, and the latest
+
+
+def _evening_step(T, period=None):
+    """The step of the evening hour at all switches together, dark against light; free terms for every switch
+    and for the weekdays of every decade, a line on each side of the switch in every period, the first week and
+    days with unusual traffic. period None: the change of the step in ten years"""
+    S = importlib.import_module("06_total_number")
+    T, days = T.copy(), pd.DatetimeIndex(T.d)
+    dark = np.where(T.spring, T.k < 0, T.k >= 0).astype(float)
+    T["weekday"] = days.dayofweek.astype(str) + "_" + (days.year // 10).astype(str)
+    linear = []
+    for i, (a, b) in enumerate(PERIODS_US):
+        for spring in (True, False):
+            q = (T.start.dt.year.between(a, b) & (T.spring == spring)).astype(float)
+            if q.any():
+                T[f"slope {i}{spring}"], T[f"after {i}{spring}"] = q * T.k / 10, q * T.k.clip(lower=0) / 10
+                linear += [f"slope {i}{spring}", f"after {i}{spring}"]
+    for spring in (True, False):
+        T[f"first week {spring}"] = (T.k.between(0, 6) & (T.spring == spring)).astype(float)
+        linear.append(f"first week {spring}")
+    for k, v in S.feasts(days, T.country.iloc[0]).items():
+        if v.any():
+            T[k] = v
+            linear.append(k)
+    if period is None:
+        T["level"], T["ahead"] = dark, dark * (T.start.dt.year - 2000) / 10
+        linear.append("level")
+    else:
+        q = T.start.dt.year.between(*period).values
+        T["others"], T["ahead"] = dark * ~q, dark * q
+        linear.append("others")
+    return poisson_model(T, "n", ["switch", "weekday"], linear, clusters=("switch",))
+
+
+def _switches(X, country, name, weeks):
+    S = importlib.import_module("06_total_number")
+    T = [S.around_switches(X, country, name, s, weeks) for s in (True, False)]
+    T = pd.concat([v.assign(spring=s) for v, s in zip(T, (True, False))], ignore_index=True)
+    return T.assign(country=country)
+
+
+def _by_day(Q, groups):
+    """For every time zone the clock of every day and the deaths or crashes of the evening hour"""
+    Q, out = Q[(Q.after_sunset >= 0) & (Q.after_sunset < 60)], []
+    N = pd.DataFrame({n: Q[f(Q).values].groupby(["tz", "d"]).size() for n, f in groups.items()}).fillna(0)
+    for z, Z in N.groupby(level="tz"):
+        clock = clocks.offsets(z, Q.d.min(), Q.d.max())
+        out.append((clock, Z.droplevel("tz").reindex(clock.index, fill_value=0)))
+    return out
+
+
+def _growth(W, place):
+    """Deaths on foot in the evening in the later years against the earlier ones, where the half hour is dark
+    against where it is light: free terms for place and half hour, and for place, week and clock. Half hours
+    within 30 minutes of sunset are left out; 11:00 to 14:00 is in the model as well"""
+    start, end = SIDES["evening"]
+    half = np.where(W.m.between(660, 840, inclusive="left"), 0, 1 + (W.m - start) // 30)
+    q = (half == 0) | W.m.between(start, end, inclusive="left")
+    since = start + 30 * half - 15 - (W.sunset + 60 * W.ahead)
+    q &= (half == 0) | (since.abs() >= 30)
+    week, year = np.minimum((W.d.dt.dayofyear - 1) // 7, 51), W.d.dt.year
+    X = pd.DataFrame(
+        dict(
+            window=np.where(
+                year.between(*SINCE_THEN), "later", np.where(year.between(*BEFORE), "unchanged", "")
+            ),
+            season=place + "_" + pd.Series(half, W.index).astype(int).astype(str),
+            time=place + "_" + week.astype(str) + "_" + W.ahead.astype(str),
+            ahead=((half > 0) & (since >= 30)).astype(float),
+            area=place,
+            cluster=place,
+            year=place,
+        )
+    )[q & ~year.isin([2020, 2021])]
+    return odds_model(X, "later")
+
+
+def same_hour():
+    U = clocks.january_offset
+    W = pd.read_parquet(DERIVED / "united_states_on_foot.parquet")
+    W = W[W.tz.str.contains("/", na=False) & ~W.state.isin([2, 15]) & W.d.notna()]
+    W = clocks.on_lower_clock(W, "United States", {z: U(z) for z in W.tz.unique()})
+    G = load(["Great Britain"], switch_weeks=True)
+    X = {
+        "United States": _by_day(W, AGES),
+        "Great Britain": _by_day(G, {"all ages": lambda Q: Q.foot > 0}),
+    }
+    out = {"United States": {}, "Great Britain": {}}
+    for c, names in (("United States", AGES), ("Great Britain", ["all ages"])):
+        for n in names:
+            T = {w: _switches(X, c, n, w) for w in (4, 6, 8)}
+            r = {"in ten years": average([_evening_step(T[w]) for w in T])}
+            if c == "United States":
+                N = _switches(X, c, n, 5)
+                N = N[N.k.between(-28, -1) | N.k.between(7, 34)]
+                N["dark"] = np.where(N.spring, N.k < 0, N.k >= 0)
+                r["periods"] = []
+                for a, b in PERIODS_US:
+                    Q = N[N.start.dt.year.between(a, b)]
+                    s = Q.groupby("dark").n.sum()
+                    r["periods"].append(
+                        average([_evening_step(T[w], (a, b)) for w in T])
+                        | dict(
+                            years=[a, b],
+                            switches=int(Q.switch.nunique()),
+                            in_the_light=int(s[False]),
+                            in_the_dark=int(s[True]),
+                        )
+                    )
+            out[c][n] = r
+            e = lambda v, sign=1: (
+                f"{np.exp(v['log']):.2f} ({np.exp(v['log'] - 1.96 * v['se']):.2f} to {np.exp(v['log'] + 1.96 * v['se']):.2f})"
+            )
+            print(
+                f"{c}, {n}: dark against light, in ten years times {e(r['in ten years'])}; "
+                + "; ".join(
+                    f"{v['years'][0]}-{v['years'][1]} {e(v)}, deaths a switch {v['in_the_light'] / v['switches']:.1f} light, {v['in_the_dark'] / v['switches']:.1f} dark"
+                    for v in r.get("periods", [])
+                ),
+                flush=True,
+            )
+    # children, once killed mostly by day, have become rare
+    y, child, known = W.d.dt.year, W.age < 16, W.age.notna()
+    day = (W.after_sunrise > 60 * W.ahead) & (W.after_sunset < 60 * W.ahead)
+    then, now = y.between(1975, 1979), y.between(2020, 2024)
+    out["children"] = {
+        "share 1975 to 1979": float(child[then & known].mean()),
+        "share 2020 to 2024": float(child[now & known].mean()),
+        "of them by day, 1975 to 1979": float(day[then & child].mean()),
+        "of the others by day, 1975 to 1979": float(day[then & known & ~child].mean()),
+    }
+    # a check of `by_year` without the computed sun: people killed in crashes with somebody on foot where the
+    # police noted darkness (street lamps lit or not), last against lowest or first years
+    Y, out["the toll by the light that the police noted"] = (
+        json.load(open(RESULTS / "darkness_by_year.json")),
+        {},
+    )
+    for c, table, before in (
+        ("United States", "united_states", "lowest"),
+        ("Great Britain", "great_britain", "first"),
+    ):
+        X_, r = pd.read_parquet(DERIVED / f"{table}.parquet", columns=["d", "dead", "foot", "lit"]), Y[c]
+        noted = X_.dead[(X_.foot > 0) & X_.lit.notna()].groupby(X_.d.dt.year).sum()
+        computed = pd.Series(r["added_on_foot"], r["years"])
+        out["the toll by the light that the police noted"][c] = {
+            name: float(np.divide(*(n.loc[slice(*r[k]["years"])].mean() for k in ("last", before))))
+            for name, n in (("noted by the police", noted), ("computed", computed))
+        }
+    A = W[W.age >= 16]
+    cells = A.tz + (A.lon // 4).astype(int).astype(str) + "_" + (A.lat // 4).astype(int).astype(str)
+    out["growth in the dark against light"] = {
+        "states": _growth(A, A.state.astype(int).astype(str)),
+        "cells of 4 degrees": _growth(A, cells),
+    }
+    m, y = A.m, A.d.dt.year
+    hours = {"5:00 to 16:00": (300, 960), "16:00 to 22:00": SIDES["evening"], "22:00 to 5:00": NIGHT}
+    out["deaths a year by hour"] = {
+        n: [
+            float(
+                (h & y.between(*p) & ~y.isin([2020, 2021])).sum() / (p[1] - p[0] + 1 - 2 * (p == SINCE_THEN))
+            )
+            for p in (BEFORE, SINCE_THEN)
+        ]
+        for n, (a, b) in hours.items()
+        for h in [m.between(a, b, inclusive="left") if a < b else (m >= a) | (m < b)]
+    }
+    dark, _, _ = _dark(A)
+    light_ = {
+        "by day": (A.after_sunrise > 60 * A.ahead) & (A.after_sunset < 60 * A.ahead),
+        "in the dark": dark["evening"] | dark["night"] | dark["morning"],
+    }
+    a_year = lambda q, p: float(
+        (q & y.between(*p) & ~y.isin([2020, 2021])).sum() / (p[1] - p[0] + 1 - 2 * (p == SINCE_THEN))
+    )
+    out["deaths a year by light"] = {
+        n: [a_year(q, p) for p in (BEFORE, SINCE_THEN)] for n, q in light_.items()
+    }
+    # places compared with one another, with the classes of `by_place`, by decade: 30 to 60 minutes after sunset
+    F = load(["United States"], switch_weeks=True)
+    F["place"] = (
+        importlib.import_module("02_fatal_crashes").united_states().state.astype(int).astype(str).values
+    )
+    F = _odd_years(F[F.foot > 0])
+    parts = {(a, a + 9): F[F.d.dt.year.between(a, a + 9)] for a in range(1975, 2025, 10)}
+    done = {k: _by_place(v, "United States", "somebody on foot", "evening") for k, v in parts.items()}
+    k = SINCE.index(30) + 1
+    out["places by decade"] = [r[k] | dict(years=list(years)) for years, r in done.items()]
+    print({k: v for k, v in out.items() if k not in X}, flush=True)
+    write("darkness_same_hour", out)
+
+
 if __name__ == "__main__":
-    for mode in sys.argv[1:] or ["by_place", "nights", "traffic", "darkness"]:
+    for mode in sys.argv[1:] or ["by_place", "nights", "traffic", "darkness", "by_year", "same_hour"]:
         globals()[mode]()

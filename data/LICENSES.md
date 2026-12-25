@@ -27,4 +27,5 @@ Terms as stated by the publishers or in the data catalogues of their governments
 | Deaths by month: Finland | Statistics Finland | CC BY 4.0 |
 | Deaths by month: Jordan | G. Sammour, doi:10.5281/zenodo.18202481 | CC BY 4.0 |
 | Deaths by month: Colombia | W. A. Pinzon Rueda and C. A. Arango Londono, doi:10.5281/zenodo.8151336 | CC BY 4.0 |
+| Population | World Bank, World Development Indicators | CC BY 4.0 |
 | Deaths by month: other countries | International Transport Forum; Ministry of Health of Chile (DEIS); numbers copied from printed yearbooks and reports, each row with its source in `typed/` | Terms of the publishers |

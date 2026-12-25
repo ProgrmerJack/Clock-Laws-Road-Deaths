@@ -43,13 +43,18 @@ SHORT = {CONTINENT: "Continental Europe, Israel"}
 
 
 def figure1():
-    """The light that a clock law moves, and the balance of 1,000 fatal crashes"""
+    """The light that a clock law moves, the balance of 1,000 fatal crashes, and what darkness adds"""
     B = results("steps")["of 1,000"]
-    fig = plt.figure(figsize=(7.2, 4.7))
-    a, b, c = (
-        fig.add_axes([0.215, 0.68, 0.765, 0.255]),
-        fig.add_axes([0.085, 0.125, 0.575, 0.4]),
-        fig.add_axes([0.715, 0.125, 0.27, 0.4]),
+    height = 5.85
+    fig = plt.figure(figsize=(7.2, height))
+    a, b, c, d = (
+        fig.add_axes([x, y / height, width, h / height])
+        for x, y, width, h in (
+            (0.215, 4.35, 0.765, 1.2),
+            (0.085, 1.75, 0.575, 1.86),
+            (0.715, 1.75, 0.27, 1.86),
+            (0.265, 0.36, 0.52, 0.72),
+        )
     )
     days = [
         (
@@ -145,9 +150,55 @@ def figure1():
         "b  Fatal crashes by part of the day, 452 clock switches in 17 countries".replace(
             "452", str(sum(map(sum, results("steps")["switches"].values())))
         ),
-        -0.145,
+        -0.133,
     )
     title(c, "c  The balance", 0.0)
+    foot, D = results("steps")["somebody on foot"]["together"], results("darkness")
+    change = [100 * (np.exp(foot["log"] + k * 1.96 * foot["se"]) - 1) for k in (0, -1, 1)]
+    whole = B["whole day"]
+    rows = [
+        (
+            "All fatal crashes",
+            "clock ahead",
+            [whole[k] / 10 for k in ("change", "low", "high")],
+            GREY,
+        ),
+        (
+            "",
+            "darkness adds",
+            [100 * D["all"]["main"]["together"][k] for k in ("share", "low", "high")],
+            DARK,
+        ),
+        ("Involving pedestrians", "clock ahead", change, GREY),
+        (
+            "",
+            "darkness adds",
+            [100 * D["somebody on foot"]["main"]["together"][k] for k in ("share", "low", "high")],
+            DARK,
+        ),
+    ]
+    for y, (group, label, (v, low, high), colour) in zip((3.35, 2.45, 1.0, 0.1), rows):
+        d.barh(y, v, height=0.72, color=colour)
+        d.plot([low, high], [y, y], color=INK, lw=0.9)
+        d.text(
+            -0.49, y, group, transform=d.get_yaxis_transform(), va="center", fontsize=6.8, fontweight="bold"
+        )
+        d.text(-0.015, y, label, transform=d.get_yaxis_transform(), va="center", ha="right", fontsize=6.4)
+        digits = 0 if abs(v) > 10 else 1
+        text = f"{v:+.{digits}f}% ({low:.{digits}f} to {high:.{digits}f})".replace("-", "−")
+        text = text.replace("+0.0%", "0.0%").replace("−0.0%", "0.0%")
+        d.text(max(high, 0) + 0.8, y, text, va="center", fontsize=6.8, fontweight="bold")
+    d.axvline(0, color=GREY, lw=0.8)
+    d.set(
+        xlim=(-9, 47),
+        ylim=(-0.45, 3.9),
+        yticks=[],
+        xticks=(0, 10, 20, 30, 40),
+        xlabel="% of these fatal crashes",
+    )
+    clean(d)
+    d.spines["left"].set_visible(False)
+    title(d, "d  What a clock law changes over the whole day, and what darkness adds", -0.493)
     save(fig, "figure1")
 
 
@@ -299,10 +350,10 @@ def figure3():
         c,
         [
             ("All countries", None, None),
-            ("somebody on foot", together("somebody on foot, evening"), EVENING),
-            ("nobody on foot", together("nobody on foot, evening"), EVENING),
+            ("with pedestrians", together("somebody on foot, evening"), EVENING),
+            ("without pedestrians", together("nobody on foot, evening"), EVENING),
             ("Brazil and Mexico, killed", None, None),
-            ("on foot", e("on foot"), EVENING),
+            ("pedestrians", e("on foot"), EVENING),
             ("on a bicycle", e("on a bicycle"), EVENING),
             ("on a motorcycle", e("on a motorcycle"), EVENING),
             ("in a car or larger vehicle", e("in a car or larger vehicle"), EVENING),
@@ -539,8 +590,8 @@ def figure4():
     rows = [
         ("At the switches", None, None),
         ("fatal crashes", S["whole day"]["together"], INK),
-        (" somebody on foot", S["somebody on foot"]["together"], EVENING),
-        (" nobody on foot", S["nobody on foot"]["together"], GREY),
+        (" with pedestrians", S["somebody on foot"]["together"], EVENING),
+        (" without pedestrians", S["nobody on foot"]["together"], GREY),
         ("killed or seriously injured", S["killed or badly hurt"]["together"], DARK),
         ("anybody injured or killed", I["whole day"]["together"], DARK),
         ("fatal crashes, season learned", results("season_model")["whole day"]["together"], DARK),
@@ -665,10 +716,10 @@ def figure5():
 
 
 def figure6():
-    """What the dark adds, whatever the clock: by time after sunset and before sunrise, at night, and as a
-    share of all fatal crashes"""
+    """What darkness adds, whatever the clock: as a share of all fatal crashes, over the years, by time after
+    sunset and before sunrise, and at night"""
     L, N = results("darkness_by_place"), results("nights")
-    height = 7.45
+    height = 8.9
     fig = plt.figure(figsize=(7.2, height))
     K = results("darkness")
     rows = [(SHORT.get(c, c), c) for c in COUNTRIES] + [
@@ -676,7 +727,7 @@ def figure6():
         ("Median, from places alone", "places"),
     ]
     for j, (group, text) in enumerate(
-        (("all", "All fatal crashes"), ("somebody on foot", "Somebody on foot"))
+        (("all", "All fatal crashes"), ("somebody on foot", "Fatal crashes involving pedestrians"))
     ):
         e = fig.add_axes([0.265 + 0.4 * j, 1 - 2.27 / height, 0.21, 1.77 / height])
         for i, (label, c) in enumerate(rows):
@@ -684,7 +735,7 @@ def figure6():
             y, last = len(rows) - 1 - i, c in ("together", "places")
             for value_, colour, name in (
                 (r["in_the_dark"], "#d5d8e0", "in the dark"),
-                (r["share"], PALE, "added by the dark, at night"),
+                (r["share"], PALE, "added by darkness, at night"),
                 (r["without_night"], EVENING, "in the evening and morning"),
             ):
                 e.barh(y, 100 * value_, height=0.7, color=colour, label=name if i == 0 else None)
@@ -722,7 +773,7 @@ def figure6():
             handles, names = e.get_legend_handles_labels()
             fig.legend(
                 [handles[k] for k in (0, 2, 1)],
-                [names[0], "added by the dark, evening and morning", "added at night"],
+                [names[0], "added by darkness, evening and morning", "added at night"],
                 frameon=False,
                 fontsize=6.8,
                 loc="lower right",
@@ -736,10 +787,84 @@ def figure6():
     fig.text(
         0.0135,
         1 - 0.27 / height,
-        "a  The part of fatal crashes that the dark adds",
+        "a  The part of fatal crashes that darkness adds",
         fontsize=8,
         fontweight="bold",
     )
+    # the years: deaths a year per million people, means of three years; the same hour in light and in dark
+    A, S = (
+        results("darkness_by_year"),
+        results("darkness_same_hour")["United States"]["16 and over"]["periods"],
+    )
+    ax = fig.add_axes([0.085, 1 - 4.55 / height, 0.47, 1.47 / height])
+    named = {
+        "Poland": (DARK, (2006.6, 23.4), "right"),
+        "Russia": (DARK, (2012.6, 21.6), "left"),
+        "Kazakhstan": (DARK, None, None),
+        "Great Britain": (MORNING, (1980.5, 5.3), "left"),
+        "France": (DARK, (2005.2, 1.6), "right"),
+        "Brazil": (DARK, (2005.4, 7.5), "right"),
+        "United States": (EVENING, (1984.5, 10.3), "left"),
+    }
+    for c, r in sorted(A.items(), key=lambda q: q[0] == "United States"):
+        v, years = np.array(r["per_million"]), np.array(r["years"])
+        mean = [v[max(0, k - 1) : k + 2].mean() for k in range(len(v))]
+        colour, place, side = named.get(c, ("#bdbdbd", None, None))
+        big = c == "United States"
+        ax.plot(
+            years,
+            mean,
+            color=colour,
+            lw=2.4 if big else 1.2 if c in named else 0.8,
+            zorder=5 if big else 3 if c in named else 2,
+        )
+        if place:
+            ax.text(
+                *place,
+                c.replace("Russia", "Russia, Kazakhstan"),
+                color=colour,
+                fontsize=6.6,
+                ha=side,
+                fontweight="bold" if big else "normal",
+            )
+    ax.text(1996.8, 17.2, "Slovenia", color="#8c8c8c", fontsize=6.4, va="center")
+    ax.set(xlim=(1974, 2026), ylim=(0, 27), xticks=range(1980, 2021, 10), yticks=(0, 5, 10, 15, 20, 25))
+    ax.set_ylabel("deaths a year per million people")
+    ax.grid(axis="y", color=LINE, lw=0.6)
+    clean(ax)
+    ax = fig.add_axes([0.655, 1 - 4.55 / height, 0.33, 1.32 / height])
+    for x, r in enumerate(S):
+        for shift, key, colour in ((-0.2, "in_the_light", SUN), (0.2, "in_the_dark", DARK)):
+            v = r[key] / r["switches"]
+            ax.bar(x + shift, v, width=0.38, color=colour, label=key.replace("_", " ") if x == 0 else None)
+            ax.text(x + shift, v + 1.2, f"{v:.0f}", ha="center", fontsize=6.4)
+        ax.text(x, 90, f"×{np.exp(r['log']):.1f}", ha="center", fontsize=6.8, fontweight="bold")
+    ax.set(xlim=(-0.6, 4.6), ylim=(0, 99), xticks=range(5), yticks=(0, 20, 40, 60, 80))
+    ax.set_xticklabels([f"{a}–\n{b}" for a, b in (r["years"] for r in S)], fontsize=6.4)
+    ax.tick_params(axis="x", length=0)
+    ax.set_ylabel("deaths a switch")
+    ax.grid(axis="y", color=LINE, lw=0.6)
+    clean(ax)
+    ax.legend(
+        frameon=False,
+        fontsize=6.4,
+        loc="lower left",
+        ncol=2,
+        bbox_to_anchor=(-0.005, 1.0),
+        handlelength=1.0,
+        labelspacing=0.25,
+        borderaxespad=0.0,
+    )
+    for x, text, small in (
+        (0.0135, "b  The toll of darkness over the years", "deaths added by darkness, three-year means"),
+        (
+            0.6,
+            "c  The same evening hour, United States",
+            "adult pedestrians killed in four weeks before or after a switch",
+        ),
+    ):
+        fig.text(x, 1 - 2.87 / height, text, fontsize=8, fontweight="bold")
+        fig.text(x, 1 - 3.0 / height, small, fontsize=6.4, color=GREY)
     middle = {
         "-30 to 0": -15,
         "0 to 30": 15,
@@ -751,15 +876,15 @@ def figure6():
         "more than 240": 270,
     }
     for side, x, width, text, label in (
-        ("evening", 0.085, 0.5, "b  After sunset, 16:00 to 22:00", "minutes after sunset"),
-        ("morning", 0.655, 0.33, "c  Before sunrise, 5:00 to 8:00", "minutes before sunrise"),
+        ("evening", 0.085, 0.5, "d  After sunset, 16:00 to 22:00", "minutes after sunset"),
+        ("morning", 0.655, 0.33, "e  Before sunrise, 5:00 to 8:00", "minutes before sunrise"),
     ):
-        ax = fig.add_axes([x, 1 - 5.05 / height, width, 1.85 / height])
+        ax = fig.add_axes([x, 1 - 6.8 / height, width, 1.42 / height])
         for (k, colour, marker, name), shift in zip(
             (
-                ("somebody on foot", EVENING, "o", "somebody on foot"),
+                ("somebody on foot", EVENING, "o", "with pedestrians"),
                 ("all", INK, "D", "all fatal crashes"),
-                ("nobody on foot", GREY, "s", "nobody on foot"),
+                ("nobody on foot", GREY, "s", "without pedestrians"),
             ),
             (-3, 0, 3),
         ):
@@ -798,7 +923,7 @@ def figure6():
             color=GREY,
         )
         if side == "evening":
-            ax.set_ylabel("fatal crashes, dark against light, %")
+            ax.set_ylabel("dark against light, %")
             ax.legend(
                 frameon=False,
                 fontsize=6.6,
@@ -811,7 +936,7 @@ def figure6():
     # the night, by country
     countries = ["Russia", "Kazakhstan", "Great Britain", "United States", "together"]
     for j, (group, colour) in enumerate((("somebody on foot", EVENING), ("nobody on foot", GREY))):
-        ax = fig.add_axes([0.265 + 0.4 * j, 1 - 7.03 / height, 0.21, 0.88 / height])
+        ax = fig.add_axes([0.265 + 0.4 * j, 1 - 8.52 / height, 0.21, 0.8 / height])
         for y, c in enumerate(reversed(countries)):
             r, last = N[f"fatal, {group}"]["night"][c], c == "together"
             ax.errorbar(
@@ -848,17 +973,18 @@ def figure6():
         ax.set(ylim=(-0.6, 4.6), yticks=[], xlabel="fatal crashes, dark against lighter, %")
         clean(ax)
         ax.spines["left"].set_visible(False)
-        ax.text(0.0, 1.03, group.capitalize(), transform=ax.transAxes, fontsize=7, va="bottom")
+        name = {"somebody on foot": "With pedestrians", "nobody on foot": "Without pedestrians"}[group]
+        ax.text(0.0, 1.03, name, transform=ax.transAxes, fontsize=7, va="bottom")
     fig.text(
         0.0135,
-        1 - 5.79 / height,
-        "d  At night, 22:00 to 5:00, in the light nights of the north",
+        1 - 7.36 / height,
+        "f  At night, 22:00 to 5:00, in the light nights of the north",
         fontsize=8,
         fontweight="bold",
     )
     fig.text(
         0.0135,
-        1 - 5.92 / height,
+        1 - 7.49 / height,
         "places where the sun is far below the horizon against places where it is not, in the same week at the same clock time",
         fontsize=6.4,
         color=GREY,

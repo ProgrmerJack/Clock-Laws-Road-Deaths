@@ -1038,12 +1038,19 @@ def collect():
     )
     WN = L("windows")
     every = p + [
-        P(r["log"]) for r in (*weak, WN[f"{AWAY}, -30 to 90, curved lines"]["together"], SM[AWAY]["together"])
+        P(r["log"])
+        for r in (
+            *weak,
+            *(S[AWAY][f"{w} weeks"] for w in (4, 6, 8)),
+            WN[f"{AWAY} without midday"]["together"],
+            WN[f"{AWAY}, -30 to 90, curved lines"]["together"],
+            SM[AWAY]["together"],
+        )
     ]
     add(
         "away_ways_all",
         f"{num(min(every), 1)} and {num(max(every), 1)}%",
-        "windows.json, new_laws.json, equal_days.json, season_model.json",
+        "steps.json, windows.json, new_laws.json, equal_days.json, season_model.json",
         "all other hours, all other ways of counting: smallest and largest estimate",
     )
     for key, k in (
@@ -1228,7 +1235,9 @@ def collect():
     add("w_lo", num(min(v), 1), "winters.json", "one case left out, lowest estimate, %")
     add("w_hi", num(max(v), 1), "winters.json", "one case left out, highest estimate, %")
     q = WI["scatter between the cases"]
-    left = {k: v for k, v in WI["one left out"].items() if not k.startswith("Namibia")}
+    apart = ("Namibia", "Mexico, Chihuahua, 1990")
+    left = {k: v for k, v in WI["one left out"].items() if not k.startswith(apart)}
+    assert len(left) == len(WI["one left out"]) - 2
     add(
         "w_no_namibia",
         both(next(v for k, v in WI["one left out"].items() if k.startswith("Namibia")), 1),
@@ -1984,6 +1993,213 @@ def collect():
         "darkness.json",
         "United States, added risk in the dark as a share of the fatal crashes with somebody on foot",
     )
+    # the toll of the dark over the years, and the same hour in light and in dark
+    Y, SH, ten = L("darkness_by_year"), L("darkness_same_hour"), lambda v: f"{round(v, -1):,.0f}"
+    U, G = Y["United States"], SH["United States"]
+    file, years = "darkness_by_year.json", lambda r: "–".join(str(v) for v in r["years"])
+    less = lambda r: (
+        f"{100 * (1 - r['ratio']):.0f}% ({100 * (1 - r['high']):.0f}–{100 * (1 - r['low']):.0f}%)"
+    )
+    more = lambda r: (
+        f"{100 * (r['ratio'] - 1):.0f}% ({100 * (r['low'] - 1):.0f}–{100 * (r['high'] - 1):.0f}%)"
+    )
+    others = {c: r for c, r in Y.items() if c != "United States"}
+    fell = [c for c, r in others.items() if r["change"]["high"] < 1]
+    rose = [c for c, r in others.items() if r["change"]["low"] > 1]
+    means = np.convolve(U["added"], np.ones(3) / 3, "valid")
+    assert means.argmax() >= len(means) - 3  # the latest years are the highest
+    add("yr_all", word(len(Y)), file, "countries with ten years or more on record, with the United States")
+    add("yr_others", word(len(others)), file, "other countries with ten years or more on record")
+    add("yr_fell", word(len(fell)), file, "of these, countries in which the toll of the dark fell clearly")
+    all_deaths = lambda r: (
+        sum(r["killed"][-3:]) / sum(r["killed"][:3])
+    )  # people killed on the road, last against first
+    faster = [c for c in fell if Y[c]["change"]["ratio"] < all_deaths(Y[c])]
+    add(
+        "yr_faster",
+        word(len(faster)),
+        file,
+        "of these, countries in which it fell faster than all road deaths",
+    )
+    add(
+        "yr_us_since_first",
+        more(U["change"]),
+        file,
+        "United States: rise from the first to the last three years",
+    )
+    add(
+        "yr_us_all_fell",
+        num(100 * (1 - all_deaths(U))),
+        file,
+        "United States: fall of all road deaths meanwhile, %",
+    )
+    add("yr_rose", ", ".join(rose), file, "countries in which it rose clearly, beside the United States")
+    add(
+        "yr_us_first",
+        ten(U["first"]["number"]),
+        file,
+        "United States, lives a year added by the dark, first three years",
+    )
+    add("yr_us_first_years", years(U["first"]), file, "the first three years")
+    add("yr_us_low", ten(U["lowest"]["number"]), file, "the same, lowest three years in a row")
+    add("yr_us_low_years", years(U["lowest"]), file, "the lowest three years in a row")
+    add(
+        "yr_us",
+        f"{ten(U['last']['number'])} ({ten(U['last']['low'])}–{ten(U['last']['high'])})",
+        file,
+        "the same, last three years",
+    )
+    add("yr_us_n", ten(U["last"]["number"]), file, "the same without the range")
+    add("yr_us_years", years(U["last"]), file, "the last three years")
+    add("yr_us_rise", more(U["since the lowest"]), file, "rise since the lowest three years")
+    head = U["last"]["per_million"] / U["lowest"]["per_million"] / U["since the lowest"]["ratio"]
+    add(
+        "yr_us_rise_head",
+        more({k: v * head for k, v in U["since the lowest"].items()}),
+        file,
+        "the same per head",
+    )
+    add("yr_us_rise_head_n", num(100 * (U["since the lowest"]["ratio"] * head - 1)), file, "the same, %")
+    add("yr_us_share", num(100 * U["last"]["share"]), file, "part of all people killed, last three years, %")
+    add(
+        "yr_us_share_low", num(100 * U["lowest"]["share"]), file, "part of all people killed, lowest years, %"
+    )
+    for key, k in (("first", "first"), ("low", "lowest")):
+        add(
+            f"yr_us_million_{key}",
+            num(U[k]["per_million"], 1),
+            file,
+            f"lives a year per million people, United States, {k} three years",
+        )
+    since = {c: r["since 2008 to 2010"] for c, r in others.items() if "since 2008 to 2010" in r}
+    add(
+        "yr_common", word(len(since)), file, "other countries on record from 2008 to 2010 until 2022 or later"
+    )
+    assert all(r["ratio"] < 1 for r in since.values())  # it fell in all of them
+    add(
+        "yr_common_clear",
+        word(sum(r["high"] < 1 for r in since.values())),
+        file,
+        "in how many of them clearly",
+    )
+    add("yr_pl_common", less(since["Poland"]), file, "Poland: fall since 2008 to 2010")
+    G0 = Y["Great Britain"]
+    for key, r in (("us", U), ("gb", G0)):
+        add(
+            f"yr_{key}_1980",
+            num(r["around 1980"]["per_million"], 1),
+            file,
+            f"lives a year per million people, 1979 to 1981, {key.upper()}",
+        )
+    gap = (1 - G0["last"]["per_million"] / U["last"]["per_million"]) * U["last"]["number"]
+    add(
+        "yr_gap",
+        f"{round(gap, -2):,.0f}",
+        file,
+        "fewer lives a year in the United States if darkness cost as many per head as in Great Britain",
+    )
+    add(
+        "yr_fifth",
+        num(U["last"]["per_million"] / G0["last"]["per_million"], 1),
+        file,
+        "ratio of the two rates",
+    )
+    add(
+        "yr_us_million",
+        num(U["last"]["per_million"], 1),
+        file,
+        "lives a year per million people, United States",
+    )
+    for key, c in (("gb", "Great Britain"), ("pl", "Poland"), ("ru", "Russia")):
+        add(f"yr_{key}", less(Y[c]["change"]), file, f"{c}: fall from the first to the last three years")
+        add(f"yr_{key}_years", years(Y[c]["first"]), file, f"{c}: the first three years")
+        add(
+            f"yr_{key}_million",
+            num(Y[c]["last"]["per_million"], 1),
+            file,
+            f"{c}: lives a year per million people",
+        )
+    for key, c in (("br", "Brazil"), ("il", "Israel")):
+        r = Y[c]["change"]
+        add(
+            f"yr_{key}",
+            f"{num(100 * (r['ratio'] - 1))}% ({span(100 * (r['low'] - 1), 100 * (r['high'] - 1))}%)",
+            file,
+            f"{c}: change from the first to the last three years",
+        )
+    file = "darkness_same_hour.json"
+    for key, c, then in (("us", "United States", "lowest"), ("gb", "Great Britain", "first")):
+        r = SH["the toll by the light that the police noted"][c]
+        for name, short in (("noted by the police", "police"), ("computed", "computed")):
+            add(
+                f"yr_{key}_{short}",
+                num(r[name], 2),
+                file,
+                f"{c}: killed in the dark in crashes with somebody on foot, last against {then} years, darkness {name}",
+            )
+    times = lambda r, n=1, word_=" ": (
+        f"{np.exp(r['log']):.{n}f}{word_}({np.exp(r['log'] - 1.96 * r['se']):.{n}f}–{np.exp(r['log'] + 1.96 * r['se']):.{n}f})"
+    )
+    A = G["16 and over"]["periods"]
+    add("sh_first", times(A[0]), file, "adults on foot, evening hour, dark against light, 1976 to 1986")
+    add("sh_last", times(A[-1]), file, "the same, 2016 to 2024")
+    for key, n in (("sh_ten", "16 and over"), ("sh_all_ten", "all ages"), ("sh_child_ten", "under 16")):
+        add(key, both(G[n]["in ten years"]), file, f"change of this ratio in ten years, {n}")
+    add(
+        "sh_gb_ten",
+        both(SH["Great Britain"]["all ages"]["in ten years"]),
+        file,
+        "the same, Great Britain, all ages",
+    )
+    r = SH["growth in the dark against light"]
+    add(
+        "sh_growth",
+        times(r["states"], 2, " times "),
+        file,
+        "growth since 2005-2011 in dark against light half hours, by state",
+    )
+    add(
+        "sh_growth_cells",
+        times(r["cells of 4 degrees"], 2, " times "),
+        file,
+        "the same by cells of 4 degrees",
+    )
+    for key, h in (("day", "5:00 to 16:00"), ("evening", "16:00 to 22:00"), ("night", "22:00 to 5:00")):
+        a, b = SH["deaths a year by hour"][h]
+        add(
+            f"sh_{key}",
+            num(100 * (b / a - 1)),
+            file,
+            f"adults killed on foot a year, {h}, 2015-2024 against 2005-2011, %",
+        )
+    for key, k in (
+        ("then", "share 1975 to 1979"),
+        ("now", "share 2020 to 2024"),
+        ("day", "of them by day, 1975 to 1979"),
+        ("others_day", "of the others by day, 1975 to 1979"),
+    ):
+        add(f"sh_child_{key}", num(100 * SH["children"][k]), file, f"pedestrians killed, under 16: {k}, %")
+    for key, h in (("light", "by day"), ("dark", "in the dark")):
+        a, b = SH["deaths a year by light"][h]
+        add(
+            f"sh_{key}",
+            num(100 * (b / a - 1)),
+            file,
+            f"adult pedestrians killed {h}, 2015-2024 against 2005-2011, %",
+        )
+    by, dark = SH["deaths a year by light"]["by day"], SH["deaths a year by light"]["in the dark"]
+    add(
+        "sh_ratio",
+        num(dark[1] / dark[0] / (by[1] / by[0]), 2),
+        file,
+        "the growth in the dark against that by day",
+    )
+    add("sh_middle", times(A[-2]), file, "adults on foot, evening hour, dark against light, 2007 to 2015")
+    r = SH["places by decade"]
+    add(
+        "sh_places_first", times(r[0]), file, "places compared, all ages, dark against daylight, 1975 to 1984"
+    )
+    add("sh_places_last", times(r[-1]), file, "the same, 2015 to 2024")
     BP = L("darkness_by_place")
     for key, g, s, n in (
         ("bp_30", "all", "evening", "30 to 60"),

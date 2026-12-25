@@ -339,7 +339,7 @@ Made by `pipeline/13_numbers.py` from the files in `results/`. A fall is written
 | −1.9 | whole day, lower end of the range, all countries, % | `steps.json` |
 | 0.3 | the lowest end of these six ranges, % | `windows.json` |
 | six | of these six ranges, those above zero | `windows.json` |
-| 1.7 and 3.9% | all other hours, all other ways of counting: smallest and largest estimate | `windows.json, new_laws.json, equal_days.json, season_model.json` |
+| 1.7 and 4.7% | all other hours, all other ways of counting: smallest and largest estimate | `steps.json, windows.json, new_laws.json, equal_days.json, season_model.json` |
 | 4.7% (2.3 to 7.2%) | step at the switch, all other hours without midday | `windows.json` |
 | 3.3% (−0.5 to 7.4%) | step at the switch, all other hours without midday, against midday | `windows.json` |
 | 3.0% (0.0 to 6.0%) | step at the switch, all other hours, -30 to 90, curved lines | `windows.json` |
@@ -396,7 +396,7 @@ Made by `pipeline/13_numbers.py` from the files in `results/`. A fall is written
 | −0.3% (−4.6 to 4.2%) | without Belarus, Kyrgyzstan, Georgia, Armenia and Lithuania, the cases found last | `winters.json` |
 | eighteen | degrees of freedom of the t value for all cases together | `winters.json` |
 | −0.8 | any other case left out, lowest estimate, % | `winters.json` |
-| 0.7 | any other case left out, highest estimate, % | `winters.json` |
+| 0.3 | any other case left out, highest estimate, % | `winters.json` |
 | Q = 28.1, 18 degrees of freedom, P = 0.061 | scatter between the cases, errors not widened | `winters.json` |
 | −11 to 12% | range in which one more case would be expected | `winters.json` |
 | −1.7 to 0.9% | estimates with other months of reference and other numbers of neighbouring winters | `winters.json` |
@@ -623,6 +623,71 @@ Made by `pipeline/13_numbers.py` from the files in `results/`. A fall is written
 | 2,790 (2,120–3,370) | United States, added risk in the dark in people killed a year, 2015 to 2024 without 2020 and 2021 | `darkness.json` |
 | 7 | the same as a part of all people killed, % | `darkness.json` |
 | 34% (27–40%) | United States, added risk in the dark as a share of the fatal crashes with somebody on foot | `darkness.json` |
+| fifteen | countries with ten years or more on record, with the United States | `darkness_by_year.json` |
+| fourteen | other countries with ten years or more on record | `darkness_by_year.json` |
+| twelve | of these, countries in which the toll of the dark fell clearly | `darkness_by_year.json` |
+| ten | of these, countries in which it fell faster than all road deaths | `darkness_by_year.json` |
+| 33% (18–65%) | United States: rise from the first to the last three years | `darkness_by_year.json` |
+| 10 | United States: fall of all road deaths meanwhile, % | `darkness_by_year.json` |
+| Israel | countries in which it rose clearly, beside the United States | `darkness_by_year.json` |
+| 2,370 | United States, lives a year added by the dark, first three years | `darkness_by_year.json` |
+| 1975–1977 | the first three years | `darkness_by_year.json` |
+| 1,680 | the same, lowest three years in a row | `darkness_by_year.json` |
+| 2008–2010 | the lowest three years in a row | `darkness_by_year.json` |
+| 3,150 (2,370–3,800) | the same, last three years | `darkness_by_year.json` |
+| 3,150 | the same without the range | `darkness_by_year.json` |
+| 2022–2024 | the last three years | `darkness_by_year.json` |
+| 87% (70–118%) | rise since the lowest three years | `darkness_by_year.json` |
+| 71% (55–99%) | the same per head | `darkness_by_year.json` |
+| 71 | the same, % | `darkness_by_year.json` |
+| 8 | part of all people killed, last three years, % | `darkness_by_year.json` |
+| 5 | part of all people killed, lowest years, % | `darkness_by_year.json` |
+| 10.8 | lives a year per million people, United States, first three years | `darkness_by_year.json` |
+| 5.5 | lives a year per million people, United States, lowest three years | `darkness_by_year.json` |
+| seven | other countries on record from 2008 to 2010 until 2022 or later | `darkness_by_year.json` |
+| four | in how many of them clearly | `darkness_by_year.json` |
+| 72% (69–74%) | Poland: fall since 2008 to 2010 | `darkness_by_year.json` |
+| 11.0 | lives a year per million people, 1979 to 1981, US | `darkness_by_year.json` |
+| 8.9 | lives a year per million people, 1979 to 1981, GB | `darkness_by_year.json` |
+| 2,600 | fewer lives a year in the United States if darkness cost as many per head as in Great Britain | `darkness_by_year.json` |
+| 5.3 | ratio of the two rates | `darkness_by_year.json` |
+| 9.4 | lives a year per million people, United States | `darkness_by_year.json` |
+| 76% (73–78%) | Great Britain: fall from the first to the last three years | `darkness_by_year.json` |
+| 1979–1981 | Great Britain: the first three years | `darkness_by_year.json` |
+| 1.8 | Great Britain: lives a year per million people | `darkness_by_year.json` |
+| 76% (74–78%) | Poland: fall from the first to the last three years | `darkness_by_year.json` |
+| 2007–2009 | Poland: the first three years | `darkness_by_year.json` |
+| 5.9 | Poland: lives a year per million people | `darkness_by_year.json` |
+| 46% (44–49%) | Russia: fall from the first to the last three years | `darkness_by_year.json` |
+| 2015–2017 | Russia: the first three years | `darkness_by_year.json` |
+| 10.5 | Russia: lives a year per million people | `darkness_by_year.json` |
+| −2% (−10 to 7%) | Brazil: change from the first to the last three years | `darkness_by_year.json` |
+| 32% (2–68%) | Israel: change from the first to the last three years | `darkness_by_year.json` |
+| 1.86 | United States: killed in the dark in crashes with somebody on foot, last against lowest years, darkness noted by the police | `darkness_same_hour.json` |
+| 1.89 | United States: killed in the dark in crashes with somebody on foot, last against lowest years, darkness computed | `darkness_same_hour.json` |
+| 0.22 | Great Britain: killed in the dark in crashes with somebody on foot, last against first years, darkness noted by the police | `darkness_same_hour.json` |
+| 0.23 | Great Britain: killed in the dark in crashes with somebody on foot, last against first years, darkness computed | `darkness_same_hour.json` |
+| 6.4 (4.6–8.9) | adults on foot, evening hour, dark against light, 1976 to 1986 | `darkness_same_hour.json` |
+| 8.7 (6.0–12.7) | the same, 2016 to 2024 | `darkness_same_hour.json` |
+| 7% (−1 to 16%) | change of this ratio in ten years, 16 and over | `darkness_same_hour.json` |
+| 21% (12 to 30%) | change of this ratio in ten years, all ages | `darkness_same_hour.json` |
+| 17% (1 to 34%) | change of this ratio in ten years, under 16 | `darkness_same_hour.json` |
+| −1% (−19 to 21%) | the same, Great Britain, all ages | `darkness_same_hour.json` |
+| 1.18 times (0.98–1.43) | growth since 2005-2011 in dark against light half hours, by state | `darkness_same_hour.json` |
+| 1.14 times (0.97–1.33) | the same by cells of 4 degrees | `darkness_same_hour.json` |
+| 37 | adults killed on foot a year, 5:00 to 16:00, 2015-2024 against 2005-2011, % | `darkness_same_hour.json` |
+| 55 | adults killed on foot a year, 16:00 to 22:00, 2015-2024 against 2005-2011, % | `darkness_same_hour.json` |
+| 54 | adults killed on foot a year, 22:00 to 5:00, 2015-2024 against 2005-2011, % | `darkness_same_hour.json` |
+| 23 | pedestrians killed, under 16: share 1975 to 1979, % | `darkness_same_hour.json` |
+| 3 | pedestrians killed, under 16: share 2020 to 2024, % | `darkness_same_hour.json` |
+| 71 | pedestrians killed, under 16: of them by day, 1975 to 1979, % | `darkness_same_hour.json` |
+| 26 | pedestrians killed, under 16: of the others by day, 1975 to 1979, % | `darkness_same_hour.json` |
+| 22 | adult pedestrians killed by day, 2015-2024 against 2005-2011, % | `darkness_same_hour.json` |
+| 59 | adult pedestrians killed in the dark, 2015-2024 against 2005-2011, % | `darkness_same_hour.json` |
+| 1.31 | the growth in the dark against that by day | `darkness_same_hour.json` |
+| 9.1 (6.4–12.8) | adults on foot, evening hour, dark against light, 2007 to 2015 | `darkness_same_hour.json` |
+| 3.2 (2.4–4.3) | places compared, all ages, dark against daylight, 1975 to 1984 | `darkness_same_hour.json` |
+| 4.2 (3.1–5.6) | the same, 2015 to 2024 | `darkness_same_hour.json` |
 | 56% (35–80%) | all, evening, 30 to 60 minutes after sunset: more than in daylight in the same week under the same clock at the same time of day | `darkness_by_place.json` |
 | 76% (36–127%) | all, evening, 60 to 90 minutes after sunset: more than in daylight in the same week under the same clock at the same time of day | `darkness_by_place.json` |
 | 49% (7–108%) | all, evening, 180 to 240 minutes after sunset: more than in daylight in the same week under the same clock at the same time of day | `darkness_by_place.json` |

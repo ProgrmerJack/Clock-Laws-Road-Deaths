@@ -85,7 +85,7 @@ def _fars_table(z, name, columns=None):
 def _fars(y):
     z = zipfile.ZipFile(RAW / f"fars/{y}.zip")
     A = _fars_table(z, "ACCIDENT.CSV")
-    P = _fars_table(z, "PERSON.CSV", ("ST_CASE", "PER_TYP", "INJ_SEV"))
+    P = _fars_table(z, "PERSON.CSV", ("ST_CASE", "PER_TYP", "INJ_SEV", "AGE"))
     P = P[P.PER_TYP == (3 if y <= 1981 else 5)]  # people on foot, without cyclists
     on_foot = P.assign(killed=P.INJ_SEV == 4).groupby("ST_CASE").killed.agg(["size", "sum"])
     get = lambda *c: next((number(A[k]) for k in c if k in A), pd.Series(np.nan, A.index))
@@ -97,7 +97,7 @@ def _fars(y):
         (kind == 2).where(kind.isin([1, 2])) if y >= 2015 else kind.between(11, 19).where(kind.between(1, 19))
     )
     light = get("LGT_COND")  # 2 dark, not lighted; 3 dark, lighted
-    return pd.DataFrame(
+    X = pd.DataFrame(
         dict(
             d=pd.to_datetime(dict(year=year, month=get("MONTH"), day=get("DAY")), errors="coerce"),
             m=(hour * 60 + minute).where(hour.between(0, 23) & minute.between(0, 59)),
@@ -113,16 +113,22 @@ def _fars(y):
             lit=(light == 3).where(light.isin([2, 3])).astype(float),
         )
     )
+    age = number(P.AGE)
+    W = P[P.INJ_SEV == 4].assign(age=age.where(age < (98 if y <= 2008 else 998)))  # above: unknown
+    return X, W[["ST_CASE", "age"]].merge(
+        X[["d", "m", "state", "county"]].assign(ST_CASE=A.ST_CASE), on="ST_CASE"
+    ).drop(columns="ST_CASE")
 
 
 def united_states():
     """All fatal crashes since 1975. Longitude, zone and county_lat: median position of the crashes with
     coordinates (since 2002) of the county; latitude: mean of the crashes with coordinates of the state.
-    Alaska is used only for the comparison of light and dark nights"""
+    Alaska is used only for the comparison of light and dark nights. A second table has one row for every
+    person killed on foot, with the age"""
     from timezonefinder import TimezoneFinder
 
     with ProcessPoolExecutor(6) as pool:
-        X = pd.concat(pool.map(_fars, range(1975, 2025)), ignore_index=True)
+        X, W = (pd.concat(v, ignore_index=True) for v in zip(*pool.map(_fars, range(1975, 2025))))
     X["place"] = X.state * 1000 + X.county
     inside = X.lat.between(24, 50) & X.lon.between(-125, -66) | (X.state == 2) & X.lat.between(
         51, 72
@@ -149,7 +155,12 @@ def united_states():
             "lit",
         ]
     ].to_parquet(DERIVED / "united_states.parquet")
-    print(f"united_states: {len(X):,} fatal crashes, {int(X.dead.sum()):,} deaths")
+    W["place"] = W.state * 1000 + W.county
+    W = W.join(X.groupby("place")[["lat", "lon", "tz"]].first(), on="place").drop(columns="county")
+    W.to_parquet(DERIVED / "united_states_on_foot.parquet")
+    print(
+        f"united_states: {len(X):,} fatal crashes, {int(X.dead.sum()):,} deaths; {len(W):,} people killed on foot"
+    )
 
 
 # ---------------------------------------------------------------- Mexico, death certificates

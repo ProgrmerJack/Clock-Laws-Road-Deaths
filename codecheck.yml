@@ -2,7 +2,7 @@
 # A checker follows step 2 (tables on Zenodo) or step 3 (files of the agencies) of the README and compares these outputs.
 version: https://codecheck.org.uk/spec/config/1.0/
 paper:
-  title: Daylight saving time shifts road deaths but changes their number far less than darkness does
+  title: Daylight saving time shifts road deaths within the day but hardly changes their number
   authors:
     - name: Abduxoliq Ashuraliyev
       ORCID: 0009-0003-5482-5526
@@ -79,11 +79,15 @@ manifest:
   - file: results/first_dark_hour.json
     comment: Share of the first hour after sunset in all fatal crashes (Discussion)
   - file: results/darkness.json
-    comment: Fatal crashes in the dark and the part added by the dark, by country (abstract, Fig. 6a, Supplementary Note 9)
+    comment: Fatal crashes in the dark and the part added by darkness, by country (abstract, Fig. 6a, Supplementary Note 9)
+  - file: results/darkness_by_year.json
+    comment: Deaths added by darkness by country and year (Fig. 6b, Supplementary Note 9)
+  - file: results/darkness_same_hour.json
+    comment: The same evening hour in light and in dark, United States and Great Britain (Fig. 6c, Supplementary Note 9)
   - file: results/darkness_by_place.json
-    comment: Dark against light in the same week at the same clock time, from places (Fig. 6b,c, Supplementary Note 9)
+    comment: Dark against light in the same week at the same clock time, from places (Fig. 6d,e, Supplementary Note 9)
   - file: results/nights.json
-    comment: The same at night, by the height of the sun, in Russia, Kazakhstan, Great Britain, the United States and Norway (Fig. 6d, Supplementary Note 9)
+    comment: The same at night, by the height of the sun, in Russia, Kazakhstan, Great Britain, the United States and Norway (Fig. 6f, Supplementary Note 9)
   - file: results/nights_traffic.json
     comment: Vehicles in dark and light nights in Norway (Supplementary Note 9)
   - file: results/other_hours.json
