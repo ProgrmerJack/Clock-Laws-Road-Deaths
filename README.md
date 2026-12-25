@@ -163,7 +163,7 @@ A few numbers of the supplement are not recomputed here: the injuries among 133 
 
 ## Reproduction
 
-Random draws have fixed seeds, so that a second run gives the same files, exactly or to rounding error (relative differences below 1e-8). Version 1.0.0 was run in full from the raw files into empty folders, and step 2 above from the tables on Zenodo alone; all tables and result files agreed with those in this repository. The figures drawn from the result files alone were identical as well. `codecheck.yml` lists the outputs for an independent check. The main estimates were also recalculated from the raw files with separate code.
+Random draws have fixed seeds, so that a second run gives the same files, exactly or to rounding error (relative differences below 1e-8). Version 1.0.0 was run in full from the raw files into empty folders, and step 2 above from the tables on Zenodo alone; all tables and result files agreed with those in this repository. The figures were also drawn from the result files alone, in a fresh copy of this repository: they were identical, and with another version of the font library (FreeType) only the edges of letters differed. `codecheck.yml` lists the outputs for an independent check. The main estimates were also recalculated from the raw files with separate code.
 
 ## Citation
 
